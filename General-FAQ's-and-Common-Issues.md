@@ -1,4 +1,4 @@
-#General FAQ's
+#General FAQs
 <p>General FAQ's addressing what AMP is and how it works can be found <a href="https://www.ampproject.org/support/faqs/" target="_blank">here</a>.</p>
 <p>Additional information about how to customize your AMP plugin, advertising, and analytics can be found <a href="https://wordpress.org/plugins/amp/faq/" target="_blank">here</a>.</p> 
 <p>And finally, information about how to tell if your AMP plugin is working and navigation/menu questions, visit this <a href="https://wordpress.org/plugins/accelerated-mobile-pages/faq/">FAQ here.</a></p>
