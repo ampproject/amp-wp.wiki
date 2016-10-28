@@ -1,5 +1,5 @@
 * [Home](https://github.com/Automattic/amp-wp/wiki)
-* [General FAQ](https://github.com/Automattic/amp-wp/wiki/General-FAQ's-and-Common-Issues)
+* [FAQs & Common Issues](https://github.com/Automattic/amp-wp/wiki/General-FAQ's-and-Common-Issues)
 * [Customization & Templating](https://github.com/Automattic/amp-wp/wiki/Customization-and-Templating)
     * [Handling Media](https://github.com/Automattic/amp-wp/wiki/Handling-Media)
     * [Analytics](https://github.com/Automattic/amp-wp/wiki/Analytics)
