@@ -1,5 +1,3 @@
-## Handling Media
-
 By default, the plugin attempts to gracefully handle the following media elements in your content:
 
 - images (converted from `img` => `amp-img` or `amp-anim`)
