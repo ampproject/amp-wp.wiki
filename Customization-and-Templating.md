@@ -2,6 +2,19 @@ The plugin ships with a default template that looks nice and clean and we tried 
 
 You can tweak small pieces of the template or the entire thing depending on your needs.
 
+### AMP Customizer ###
+The plugin ships with its own Customizer that you can use to tweak various parts of the default template like colors.
+
+#### Disabling the AMP Customizer Settings ###
+
+If you're using a completely custom template, you may want to disable the AMP Customizer Settings:
+
+```php
+add_filter( 'amp_customizer_is_enabled', '__return_false' );
+```
+
+Note that this needs to be called before the `after_setup_theme` hook to work.
+
 ### Where Do I Put My Code?
 
 The code snippets below and any other code-level customizations should happen in one of the following locations.
@@ -32,26 +45,26 @@ add_filter( 'amp_post_template_data', 'xyz_amp_set_site_icon_url' );
 
 function xyz_amp_set_site_icon_url( $data ) {
 	// Ideally a 32x32 image
-	$data[ 'site_icon_url' ] = get_stylesheet_directory_uri() . '/images/amp-site-icon.png';
+	$data['site_icon_url'] = get_stylesheet_directory_uri() . '/images/amp-site-icon.png';
 	return $data;
 }
 ```
 
 #### Logo Only
 
-If you want to hide the site text and just show a logo, use the `amp_post_template_css` action. The following colours the title bar black, hides the site title, and replaces it with a centered logo:
+If you want to hide the site text and just show a logo, use the `amp_post_template_css` action. The following colous the title bar black, hides the site title, and replaces it with a centered logo:
 
-```
+```php
 add_action( 'amp_post_template_css', 'xyz_amp_additional_css_styles' );
 
 function xyz_amp_additional_css_styles( $amp_template ) {
 	// only CSS here please...
 	?>
-	nav.amp-wp-title-bar {
+	header.amp-wp-header {
 		padding: 12px 0;
 		background: #000;
 	}
-	nav.amp-wp-title-bar a {
+	header.amp-wp-header a {
 		background-image: url( 'https://example.com/path/to/logo.png' );
 		background-repeat: no-repeat;
 		background-size: contain;
@@ -65,7 +78,7 @@ function xyz_amp_additional_css_styles( $amp_template ) {
 }
 ```
 
-Note: you will need to adjust the colours and sizes based on your brand.
+Note: you will need to adjust the colors and sizes based on your brand.
 
 ### Template Tweaks
 
@@ -73,21 +86,14 @@ You can tweak various parts of the template via code.
 
 #### Featured Image
 
-The default template does not display the featured image currently. There are many ways to add it, such as the snippet below:
+The default template displays the featured image. If you don't want to display the featured image in your amp page, use the following code:
 
 ```php
-add_action( 'pre_amp_render_post', 'xyz_amp_add_custom_actions' );
-function xyz_amp_add_custom_actions() {
-	add_filter( 'the_content', 'xyz_amp_add_featured_image' );
-}
+add_filter( 'amp_post_template_data', 'xyz_amp_remove_featured_image' );
 
-function xyz_amp_add_featured_image( $content ) {
-	if ( has_post_thumbnail() ) {
-		// Just add the raw <img /> tag; our sanitizer will take care of it later.
-		$image = sprintf( '<p class="xyz-featured-image">%s</p>', get_the_post_thumbnail() );
-		$content = $image . $content;
-	}
-	return $content;
+function xyz_amp_remove_featured_image( $data ) {
+    $data['featured_image'] = false;
+    return $data;
 }
 ```
 
@@ -122,7 +128,7 @@ Note: The path must pass the default criteria set out by [`validate_file`](https
 
 The plugin adds some default metadata to enable ["Rich Snippet" support](https://developers.google.com/structured-data/rich-snippets/articles). You can modify this using the `amp_post_template_metadata` filter. The following changes the type annotation to `NewsArticle` (from the default `BlogPosting`) and overrides the default Publisher Logo.
 
-```
+```php
 add_filter( 'amp_post_template_metadata', 'xyz_amp_modify_json_metadata', 10, 2 );
 
 function xyz_amp_modify_json_metadata( $metadata, $post ) {
@@ -300,13 +306,13 @@ Note: there are some requirements for a custom template:
 
 * You must trigger the `amp_post_template_head` action in the `<head>` section:
 
-```
+```php
 do_action( 'amp_post_template_head', $this );
 ```
 
 * You must trigger the `amp_post_template_footer` action right before the `</body>` tag:
 
-```
+```php
 do_action( 'amp_post_template_footer', $this );
 ```
 
