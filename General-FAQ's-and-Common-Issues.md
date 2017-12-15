@@ -1,7 +1,5 @@
 First please read the AMP Project's [frequently asked questions](https://www.ampproject.org/support/faqs/).
 
-Additional information about how to customize your AMP plugin, advertising, and analytics can be found <a href="https://wordpress.org/plugins/amp/faq/" target="_blank">here</a>.</p> 
-
 ## Common Issues
 
 ### How do I customize the AMP output for my site?
@@ -28,7 +26,7 @@ Solution: Check to make sure the plugin is activated—often times, this is caus
 
 Solution: Add a featured image to your post. To show the card at the top of search results, it’s important to include a featured image for Google to consider a post “valid”. 
 
-### What if I don't have a featured image for each post?<
+### What if I don't have a featured image for each post?
 
 We’d recommend creating a generic image to use with each post for optimized viewing. That will make your post appear more attractive on Google itself without requiring you to find a new, unique image; featured images are currently necessary for Google to index your AMP-powered pages, so if you have one to include in every post, that will not only resolve this issue, but it will also help with SEO!
 
