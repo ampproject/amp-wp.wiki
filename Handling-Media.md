@@ -59,7 +59,10 @@ class XYZ_AMP_Related_Posts_Embed extends AMP_Base_Embed_Handler {
 	}
 
 	public function get_scripts() {
-		return array( 'amp-mustache' => 'https://cdn.ampproject.org/v0/amp-mustache-0.1.js' );
+        return array(
+            'amp-mustache' => 'https://cdn.ampproject.org/v0/amp-mustache-0.1.js',
+            'amp-list' => 'https://cdn.ampproject.org/v0/amp-list-0.1.js',
+        );
 	}
 
 	public function add_related_posts( $content ) {
@@ -95,6 +98,8 @@ function xyz_amp_add_related_embed( $embed_handler_classes, $post ) {
 	return $embed_handler_classes;
 }
 ```
+
+### Custom Sanitizer
 
 The name "sanitizer" is a bit of a misnomer. These are primarily used internally in the plugin to make your site's content compatible with the amp spec. This involves stripping unsupported tags and attributes and transforming media elements to their matching amp version (e.g. `img` => `amp-img`).
 
