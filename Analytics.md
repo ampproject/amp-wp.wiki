@@ -1,4 +1,38 @@
-To output proper analytics tags, you can use the `amp_post_template_analytics` filter:
+There are two options you can follow to include analytics tags in your posts.
+
+### Plugin Analytics Options
+
+The plugin defines an analytics option to enable the addition of
+[amp-analytics](https://www.ampproject.org/docs/reference/components/amp-analytics) in your posts. When the plugin is
+ active, an AMP top-level menu appears in the Dashboard with one inner sub-menu called 'Analytics':
+
+ ![AMP Options Menu](https://github.com/Automattic/amp-wp/blob/amedina/amp-analytics-customizer/readme-assets/amp-options-analytics.png)
+
+ Selecting the `Analytics` sub-menu in the AMP options menu takes us to an Analytics Options entry page, where we can
+  define the analytics tags we want to have, by specifying the vendor type (e.g. Parsely), and the associated  JSON 
+  configuration.
+
+ ![AMP Options Menu](https://github.com/Automattic/amp-wp/blob/amedina/amp-analytics-customizer/readme-assets/analytics-option-entries.png)
+
+Notice that the goal of this option of the plugin is to provide a simple mechanism to insert analytics tags;
+ it provides very simple validation based solely on the validity of the JSON string provided. It is the users 
+ responsibility to make sure that the values in the configuration string and the vendor type used are coherent with 
+ the analytics requirements of their site . Please review the documentation in the [AMP project ](https://github.com/ampproject/amphtml/blob/master/extensions/amp-analytics/amp-analytics.md) and in [AMPByExample](https://ampbyexample.com/components/amp-analytics/).
+ 
+ The AMP Analytics options entry form provides a very simple validation feedback mechanism: if the JSON configuration 
+ string entered is invalid (i.e. not valid  JSON), an error message (in red) is displayed below the title of the 
+ options window and the entry form is reloaded:
+    
+![AMP Options Menu](https://github.com/Automattic/amp-wp/blob/amedina/amp-analytics-customizer/readme-assets/invalid-input.png)
+    
+And, if the configuration provided is actually a valid JSON string, a success message (in green) is displayed at the 
+top of the window below the title, and again the entry form is reloaded. 
+
+![AMP Options Menu](https://github.com/Automattic/amp-wp/blob/amedina/amp-analytics-customizer/readme-assets/options-saved.png)
+
+### Manually
+
+Alternatively, you can use the `amp_post_template_analytics` filter:
 
 ```php
 add_filter( 'amp_post_template_analytics', 'xyz_amp_add_custom_analytics' );
