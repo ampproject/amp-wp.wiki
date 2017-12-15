@@ -1,7 +1,6 @@
 First please read the AMP Project's [frequently asked questions](https://www.ampproject.org/support/faqs/).
 
 Additional information about how to customize your AMP plugin, advertising, and analytics can be found <a href="https://wordpress.org/plugins/amp/faq/" target="_blank">here</a>.</p> 
-<p>And finally, information about how to tell if your AMP plugin is working and navigation/menu questions, visit this <a href="https://wordpress.org/plugins/accelerated-mobile-pages/faq/">FAQ here.</a></p>
 
 ## Common Issues
 
