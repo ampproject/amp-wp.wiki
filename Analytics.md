@@ -71,6 +71,17 @@ function xyz_amp_add_custom_analytics( $analytics ) {
 		),
 	);
 
+	$analytics['alexa'] = array(
+		'type' => 'alexametrics',
+		'attributes' => array(),
+		'config_data' => array(
+			'vars' => array(
+				'atrk_acct' => CUSTOMER_ACCOUNT_CODE,
+				'domain' => 'example.com',
+			),
+		),
+	);
+
 	return $analytics;
 }
 ```
