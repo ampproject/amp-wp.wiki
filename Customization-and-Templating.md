@@ -163,11 +163,32 @@ Replace the contents, as needed.
 
 ##### Example: Adding custom templates for homepage and page for posts
 
-As for v0.6 pages are supported by the plugin, including the homepage (page on front) and page for posts (blog). After enabling “page” post type support in the AMP general settings, all pages will be enabled for AMP by default, unless the page is the homepage, the blog page, or a page that is assigned to a custom template. To opt-in these pages for AMP, just enable support via the AMP support toggle in the page's publish metabox. The homepage can re-use the `single.php` template as a default, but the page for posts should get a custom template assigned so that the list of posts (The Loop) is present. To modify the template for the homepage or page for posts, put the following in your theme's `functions.php`:
+As for v0.6 pages are supported by the plugin, including the homepage (page on front) and page for posts (blog). After enabling “page” post type support in the AMP general settings, all pages will be enabled for AMP by default, unless the page is the homepage, the blog page, or a page that is assigned to a custom template. (You can auto opt-in to AMP support for all pages via `add_filter( 'amp_post_status_default_enabled', '__return_true' )`.) To opt-in these pages for AMP, just enable support via the AMP support toggle in the page's publish metabox. The homepage can re-use the `single.php` template as a default, but the page for posts should get a custom template assigned so that the list of posts (The Loop) is present. To modify the template for the homepage or page for posts, put the following in your theme's `functions.php`:
 
 ```php
+function xyz_filter_home_and_blog_amp_post_template( $template, $template_type, $post ) {
+	if ( 'page' === $template_type && 'page' === get_option( 'show_on_front' ) ) {
+		if ( (int) get_option( 'page_on_front' ) === $post->ID ) {
+			$template = dirname( __FILE__ ) . '/amp/home.php';
+		} elseif ( (int) get_option( 'page_for_posts' ) === $post->ID ) {
+			$template = dirname( __FILE__ ) . '/amp/blog.php';
+		}
+	}
+	return $template;
+}
+add_filter( 'amp_post_template_file', 'xyz_filter_home_and_blog_amp_post_template', 10, 3 );
 ```
 
+Then you can add an `amp/home.php` which is basically a fork of the plugin's bundled `single.php` and the same for `amp/blog.php` with this key addition:
+
+```php
+<ul>
+	<?php while ( have_posts() ) : the_post(); ?>
+		<li><a href="<?php the_permalink(); ?>"><?php the_title(); ?></a></li>
+	<?php endwhile; ?>
+</ul>
+<?php the_posts_pagination(); ?>
+```
 
 ##### Example: Override Taxonomy Template via filter
 
