@@ -161,6 +161,14 @@ Create a folder in your theme called `amp` and add a file called `meta-author.ph
 
 Replace the contents, as needed.
 
+##### Example: Adding custom templates for homepage and page for posts
+
+As for v0.6 pages are supported by the plugin, including the homepage (page on front) and page for posts (blog). After enabling “page” post type support in the AMP general settings, all pages will be enabled for AMP by default, unless the page is the homepage, the blog page, or a page that is assigned to a custom template. To opt-in these pages for AMP, just enable support via the AMP support toggle in the page's publish metabox. The homepage can re-use the `single.php` template as a default, but the page for posts should get a custom template assigned so that the list of posts (The Loop) is present. To modify the template for the homepage or page for posts, put the following in your theme's `functions.php`:
+
+```php
+```
+
+
 ##### Example: Override Taxonomy Template via filter
 
 This will load the file `t/meta-custom-tax.php` for the `taxonomy` section:
