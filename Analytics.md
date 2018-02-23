@@ -30,6 +30,8 @@ top of the window below the title, and again the entry form is reloaded.
 
 ![Analytics options saved](images/options-saved.png)
 
+For more on the JSON configuration supplied for Google Analytics, see [Adding Analytics to your AMP pages](https://developers.google.com/analytics/devguides/collection/amp-analytics/).
+
 ### Manually
 
 Alternatively, you can use the `amp_post_template_analytics` filter:
