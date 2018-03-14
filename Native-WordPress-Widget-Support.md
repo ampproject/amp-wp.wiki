@@ -1,5 +1,3 @@
-## Native WordPress Widget Support
-
 Widget | Support
 --- | ---
 [Archives](https://github.com/WordPress/wordpress-develop/blob/master/src/wp-includes/widgets/class-wp-widget-archives.php) without dropdown |  ✅ 
