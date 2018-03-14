@@ -6,5 +6,6 @@
     * [Custom Post Type Support](https://github.com/Automattic/amp-wp/wiki/Custom-Post-Type-Support)
 * [Plugin Integrations](https://github.com/Automattic/amp-wp/wiki/Plugin-Integrations)
 * [Compatibility Issues](https://github.com/Automattic/amp-wp/wiki/Compatibility-Issues)
-* [Native WordPress Widget & Embed Support](https://github.com/Automattic/amp-wp/wiki/Native-WordPress-Widget-and-Embed-Support)
-* [Gutenberg Block Support](https://github.com/Automattic/amp-wp/wiki/Gutenberg-Block-Support)
+* Core Feature Support
+    * [Native WordPress Widget & Embed Support](https://github.com/Automattic/amp-wp/wiki/Native-WordPress-Widget-and-Embed-Support)
+    * [Gutenberg Block Support](https://github.com/Automattic/amp-wp/wiki/Gutenberg-Block-Support)
