@@ -1,5 +1,3 @@
-## Native WordPress Embed And Shortcode Support
-
 Embed | Support | Note
 --- | --- | ---
 [Caption](https://codex.wordpress.org/Caption_Shortcode) Shortcode | ✅
