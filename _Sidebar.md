@@ -7,4 +7,4 @@
 * [Plugin Integrations](https://github.com/Automattic/amp-wp/wiki/Plugin-Integrations)
 * [Compatibility Issues](https://github.com/Automattic/amp-wp/wiki/Compatibility-Issues)
 * [Native WordPress Widget & Embed Support](https://github.com/Automattic/amp-wp/wiki/Native-WordPress-Widget-and-Embed-Support)
-* [Gutenberg Support](https://github.com/Automattic/amp-wp/wiki/Gutenberg-Support)
+* [Gutenberg Block Support](https://github.com/Automattic/amp-wp/wiki/Gutenberg-Support)
