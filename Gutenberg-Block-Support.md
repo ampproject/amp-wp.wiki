@@ -34,3 +34,8 @@ Block | Support | Notes
 [Verse](https://github.com/WordPress/gutenberg/tree/master/blocks/library/verse)  | ✅ |
 [Video](https://github.com/WordPress/gutenberg/tree/master/blocks/library/video)  | ✅ |
 
+**Legend**
+
+ ✅ Supported
+ 🔸 Partially supported
+  ❌ Not supported
