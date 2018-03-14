@@ -7,7 +7,7 @@ Block | Support | Notes
 [Audio](https://github.com/WordPress/gutenberg/tree/master/blocks/library/audio)  | ✅|
 [(Reusable) Block](https://github.com/WordPress/gutenberg/tree/master/blocks/library/block)  |  ✅|
 [Button](https://github.com/WordPress/gutenberg/tree/master/blocks/library/button)  |  ✅|
-[Categories](https://github.com/WordPress/gutenberg/tree/master/blocks/library/categories)  | 🔸| Styling issue: the bullets are on the left, but the categories are in the center ([screenshot](https://cloudup.com/cGstQL-pPHj))
+[Categories](https://github.com/WordPress/gutenberg/tree/master/blocks/library/categories)  | ✅|
 [Categories With Dropdown](https://github.com/WordPress/gutenberg/tree/master/blocks/library/categories)  | ❌ | Selecting an `<option>` in the dropdown doesn't redirect to the category page. See Weston's solution for the [Categories widget](https://github.com/Automattic/amp-wp/blob/develop/includes/widgets/class-amp-widget-categories.php#L70).
 [Code](https://github.com/WordPress/gutenberg/tree/master/blocks/library/code)  |  ✅|
 [Columns](https://github.com/WordPress/gutenberg/tree/master/blocks/library/columns)  | ✅|
@@ -19,7 +19,7 @@ Block | Support | Notes
 [Heading](https://github.com/WordPress/gutenberg/tree/master/blocks/library/heading)  | ✅|
 [HTML](https://github.com/WordPress/gutenberg/tree/master/blocks/library/html)  | 🔸| The `<marquee>` [element is stripped](https://github.com/WordPress/gutenberg/blob/master/blocks/test/fixtures/core__html.html#L3)
 [Image](https://github.com/WordPress/gutenberg/tree/master/blocks/library/image)  | 🔸| Styling issue: the caption should be centered when set to 'Align center' ([screenshot](https://cloudup.com/cudE562KX1G)) 
-[Latest Posts](https://github.com/WordPress/gutenberg/tree/master/blocks/library/latest-posts)  | 🔸| Styling issue: the posts are in the center, but bullets are on the left ([screenshot](https://cloudup.com/cfEG0ETmC4N))
+[Latest Posts](https://github.com/WordPress/gutenberg/tree/master/blocks/library/latest-posts)  | ✅|
 [List](https://github.com/WordPress/gutenberg/tree/master/blocks/library/list)  | ✅ | 
 [More](https://github.com/WordPress/gutenberg/tree/master/blocks/library/more)  |  ❌| Doesn't appear
 [Paragraph](https://github.com/WordPress/gutenberg/tree/master/blocks/library/paragraph)  | ✅ |
