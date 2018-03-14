@@ -7,5 +7,6 @@
 * [Plugin Integrations](https://github.com/Automattic/amp-wp/wiki/Plugin-Integrations)
 * [Compatibility Issues](https://github.com/Automattic/amp-wp/wiki/Compatibility-Issues)
 * Core Feature Support
-    * [Native WordPress Widget](https://github.com/Automattic/amp-wp/wiki/Native-WordPress-Widget-Support)
+    * [Native WordPress Widget Support](https://github.com/Automattic/amp-wp/wiki/Native-WordPress-Widget-Support)
+    * [Native WordPress Embed And Shortcode Support](https://github.com/Automattic/amp-wp/wiki/Native-WordPress-Embed-And-Shortcode-Support)
     * [Gutenberg Block Support](https://github.com/Automattic/amp-wp/wiki/Gutenberg-Block-Support)
