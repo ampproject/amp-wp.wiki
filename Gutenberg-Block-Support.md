@@ -26,7 +26,7 @@ Block | Support | Notes
 [Preformatted](https://github.com/WordPress/gutenberg/tree/master/blocks/library/preformatted)  | ✅ |
 [Pullquote](https://github.com/WordPress/gutenberg/tree/master/blocks/library/pullquote)  | 🔸| Styling issue: the pullquotes aren't wide enough ([screenshot](https://cloudup.com/c88Xz-wRK_b))
 [Quote](https://github.com/WordPress/gutenberg/tree/master/blocks/library/quote)  | ✅ |
-[Separator](https://github.com/WordPress/gutenberg/tree/master/blocks/library/separator)  |  ❌| Doesn't appear
+[Separator](https://github.com/WordPress/gutenberg/tree/master/blocks/library/separator)  | ✅|
 [Shortcode](https://github.com/WordPress/gutenberg/tree/master/blocks/library/preformatted)  | ✅ | 'Gallery' and 'Caption' appear as expected. This is tested more extensively in [this wiki page](https://github.com/Automattic/amp-wp/wiki/Native-WordPress-Widget-and-Embed-Support).
 [Subhead](https://github.com/WordPress/gutenberg/tree/master/blocks/library/subhead)  | ✅ |
 [Table](https://github.com/WordPress/gutenberg/tree/master/blocks/library/table)  | ✅ |
