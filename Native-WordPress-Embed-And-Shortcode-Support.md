@@ -1,4 +1,4 @@
-Embed | Support | Note
+Embed/Shortcode | Support | Note
 --- | --- | ---
 [Caption](https://codex.wordpress.org/Caption_Shortcode) Shortcode | ✅
 [Gallery](https://codex.wordpress.org/Gallery_Shortcode) Shortcode | ✅ 
