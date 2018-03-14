@@ -21,7 +21,7 @@ Block | Support | Notes
 [Image](https://github.com/WordPress/gutenberg/tree/master/blocks/library/image)  | 🔸| Styling issue: the caption should be centered when set to 'Align center' ([screenshot](https://cloudup.com/cudE562KX1G)) 
 [Latest Posts](https://github.com/WordPress/gutenberg/tree/master/blocks/library/latest-posts)  | ✅|
 [List](https://github.com/WordPress/gutenberg/tree/master/blocks/library/list)  | ✅ | 
-[More](https://github.com/WordPress/gutenberg/tree/master/blocks/library/more)  |  ❌| Doesn't appear
+[More](https://github.com/WordPress/gutenberg/tree/master/blocks/library/more)  |  ✅
 [Paragraph](https://github.com/WordPress/gutenberg/tree/master/blocks/library/paragraph)  | ✅ |
 [Preformatted](https://github.com/WordPress/gutenberg/tree/master/blocks/library/preformatted)  | ✅ |
 [Pullquote](https://github.com/WordPress/gutenberg/tree/master/blocks/library/pullquote)  | 🔸| Styling issue: the pullquotes aren't wide enough ([screenshot](https://cloudup.com/c88Xz-wRK_b))
