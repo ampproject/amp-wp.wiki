@@ -46,3 +46,9 @@ Post Embed | ✅
 [WordPress Plugin Directory](http://wordpress.org/plugins) Embed | ✅
 [WordPress.tv](http://wordpress.tv) Embed |  ✅
 [YouTube](http://youtube.com) Embed | ✅
+
+**Legend**
+
+ ✅ Supported
+ 🔸 Partially supported
+  ❌ Not supported
