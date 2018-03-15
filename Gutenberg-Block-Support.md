@@ -8,7 +8,7 @@ Block | Support | Notes
 [(Reusable) Block](https://github.com/WordPress/gutenberg/tree/master/blocks/library/block)  |  ✅|
 [Button](https://github.com/WordPress/gutenberg/tree/master/blocks/library/button)  |  ✅|
 [Categories](https://github.com/WordPress/gutenberg/tree/master/blocks/library/categories)  | ✅|
-[Categories With Dropdown](https://github.com/WordPress/gutenberg/tree/master/blocks/library/categories)  | ❌ | Selecting an `<option>` in the dropdown doesn't redirect to the category page. See Weston's solution for the [Categories widget](https://github.com/Automattic/amp-wp/blob/develop/includes/widgets/class-amp-widget-categories.php#L70).
+[Categories With Dropdown](https://github.com/WordPress/gutenberg/tree/master/blocks/library/categories)  | ❌ | Selecting an `<option>` in the dropdown doesn't redirect to the category page and this outputs an [illegal script](https://github.com/WordPress/gutenberg/blob/master/blocks/library/categories/index.php#L70) that the validator reported. See Weston's solution for the [Categories widget](https://github.com/Automattic/amp-wp/blob/develop/includes/widgets/class-amp-widget-categories.php#L70).
 [Code](https://github.com/WordPress/gutenberg/tree/master/blocks/library/code)  |  ✅|
 [Columns](https://github.com/WordPress/gutenberg/tree/master/blocks/library/columns)  | ✅|
 [Cover Image](https://github.com/WordPress/gutenberg/tree/master/blocks/library/cover-image)  | ✅| 
@@ -18,7 +18,7 @@ Block | Support | Notes
 [Gallery](https://github.com/WordPress/gutenberg/tree/master/blocks/library/gallery)  | 🔸| Styling issues with 2 or 3 columns ([screenshot](https://cloudup.com/cS-_wINgLxg))
 [Heading](https://github.com/WordPress/gutenberg/tree/master/blocks/library/heading)  | ✅|
 [HTML](https://github.com/WordPress/gutenberg/tree/master/blocks/library/html)  | ✅|
-[Image](https://github.com/WordPress/gutenberg/tree/master/blocks/library/image)  | 🔸| Styling issue: the caption should be centered when set to 'Align center' ([screenshot](https://cloudup.com/cudE562KX1G)) 
+[Image](https://github.com/WordPress/gutenberg/tree/master/blocks/library/image)  | ✅|
 [Latest Posts](https://github.com/WordPress/gutenberg/tree/master/blocks/library/latest-posts)  | ✅|
 [List](https://github.com/WordPress/gutenberg/tree/master/blocks/library/list)  | ✅ | 
 [More](https://github.com/WordPress/gutenberg/tree/master/blocks/library/more)  |  ✅
