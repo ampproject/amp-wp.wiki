@@ -1,6 +1,6 @@
 ## Core Gutenberg Block Support
 
-Here are the results of running the [Bash script](https://github.com/Automattic/amp-wp/blob/develop/bin/create-gutenberg-test-post.sh) script to test all of the `.html` blocks in [gutenberg/blocks/library/](https://github.com/WordPress/gutenberg/tree/master/blocks/library), using the Native AMP (canonical) theme [ampconf](https://github.com/xwp/ampconf/).
+Here are the results of running the [Bash script](https://github.com/Automattic/amp-wp/blob/develop/bin/create-gutenberg-test-post.sh) script to test all of the `.html` blocks in [gutenberg/blocks/library/](https://github.com/WordPress/gutenberg/tree/master/blocks/library).
 
 Block | Support | Notes
 --- | --- | ---
