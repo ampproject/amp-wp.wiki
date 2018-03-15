@@ -17,7 +17,7 @@ Block | Support | Notes
 [Freeform](https://github.com/WordPress/gutenberg/tree/master/blocks/library/freeform)  | ✅| 
 [Gallery](https://github.com/WordPress/gutenberg/tree/master/blocks/library/gallery)  | 🔸| Styling issues with 2 or 3 columns ([screenshot](https://cloudup.com/cS-_wINgLxg))
 [Heading](https://github.com/WordPress/gutenberg/tree/master/blocks/library/heading)  | ✅|
-[HTML](https://github.com/WordPress/gutenberg/tree/master/blocks/library/html)  | 🔸| The `<marquee>` [element is stripped](https://github.com/WordPress/gutenberg/blob/master/blocks/test/fixtures/core__html.html#L3)
+[HTML](https://github.com/WordPress/gutenberg/tree/master/blocks/library/html)  | ✅|
 [Image](https://github.com/WordPress/gutenberg/tree/master/blocks/library/image)  | 🔸| Styling issue: the caption should be centered when set to 'Align center' ([screenshot](https://cloudup.com/cudE562KX1G)) 
 [Latest Posts](https://github.com/WordPress/gutenberg/tree/master/blocks/library/latest-posts)  | ✅|
 [List](https://github.com/WordPress/gutenberg/tree/master/blocks/library/list)  | ✅ | 
