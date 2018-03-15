@@ -13,7 +13,7 @@ Block | Support | Notes
 [Columns](https://github.com/WordPress/gutenberg/tree/master/blocks/library/columns)  | ✅|
 [Cover Image](https://github.com/WordPress/gutenberg/tree/master/blocks/library/cover-image)  | ✅| 
 [Cover Image](https://github.com/WordPress/gutenberg/tree/master/blocks/library/cover-image) With Fixed Background  | ✅| 
-[Embed](https://github.com/WordPress/gutenberg/tree/master/blocks/library/embed)  | ✅| YouTube, Twitter, and WordPress posts display as expected. This was tested more extensively in preparing [this wiki page](https://github.com/Automattic/amp-wp/wiki/Native-WordPress-Widget-and-Embed-Support) (#841). Per that page, most but not all of the embeds work.
+[Embed](https://github.com/WordPress/gutenberg/tree/master/blocks/library/embed)  | ✅| YouTube, Twitter, and WordPress posts display as expected. This was tested more extensively in preparing [this wiki page](https://github.com/Automattic/amp-wp/wiki/Native-WordPress-Embed-And-Shortcode-Support) (#841). Per that page, most but not all of the embeds work.
 [Freeform](https://github.com/WordPress/gutenberg/tree/master/blocks/library/freeform)  | ✅| 
 [Gallery](https://github.com/WordPress/gutenberg/tree/master/blocks/library/gallery)  | ✅|
 [Heading](https://github.com/WordPress/gutenberg/tree/master/blocks/library/heading)  | ✅|
