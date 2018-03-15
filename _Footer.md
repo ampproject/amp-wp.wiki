@@ -1,5 +1,3 @@
 **Legend**
 
-✅ Supported
-🔸 Partially supported
-❌ Not supported
+✅ Supported 🔸 Partially supported ❌ Not supported
