@@ -10,7 +10,7 @@ Media Audio Playlist | ✅
 Post Embed | ✅
 [Amazon](http://amazon.com) Embed | ✅
 [Animoto](http://animoto.com) Video Embed | ✅
-[Cloudup](http://cloudup.com) Image Embed | 🔸 | Using with [Jetpack](https://wordpress.org/plugins/jetpack) can prevent image from displaying (see [#842](https://github.com/Automattic/amp-wp/issues/841#issuecomment-368638952))
+[Cloudup](http://cloudup.com) Image Embed |✅
 [Cloudup](http://cloudup.com) Video Embed |  ✅
 [CollegeHumor](http://collegehumor.com) Video Embed | ❌
 [DailyMotion](http://dailymotion.com) Video Embed | ✅
