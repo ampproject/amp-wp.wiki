@@ -1,4 +1,4 @@
-Starting with [version 0.7](https://github.com/Automattic/amp-wp/tree/0.7), your theme can register support for `'amp'` in order to support "Native AMP" or "Paired Mode."
+Starting in [version 0.7](https://github.com/Automattic/amp-wp/tree/0.7), your theme can register support for `'amp'` in order to support "Native AMP" or "Paired Mode."
 
 ## Native AMP
 Your entire site will use AMP ([demo screencast](https://youtu.be/eHZAoHjetn4), [example site](https://ampdemo.xwp.io/)). 
@@ -34,5 +34,5 @@ You might also use `is_amp_endpoint()` in that template to output different cont
 This will use your theme's stylesheet. But if it goes over the 50 KB CSS limit, the plugin won't add it.
 
 ### References
-* Weston Ruter's [support post](https://wordpress.org/support/topic/displaying-wp-comments/#post-10104789) on paired mode
+* Weston Ruter's [support post](https://wordpress.org/support/topic/displaying-wp-comments/#post-10104789) on "Paired Mode"
 * Example [Native AMP theme](https://github.com/xwp/ampconf/)
