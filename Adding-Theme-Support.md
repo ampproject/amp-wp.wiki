@@ -21,7 +21,18 @@ add_theme_support( 'amp', array(
 
 | Parameter  | Type  | Description  |
 |---|---|---|
-|`template_dir` | string | Required. The path to the custom AMP "Paired Mode" template(s) in your theme. In the example above, you would add an `amp-templates/` directory to the root of your theme, and place template(s) in it, like `single.php`. |
+|`template_dir` | string | Required. The path to the custom AMP "Paired Mode" template(s), relative to your theme. In the example above, you would add an `amp-templates/` directory to the root of your theme, and place template(s) in it, like `single.php`. |
 |`available_callback` | callable | Recommended. This callback should return a boolean that indicates whether to use "Paired Mode." In the example above, only if the request `is_singular()` will this look for an AMP template in the `template_dir`. If this callback returns `false`, there will be no AMP version of the URL, and it won't look for templates in `template_dir`. If this `available_callback` parameter isn't present, it will still look in the `template_dir` for the AMP templates.
  
+## Paired Mode Templates
+For any templates in your `template_dir`, you can `require` your standard template instead of creating a new one. For example, your `amp-templates/single.php` file might simply have:
+```
+<?php require get_template_directory() . '/single.php';
+```
+You might also use `is_amp_endpoint()` in that template to output different content for the AMP and non-AMP versions.
 
+This will use your theme's stylesheet. But if it goes over the 50 KB CSS limit, the plugin won't add it.
+
+### References
+* Weston Ruter's [support post](https://wordpress.org/support/topic/displaying-wp-comments/#post-10104789) on paired mode
+* Example [Native AMP theme](https://github.com/xwp/ampconf/)
