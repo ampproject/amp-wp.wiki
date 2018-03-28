@@ -1,0 +1,27 @@
+Starting with [version 0.7](https://github.com/Automattic/amp-wp/tree/0.7), your theme can register support for `'amp'` in order to support "Native AMP" or "Paired Mode."
+
+## Native AMP
+Your entire site will use AMP ([demo screencast](https://youtu.be/eHZAoHjetn4), [example site](https://ampdemo.xwp.io/)). 
+
+There will only be one version of each URL: the AMP version. There won't be URLs with `/amp` or `?amp` appended.
+
+In a theme you've developed or a child theme, add this in `functions.php`. It should be in a callback for the action [after_setup_theme](https://codex.wordpress.org/Plugin_API/Action_Reference/after_setup_theme):
+```
+add_theme_support( 'amp' );
+```
+
+## Paired Mode
+There will be AMP and non-AMP versions of certain URLs, and this will use your custom templates for the AMP versions. Similar to the example above, place this in a callback:
+```
+add_theme_support( 'amp', array(
+        'template_dir'       => 'amp-templates', // example value
+        'available_callback' => 'is_singular', // example value
+) );
+```
+
+| Parameter  | Type  | Description  |
+|---|---|---|
+|`template_dir` | string | Required. The path to the custom AMP "Paired Mode" template(s) in your theme. In the example above, you would add an `amp-templates/` directory to the root of your theme, and place template(s) in it, like `single.php`. |
+|`available_callback` | callable | Recommended. This callback should return a boolean that indicates whether to use "Paired Mode." In the example above, only if the request `is_singular()` will this look for an AMP template in the `template_dir`. If this callback returns `false`, there will be no AMP version of the URL, and it won't look for templates in `template_dir`. If this `available_callback` parameter isn't present, it will still look in the `template_dir` for the AMP templates.
+ 
+
