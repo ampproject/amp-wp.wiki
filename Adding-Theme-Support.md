@@ -22,8 +22,8 @@ There will be AMP and non-AMP versions of certain URLs, and this will use your c
 ```PHP
 add_theme_support( 'amp', array(
         'template_dir'       => 'amp-templates', // example value
-        'available_callback' => 'is_singular',  // example value
-        'comments_live_list' => true // example value
+        'available_callback' => 'is_singular',  // example
+        'comments_live_list' => true // example 
 ) );
 ```
 
