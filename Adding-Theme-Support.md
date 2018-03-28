@@ -6,16 +6,17 @@ Your entire site will use AMP ([demo screencast](https://youtu.be/eHZAoHjetn4), 
 There will only be one version of each URL: the AMP version. There won't be URLs with `/amp` or `?amp` appended.
 
 In a theme you've developed or a child theme, add this in `functions.php`. It should be in a callback for the action [after_setup_theme](https://codex.wordpress.org/Plugin_API/Action_Reference/after_setup_theme):
-```
+
+```PHP
 add_theme_support( 'amp' );
 ```
 
 ## Paired Mode
 There will be AMP and non-AMP versions of certain URLs, and this will use your custom templates for the AMP versions. Similar to the example above, place this in a callback:
-```
+```PHP
 add_theme_support( 'amp', array(
         'template_dir'       => 'amp-templates', // example value
-        'available_callback' => 'is_singular', // example value
+        'available_callback' => 'is_singular',  // example value
 ) );
 ```
 
@@ -26,7 +27,7 @@ add_theme_support( 'amp', array(
  
 ## Paired Mode Templates
 For any templates in your `template_dir`, you can `require` your standard template instead of creating a new one. For example, your `amp-templates/single.php` file might simply have:
-```
+```PHP
 <?php require get_template_directory() . '/single.php';
 ```
 You might also use `is_amp_endpoint()` in that template to output different content for the AMP and non-AMP versions.
