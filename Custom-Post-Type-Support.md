@@ -11,6 +11,17 @@ function xyz_amp_add_review_cpt() {
 
 You'll need to flush your rewrite rules after this. You can do this by accessing the Permalinks admin screen or via running `wp rewrite flush` in WP-CLI.
 
+If you want to add post type support but have AMP be disabled by default, you can use the following plugin code:
+
+```php
+add_filter( 'amp_post_status_default_enabled', function( $default, $post ) {
+	if ( 'xyz-review' === $post->post_type ) {
+		$default = false;
+	}
+	return $default;
+}, 10, 2 );
+```
+
 If you want a custom template for your post type:
 
 ```php
