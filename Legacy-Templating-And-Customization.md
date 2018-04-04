@@ -4,8 +4,8 @@ But this plugin also ships with a legacy default template that looks nice and cl
 
 You can tweak small pieces of the template or the entire thing depending on your needs.
 
-### AMP Customizer ###
-The plugin ships with its own Customizer that you can use to tweak various parts of the default template like colors.
+### Customizer Panel ###
+The plugin adds an "AMP" panel in the Customizer, which you can use to tweak various parts of the default template like colors.
 
 #### Disabling the AMP Customizer Settings ###
 
