@@ -40,7 +40,8 @@ In the `comments.php` file, you'll need to wrap up [wp_list_comments()](https://
 For a more complete example see [comments.php](https://github.com/xwp/ampconf/blob/develop/comments.php#L32) 
 
 ### References
-[amp-live-list](https://ampbyexample.com/components/amp-live-list/).
+[amp-live-list](https://ampbyexample.com/components/amp-live-list/)
+
 [Adding Theme Support](https://github.com/Automattic/amp-wp/wiki/Adding-Theme-Support#native-amp)
 
 
