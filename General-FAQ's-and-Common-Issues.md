@@ -8,7 +8,7 @@ You can tweak a few things like colors from the AMP Customizer. From the Dashboa
 
 ### What about ads and shortcodes and such?
 
-Check out the wiki page on [Customization / Templating](https://github.com/Automattic/amp-wp/wiki/Customization-and-Templating).
+Check out the wiki page on [Legacy Templating And Customization](https://github.com/Automattic/amp-wp/wiki/Legacy-Templating-And-Customization).
 
 ### What about analytics?
 
