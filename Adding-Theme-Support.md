@@ -3,6 +3,8 @@ Starting in [version 0.7](https://github.com/Automattic/amp-wp/tree/0.7), your t
 ## Native AMP
 Your entire site will use AMP ([demo screencast](https://youtu.be/eHZAoHjetn4), [example site](https://ampdemo.xwp.io/)). 
 
+However, themes not designed for AMP may have stylesheets that make the total CSS size go over AMP's [50 KB CSS limit](https://www.ampproject.org/docs/troubleshooting/validation_errors#stylesheet-too-long).
+
 There will only be one version of each URL: the AMP version. There won't be URLs with `/amp` or `?amp` appended.
 
 In a theme you've developed or a child theme, add this in `functions.php`. It should be in a callback for the action [after_setup_theme](https://codex.wordpress.org/Plugin_API/Action_Reference/after_setup_theme):
