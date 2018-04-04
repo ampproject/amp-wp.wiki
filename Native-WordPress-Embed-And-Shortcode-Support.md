@@ -25,7 +25,7 @@ Post Embed | ✅
 [MeetUp](http://meetup.com) Embed | ✅
 [Mixcloud](http://mixcloud.com) Embed | ✅
 [Polldaddy](http://polldaddy.com) Embed | ✅
-[Photobucket](http://photobucket.com) Embed | N/A | Seemingly [not even supported](https://github.com/Automattic/amp-wp/issues/841#issuecomment-376389065) on native WordPress
+[Photobucket](http://photobucket.com) Embed | N/A | Seemingly [not even supported](https://github.com/Automattic/amp-wp/issues/841#issuecomment-377036632) on native WordPress
 [Reddit](http://reddit.com) Embed | ✅
 [ReverbNation](http://reverbnation.com) Embed | ✅
 [Screencast](http://screencast.com) Embed | ❌ | Incompatible, due to use of `.swfs` file
