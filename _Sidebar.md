@@ -1,6 +1,6 @@
 * [Home](https://github.com/Automattic/amp-wp/wiki)
 * [FAQs & Common Issues](https://github.com/Automattic/amp-wp/wiki/General-FAQ's-and-Common-Issues)
-* [Customization & Templating](https://github.com/Automattic/amp-wp/wiki/Customization-and-Templating)
+* [Legacy Templating And Customization](https://github.com/Automattic/amp-wp/wiki/Legacy-Templating-And-Customization)
     * [Handling Media](https://github.com/Automattic/amp-wp/wiki/Handling-Media)
     * [Analytics](https://github.com/Automattic/amp-wp/wiki/Analytics)
     * [Custom Post Type Support](https://github.com/Automattic/amp-wp/wiki/Custom-Post-Type-Support)
