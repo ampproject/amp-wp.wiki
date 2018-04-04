@@ -1,4 +1,6 @@
-The plugin ships with a default template that looks nice and clean and we tried to find a good balance between ease and extensibility when it comes to customization.
+[Version 0.7](https://github.com/Automattic/amp-wp/tree/0.7) introduced "Native AMP" and "Paired Mode ([more details](https://github.com/Automattic/amp-wp/wiki/Adding-Theme-Support)). These allow you to use either all of your theme's templates ("Native AMP"), or those which you select ("Paired Mode").
+
+But this plugin also ships with a default template that looks nice and clean and we tried to find a good balance between ease and extensibility when it comes to customization.
 
 You can tweak small pieces of the template or the entire thing depending on your needs.
 
