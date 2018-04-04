@@ -15,7 +15,7 @@ add_theme_support( 'amp', array(
 
 | Parameter  | Type  | Default | Description  |
 |---|---|---|---|
-|`comments_live_list` | boolean | false | Optional. Whether to use [amp-live-list](https://ampbyexample.com/components/amp-live-list/) for comments. On making a comment, this will display the comment without a page refresh. If this parameter isn't present or is false, the page will refresh on making a comment. This also requires adding markup to your theme, please see this [wiki page](https://github.com/Automattic/amp-wp/wiki/Commenting#using-a-live-list).
+|`comments_live_list` | boolean | false | Optional. Whether to use [amp-live-list](https://ampbyexample.com/components/amp-live-list/) for comments. On making a comment, this will display the comment without a page refresh. If this parameter isn't present or is false, the page will refresh on making a comment. This also requires adding markup to your theme, please see this [wiki page](https://github.com/Automattic/amp-wp/wiki/Commenting#live-commenting-using-a-live-list).
 
 ## Paired Mode
 There will be AMP and non-AMP versions of certain URLs, and this will use your custom templates for the AMP versions. Similar to the example above, place this in a callback:
