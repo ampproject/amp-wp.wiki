@@ -1,11 +1,11 @@
 When [using "Native AMP" or "Paired Mode,"](https://github.com/Automattic/amp-wp/wiki/Adding-Theme-Support) WordPress commenting will work on AMP-enabled pages ([screencast](https://youtu.be/48KtvUm3AX0), [example page](https://ampdemo.xwp.io/2018/02/06/are-you-there-lebron-its-me-lebron-a-superstars-ultimate-pep-talk/)). 
 
 ## Default Commenting
-`add_theme_support( 'amp' )` will enable standard commenting behaviour; Submit comment, reload page after submission.
+`add_theme_support( 'amp' )` will enable standard commenting behaviour; submit comment, reload page after submission.
 There is no special code/markup required for this functionality. It's all out of the box.
 
 ## Live Commenting: Using A Live List
-By using setting the `comments_live_list` parameter to true, you'll enable the ability to enhance the native WordPress commenting into a live updating system. see: [Adding Theme Support](https://github.com/Automattic/amp-wp/wiki/Adding-Theme-Support#native-amp)
+By setting the `comments_live_list` parameter to true, you'll enable the ability to enhance the native WordPress commenting into a live updating system. see: [Adding Theme Support](https://github.com/Automattic/amp-wp/wiki/Adding-Theme-Support#native-amp)
 
 This removes the need for a page reload and will update based on new comments being posted in the background.
 
