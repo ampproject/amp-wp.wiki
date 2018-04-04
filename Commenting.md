@@ -10,7 +10,7 @@ By setting the `comments_live_list` parameter to true, you'll enable the ability
 This removes the need for a page reload and will update based on new comments being posted in the background.
 
 There is, however, a requirement in the code and markup of the theme to enable this further.
-In the `comments.php` file, you'll need to wrap up [wp_list_comments()](https://codex.wordpress.org/Function_Reference/wp_list_comments) call in an `<amp-live-list>`.
+In the `comments.php` file, you'll need to wrap the [wp_list_comments()](https://codex.wordpress.org/Function_Reference/wp_list_comments) call in an `<amp-live-list>`.
 
 **Minimal `amp-live-list` requirements:**
 ```php
