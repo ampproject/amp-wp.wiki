@@ -4,7 +4,7 @@ First please read the AMP Project's [frequently asked questions](https://www.amp
 
 ### How do I customize the AMP output for my site?
 
-You can tweak a few things like colors from the AMP Customizer. From the Dashboard, go to `Appearance > AMP`.
+If you're using ["Native AMP" or "Paired Mode"](https://github.com/Automattic/amp-wp/wiki/Adding-Theme-Support), this will generally apply any changes you make in the Customizer. When using [Legacy Templating](https://github.com/Automattic/amp-wp/wiki/Legacy-Templating-And-Customization), in your Customizer's "AMP" panel, you can edit the "Header Text Color," "Header Background & Link Color," and "Color Scheme." 
 
 ### What about ads and shortcodes and such?
 
