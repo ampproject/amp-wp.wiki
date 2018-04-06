@@ -18,7 +18,7 @@ All existing hooks on `the_content` will continue to work. This can be a good or
 
 You can add additional callbacks to `the_content` filter to output additional content as needed. Use the `is_amp_endpoint()` function to check if an AMP version of a post is being viewed. However, we recommend using an Embed Handler instead.
 
-Caveat: with this method, if you add a custom component that requires inclusion of a script, you will need to add that script manually to the template using the `amp_post_template_head` action.
+Caveat: with this method, if you add a custom component that requires inclusion of a script and you're not using this plugin's version `0.7` or above, you will need to add that script manually to the template using the `amp_post_template_head` action.
 
 ### Update Existing Shortcodes
 
