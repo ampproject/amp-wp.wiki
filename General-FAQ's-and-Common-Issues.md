@@ -6,7 +6,7 @@ First please read the AMP Project's [frequently asked questions](https://www.amp
 
 If you're using ["Native AMP" or "Paired Mode"](https://github.com/Automattic/amp-wp/wiki/Adding-Theme-Support), this will generally apply any changes you make in the Customizer. When using [Legacy Templating](https://github.com/Automattic/amp-wp/wiki/Legacy-Templating-And-Customization), in your Customizer's "AMP" panel, you can edit the "Header Text Color," "Header Background & Link Color," and "Color Scheme." 
 
-### What embed and shortcode support?
+### What embed and shortcode support is there?
 
 Check out the wiki page on [Native WordPress Embed And Shortcode Support](https://github.com/Automattic/amp-wp/wiki/Native-WordPress-Embed-And-Shortcode-Support).
 
