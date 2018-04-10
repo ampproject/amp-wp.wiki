@@ -1,7 +1,7 @@
 Starting in [version 0.7](https://github.com/Automattic/amp-wp/tree/0.7), your theme can register support for `'amp'` in order to support "Native AMP" or "Paired Mode."
 
 ## Native AMP
-Your entire site will use AMP ([demo screencast](https://youtu.be/eHZAoHjetn4), [example site](https://ampdemo.xwp.io/)). 
+Your entire site will use AMP ([demo screencast](https://youtu.be/eHZAoHjetn4), [example site](https://ampdemo.xwp.io/)).
 
 However, themes not designed for AMP may have stylesheets that make the total CSS size go over AMP's [50 KB CSS limit](https://www.ampproject.org/docs/troubleshooting/validation_errors#stylesheet-too-long).
 
@@ -42,7 +42,24 @@ For any templates in your `template_dir`, you can `require` your standard templa
 ```
 You might also use `is_amp_endpoint()` in that template to output different content for the AMP and non-AMP versions.
 
-This will use your theme's stylesheet. But if it goes over the 50 KB CSS limit, the plugin won't add it.
+This will use your theme's stylesheet. But if it goes over the 50 KB CSS limit, the plugin won't add it. In future versions of the plugin, automatic minification of CSS will be performed including the removal of CSS that is not relevant to the current page. In the mean time, however, you may need to replace the original CSS being enqueued with another stylesheet that is specifically for AMP. For example, if you have a child theme of Twenty Seventeen and it contains a `style-amp.css` to be served on AMP pages, you can dequeue the regular styles and enqueue the AMP version via:
+
+```php
+add_action( 'wp_enqueue_scripts', function() {
+	if ( function_exists( 'is_amp_endpoint' ) && is_amp_endpoint() ) {
+		wp_dequeue_style( get_template() . '-ie8' );
+		wp_dequeue_style( get_template() . '-style' );
+		wp_dequeue_style( get_template() . '-fonts' );
+
+		wp_enqueue_style(
+			'twentyseventeen-amp',
+			get_stylesheet_directory_uri() . '/style-amp.css',
+			array(),
+			'0.1'
+		);
+	}
+}, 20 );
+```
 
 ### References
 * Weston Ruter's [support post](https://wordpress.org/support/topic/displaying-wp-comments/#post-10104789) on "Paired Mode"
