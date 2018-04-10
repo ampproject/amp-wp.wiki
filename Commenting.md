@@ -37,7 +37,7 @@ In the `comments.php` file, you'll need to wrap the [wp_list_comments()](https:/
 	</nav>
 </amp-live-list>
 ```
-For a more complete example see [comments.php](https://github.com/xwp/ampconf/blob/develop/comments.php#L33-L48) 
+For a more complete example see [comments.php](https://github.com/xwp/ampconf/blob/develop/comments.php#L33-L48). Note that you do not need to manually enqueue the `amp-live-list` script because it will be automatically included when it is used in the page. This goes for any AMP component you may reference in templates or content.
 
 ### References
 [amp-live-list](https://ampbyexample.com/components/amp-live-list/)
