@@ -5,9 +5,11 @@ You can also add support for other post types by adding `add_post_type_support()
 ```php
 add_action( 'amp_init', 'xyz_amp_add_review_cpt' );
 function xyz_amp_add_review_cpt() {
-	add_post_type_support( 'xyz-review', AMP_QUERY_VAR );
+	add_post_type_support( 'xyz-review', amp_get_slug() );
 }
 ```
+
+(Note: Previous to v0.7 this example used `AMP_QUERY_VAR` instead of `amp_get_slug()`. Use of this constant and `amp_query_var` filter is now discouraged and overriding the `amp` slug it may be [deprecated in the future](https://github.com/Automattic/amp-wp/issues/945).)
 
 You'll need to flush your rewrite rules after this. You can do this by accessing the Permalinks admin screen or via running `wp rewrite flush` in WP-CLI.
 
