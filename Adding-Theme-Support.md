@@ -19,6 +19,8 @@ add_theme_support( 'amp', array(
 |---|---|---|---|
 |`comments_live_list` | boolean | false | Optional. Whether to use [amp-live-list](https://ampbyexample.com/components/amp-live-list/) for comments. On making a comment, this will display the comment without a page refresh. If this parameter isn't present or is false, the page will refresh on making a comment. This also requires adding markup to your theme, please see this [wiki page](https://github.com/Automattic/amp-wp/wiki/Commenting#live-commenting-using-a-live-list).
 
+With `amp` theme support, you can continue to enqueue local CSS stylesheets as you do normally in WordPress. You can also print `style` elements and `style` attributes. All CSS in the document will get concatenated and moved to a single `<style amp-custom>` in the `head`. Note that AMP has a 50KB maximum on custom CSS, so the AMP plugin will stop concatenating as soon as it reaches this limit. Stylesheets enqueued by plugins (e.g. Gutenberg) are included here. In future versions of the plugin, automatic minification of CSS will be performed including the removal of CSS that is not relevant to the current page.
+
 ## Paired Mode
 There will be AMP and non-AMP versions of certain URLs, and this will use your custom templates for the AMP versions. Similar to the example above, place this in a callback:
 ```PHP
@@ -42,7 +44,7 @@ For any templates in your `template_dir`, you can `require` your standard templa
 ```
 You might also use `is_amp_endpoint()` in that template to output different content for the AMP and non-AMP versions.
 
-This will use your theme's stylesheet. But if it goes over the 50 KB CSS limit, the plugin won't add it. In future versions of the plugin, automatic minification of CSS will be performed including the removal of CSS that is not relevant to the current page. In the mean time, however, you may need to replace the original CSS being enqueued with another stylesheet that is specifically for AMP. For example, if you have a child theme of Twenty Seventeen and it contains a `style-amp.css` to be served on AMP pages, you can dequeue the regular styles and enqueue the AMP version via:
+This will use your theme's stylesheet. But if it goes over the 50 KB CSS limit, the plugin won't add it. While waiting for the auto minification of CSS mentioned above, you may need to replace the original CSS being enqueued with another stylesheet that is specifically for AMP. For example, if you have a child theme of Twenty Seventeen and it contains a `style-amp.css` to be served on AMP pages, you can dequeue the regular styles and enqueue the AMP version via:
 
 ```php
 add_action( 'wp_enqueue_scripts', function() {
