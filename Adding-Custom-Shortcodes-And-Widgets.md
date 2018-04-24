@@ -13,3 +13,4 @@ Widgets are now supported when [adding theme support](https://github.com/Automat
 <?php endif; ?>
 
 ```
+* The plugin will automatically output the required scripts for any AMP components that you output. In the example above, the plugin will recognize the [amp-social-share](https://www.ampproject.org/es/docs/reference/components/amp-social-share) component and output the [required script](https://cdn.ampproject.org/v0/amp-social-share-latest.js).
