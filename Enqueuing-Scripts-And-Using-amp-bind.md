@@ -35,7 +35,7 @@ We can set an `on` attribute for the `<button>`:
 on="tap:AMP.setState({primaryMenuExpanded: !primaryMenuExpanded})"
 ```
 
-This will change the `primaryMenuExpanded` state. And the `container`, `button`, and `menu` will update based on that.
+This will toggle the `primaryMenuExpanded` state. And the `container`, `button`, and `menu` will update based on that.
 
 The `aria-expanded` attributes update based on the state:
 
