@@ -28,7 +28,7 @@ That snippets operates on [the following lines from header.php](https://github.c
 
 ```
 
-Note the comments after the elements above, which indicate which JS variables refer to them. The `items_wrap` argument is added, as this needs to be able to change the `<ul>` element.
+The comments after the elements above show which JS variables refer to them. The `items_wrap` argument is added, as this needs to be able to change the `<ul>` element.
 
 We can set an `on` attribute for the `<button>`:
 ```php
