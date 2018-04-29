@@ -54,7 +54,7 @@ function xyz_amp_set_site_icon_url( $data ) {
 
 #### Logo Only
 
-If you want to hide the site text and just show a logo, use the `amp_post_template_css` action. The following colous the title bar black, hides the site title, and replaces it with a centered logo:
+If you want to hide the site text and just show a logo, use the `amp_post_template_css` action. The following colors the title bar black, hides the site title, and replaces it with a centered logo:
 
 ```php
 add_action( 'amp_post_template_css', 'xyz_amp_additional_css_styles' );
