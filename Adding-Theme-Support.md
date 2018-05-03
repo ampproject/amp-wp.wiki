@@ -3,7 +3,7 @@ Starting in [version 0.7](https://github.com/Automattic/amp-wp/tree/0.7), your t
 ## Native AMP
 Your entire site will use AMP ([demo screencast](https://youtu.be/eHZAoHjetn4), [example site](https://ampdemo.xwp.io/)).
 
-However, themes not designed for AMP may have stylesheets that make the total CSS size go over AMP's [50 KB CSS limit](https://www.ampproject.org/docs/troubleshooting/validation_errors#stylesheet-too-long).
+However, themes not designed for AMP may have stylesheets that make the total CSS size go over AMP's [50 KB CSS limit](https://www.ampproject.org/docs/troubleshooting/validation_errors#stylesheet-too-long). (In the upcoming v1.0 release of the AMP plugin the ability to automatically “tree shake” unused CSS rules will be included which will make it easier to use existing themes and plugins that have more than 50KB of CSS.)
 
 There will only be one version of each URL: the AMP version. There won't be URLs with `/amp` or `?amp` appended.
 
