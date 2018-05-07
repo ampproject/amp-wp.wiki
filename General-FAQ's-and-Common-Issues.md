@@ -38,6 +38,7 @@ Most likely, [another plugin may be interfering](https://github.com/Automattic/a
 
 ### How can I remove default schema markup added by the plugin?
 You can remove default schema markup like this:
+
 `remove_action( 'amp_post_template_head', 'amp_post_template_add_schemaorg_metadata' );`
 
 
