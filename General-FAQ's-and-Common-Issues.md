@@ -36,6 +36,12 @@ The AMP plugin currently creates metadata for the featured image for you, which 
 
 Most likely, [another plugin may be interfering](https://github.com/Automattic/amp-wp/wiki/Compatibility-Issues) with your AMP posts--if you've installed a few new plugins, try deactivating them one at a time to see if that makes a difference. Certain settings can interfere with the loading of the page, so once you narrow it down, try adjusting the settings and extensions as well on other plugins. That can help!
 
+### How can I remove default schema markup added by the plugin?
+You can remove default schema markup like this:
+`remove_action( 'amp_post_template_head', 'amp_post_template_add_schemaorg_metadata' );`
+
+
 ### Help! My question wasn't answered in the above.
 
 Check out the [AMP help forums here](https://wordpress.org/support/plugin/amp). :) You might find your question has already been answered, or you can post a new one.
+
