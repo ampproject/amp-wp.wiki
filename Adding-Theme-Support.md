@@ -42,6 +42,14 @@ For any templates in your `template_dir`, you can `require` your standard templa
 ```PHP
 <?php require get_template_directory() . '/single.php';
 ```
+Alternatively, if you want to re-use all of your theme templates then you can define your `template_dir` as:
+
+```php
+add_theme_support( 'amp', array(
+	'template_dir' => './',
+) );
+```
+
 You might also use `is_amp_endpoint()` in that template to output different content for the AMP and non-AMP versions.
 
 This will use your theme's stylesheet. But if it goes over the 50 KB CSS limit, the plugin won't add it. While waiting for the auto minification of CSS mentioned above, you may need to replace the original CSS being enqueued with another stylesheet that is specifically for AMP. For example, if you have a child theme of Twenty Seventeen and it contains a `style-amp.css` to be served on AMP pages, you can dequeue the regular styles and enqueue the AMP version via:
