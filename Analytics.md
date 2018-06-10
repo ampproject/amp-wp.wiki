@@ -2,6 +2,8 @@ There are two options you can follow to include analytics tags in your posts.
 
 ### Plugin Analytics Options
 
+👉 For information on the JSON configuration supplied for Google Analytics, see [Adding Analytics to your AMP pages](https://developers.google.com/analytics/devguides/collection/amp-analytics/).
+
 The plugin defines an analytics option to enable the addition of
 [amp-analytics](https://www.ampproject.org/docs/reference/components/amp-analytics) in your posts. When the plugin is
  active, an AMP top-level menu appears in the Dashboard with one inner sub-menu called 'Analytics':
@@ -30,7 +32,7 @@ top of the window below the title, and again the entry form is reloaded.
 
 ![Analytics options saved](images/options-saved.png)
 
-For more on the JSON configuration supplied for Google Analytics, see [Adding Analytics to your AMP pages](https://developers.google.com/analytics/devguides/collection/amp-analytics/).
+👉 For more on the JSON configuration supplied for Google Analytics, see [Adding Analytics to your AMP pages](https://developers.google.com/analytics/devguides/collection/amp-analytics/).
 
 ### Manually
 
