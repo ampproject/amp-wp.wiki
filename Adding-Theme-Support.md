@@ -9,7 +9,7 @@ There will only be one version of each URL: the AMP version. There won't be URLs
 
 In [v1.0](https://github.com/Automattic/amp-wp/releases/tag/1.0-alpha1), there's support for Native AMP with themes [Twenty Fifteen](https://github.com/WordPress/wordpress-develop/tree/517cdca538d3018ce8b0d78e5070073363fe7fa5/src/wp-content/themes/twentyfifteen), [Twenty Sixteen](https://github.com/WordPress/wordpress-develop/tree/517cdca538d3018ce8b0d78e5070073363fe7fa5/src/wp-content/themes/twentysixteen), and [Twenty Seventeen](https://github.com/WordPress/wordpress-develop/tree/517cdca538d3018ce8b0d78e5070073363fe7fa5/src/wp-content/themes/twentyseventeen) (See [#1074](https://github.com/Automattic/amp-wp/pull/1074)). Simply place `add_theme_support( 'amp' )` in a child theme.
 
-For examples of custom Native AMP themes, please see [AMP Adventure](https://github.com/xwp/travel) and [AMP News](https://github.com/xwp/ampnews).
+For examples of custom Native AMP themes, please see [AMP Adventures](https://github.com/xwp/travel) and [AMP News](https://github.com/xwp/ampnews).
 
 In a theme you've developed or a child theme, add this in `functions.php`. It should be in a callback for the action [after_setup_theme](https://codex.wordpress.org/Plugin_API/Action_Reference/after_setup_theme):
 
