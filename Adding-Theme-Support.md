@@ -3,9 +3,13 @@ Starting in [version 0.7](https://github.com/Automattic/amp-wp/tree/0.7), your t
 ## Native AMP
 Your entire site will use AMP ([demo screencast](https://youtu.be/eHZAoHjetn4), [example site](https://ampdemo.xwp.io/)).
 
-However, themes not designed for AMP may have stylesheets that make the total CSS size go over AMP's [50 KB CSS limit](https://www.ampproject.org/docs/troubleshooting/validation_errors#stylesheet-too-long). (In the upcoming v1.0 release of the AMP plugin the ability to automatically “tree shake” unused CSS rules will be included which will make it easier to use existing themes and plugins that have more than 50KB of CSS.)
+However, themes not designed for AMP may have stylesheets that make the total CSS size go over AMP's [50 KB CSS limit](https://www.ampproject.org/docs/troubleshooting/validation_errors#stylesheet-too-long). (In the [v1.0](https://github.com/Automattic/amp-wp/releases/tag/1.0-alpha1) release of the AMP plugin the ability to automatically “tree shake” unused CSS rules will be included which will make it easier to use existing themes and plugins that have more than 50KB of CSS.)
 
 There will only be one version of each URL: the AMP version. There won't be URLs with `/amp` or `?amp` appended.
+
+In [v1.0](https://github.com/Automattic/amp-wp/releases/tag/1.0-alpha1), there's support for Native AMP with themes [Twenty Fifteen](https://github.com/WordPress/wordpress-develop/tree/517cdca538d3018ce8b0d78e5070073363fe7fa5/src/wp-content/themes/twentyfifteen), [Twenty Sixteen](https://github.com/WordPress/wordpress-develop/tree/517cdca538d3018ce8b0d78e5070073363fe7fa5/src/wp-content/themes/twentysixteen), and [Twenty Seventeen](https://github.com/WordPress/wordpress-develop/tree/517cdca538d3018ce8b0d78e5070073363fe7fa5/src/wp-content/themes/twentyseventeen) (See [#1074](https://github.com/Automattic/amp-wp/pull/1074)). Simply place `add_theme_support( 'amp' )` in a child theme.
+
+For examples of custom Native AMP themes, please see [AMP Adventure](https://github.com/xwp/travel) and [AMP News](https://github.com/xwp/ampnews).
 
 In a theme you've developed or a child theme, add this in `functions.php`. It should be in a callback for the action [after_setup_theme](https://codex.wordpress.org/Plugin_API/Action_Reference/after_setup_theme):
 
