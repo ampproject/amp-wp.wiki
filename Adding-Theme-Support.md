@@ -1,5 +1,7 @@
 Starting in [version 0.7](https://github.com/Automattic/amp-wp/tree/0.7), your theme can register support for `'amp'` in order to support "Native AMP" or "Paired Mode."
 
+This requires that you have a web host that allows you to install plugins, and that you then install and activate the [AMP for Wordpress](https://wordpress.org/plugins/amp/) plugin. Once you do, you will need to choose how you’d like to implement AMP on your site. Below are the different ways AMP can be enabled by the plugin.
+
 ## Native AMP
 Your entire site will use AMP ([demo screencast](https://youtu.be/eHZAoHjetn4), [example site](https://ampdemo.xwp.io/)).
 
