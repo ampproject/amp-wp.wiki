@@ -12,6 +12,7 @@
     * [Gutenberg Block Support](https://github.com/Automattic/amp-wp/wiki/Gutenberg-Block-Support)
     * [Commenting](https://github.com/Automattic/amp-wp/wiki/Commenting)
 * [Adding Theme Support](https://github.com/Automattic/amp-wp/wiki/Adding-Theme-Support) 
+* [Implementing Interactivity](https://github.com/Automattic/amp-wp/wiki/Implementing-Interactivity) 
 * [Adding Custom Shortcodes And Widgets](https://github.com/Automattic/amp-wp/wiki/Adding-Custom-Shortcodes-And-Widgets)
 * [Creating Forms That Submit POST Requests](https://github.com/Automattic/amp-wp/wiki/Creating-Forms-That-Submit-POST-Requests)
 * [Enqueuing Scripts And Using amp bind](https://github.com/Automattic/amp-wp/wiki/Enqueuing-Scripts-And-Using-amp-bind)
