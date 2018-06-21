@@ -250,6 +250,30 @@ Lastly, the CSS used for showing the expanded sub-menu can make use of the sibli
 }
 ```
 
+# Use Built-in AMP Actions
+
+AMP has built-in [actions and events](https://www.ampproject.org/docs/interaction_dynamic/amp-actions-and-events) which you can use by adding an `on` attribute to elements, similar to how you would add event handlers in JavaScript. In Twenty Seventeen, for example, there is a button in the nav bar on the homepage that smooth-scrolls you down to the first panel. In the core theme this is implemented by requiring the jQuery scrollTo plugin, jQuery itself, and then logic in the theme's `global.js` to use the plugin:
+
+```js
+// Non-AMP solution:
+$( '.menu-scroll-down' ).click( function( e ) {
+	e.preventDefault();
+	$( window ).scrollTo( '#primary', {
+		duration: 600,
+		offset: { top: menuTop - navigationOuterHeight }
+	});
+});
+```
+
+So there are three blocking scripts to achieve this one effect. In AMP this capability is built-in to the runtime so there is no need for any of these external script dependencies:
+
+```html
+<!-- AMP solution: -->
+<a href="#content" class="menu-scroll-down" on="tap:primary.scrollTo(duration=600)">
+    <span class="screen-reader-text">Scroll down to content</span>
+</a>
+```
+
 # Resources
 
 * See [pull request](https://github.com/xwp/wordpress-develop/pull/307) for adding AMP support for core themes.
