@@ -69,11 +69,11 @@ add_action( 'wp_enqueue_scripts', 'example_scripts' );
 
 Collapsed:
 
-![Hamburger menu collapsed](images/hamburger-menu-collapsed.png)
+> ![Hamburger menu collapsed](images/hamburger-menu-collapsed.png)
 
 Expanded:
 
-![Hamburger menu expanded](images/hamburger-menu-expanded.png)
+> ![Hamburger menu expanded](images/hamburger-menu-expanded.png)
 
 On many themes when the template is served in a narrow viewport (e.g. on mobile) the nav menu is hidden behind a “hamburger” button to reveal it. This usually involves enqueueing some jQuery-based JavaScript code that does:
 
@@ -123,7 +123,7 @@ Naturally if you intend to serve this markup in non-AMP responses as well, you w
 
 # Keyboard-Accessible Nav Sub-Menus
 
-![Nav sub-menu dropdowns](images/nav-sub-menu-dropdowns.png)
+> ![Nav sub-menu dropdowns](images/nav-sub-menu-dropdowns.png)
 
 When a site has a nav menu with a hierarchy of sub-menus, it is normal for these to be displayed as a series of dropdowns which are made visible when hovering of focusing on a menu item. If you want to access a tertiary sub-menu you can hover over the parent submenu item in the secondary sub-menu: the `:hover` applies to the entire element tree. However, if you are using the keyboard then `:focus` will not behave the same way. For this reason themes often use jQuery to toggle a `focus` class on each ancestor for whatever item is currently focused. This doesn't work in AMP since custom JavaScript is not allowed. Nevertheless, there is now a way to achieve the same effect just with CSS via the new `:focus-within` pseudo selector. Beware that this is not yet recognized in IE/Edge ([Can I Use?](https://caniuse.com/#feat=css-focus-within)), so if you are on a paired AMP site and want to have a JS solution in addition to an AMP one, you'll need to copy the ruleset specifically for using `:focus-within`. In the following example, the `focus` class continues to be used in non-AMP:
 
@@ -155,7 +155,7 @@ When a site has a nav menu with a hierarchy of sub-menus, it is normal for these
 
 # Nav Sub-Menu Toggle buttons
 
-![Nav sub-menu toggle buttons](images/nav-sub-menu-buttons.png)
+> ![Nav sub-menu toggle buttons](images/nav-sub-menu-buttons.png)
 
 The preceding example of sub-menu dropdowns is primarily a desktop use case. On mobile viewports it is common to have toggle buttons with each sub-menu to expand in a touch-friendly way. When JavaScript is not available, the buttons are not inserted and all of the sub-menus are shown as expanded. In AMP however, we can prevent showing all submenus expanded by limiting the CSS rule selector to only apply if JS is disabled *and* it is not an AMP response:
 
