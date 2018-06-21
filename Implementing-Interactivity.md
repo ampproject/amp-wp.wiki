@@ -274,8 +274,8 @@ So there are three blocking scripts to achieve this one effect. In AMP this capa
 </a>
 ```
 
-# Resources
+# References
 
-* See [pull request](https://github.com/xwp/wordpress-develop/pull/307) for adding AMP support for core themes.
-* See [pull request](https://github.com/Automattic/_s/pull/1286) for adding AMP support to the underscores starter theme.
-* See [WP Rig](https://wprig.io/) which has built-in support for AMP.
+* [Pull request](https://github.com/xwp/wordpress-develop/pull/307) for adding AMP support for core themes, including more theme-specific features than are covered in this page.
+* [Pull request](https://github.com/Automattic/_s/pull/1286) for adding AMP support to the underscores starter theme.
+* [WP Rig](https://wprig.io/) which has built-in support for AMP.
