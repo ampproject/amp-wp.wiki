@@ -1,0 +1,1 @@
+Please see [Legacy Templating And Customization](https://github.com/Automattic/amp-wp/wiki/Legacy-Templating-And-Customization)
