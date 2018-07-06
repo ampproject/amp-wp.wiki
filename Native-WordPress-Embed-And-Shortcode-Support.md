@@ -41,6 +41,7 @@ Post Embed | ✅
 [Twitter](http://twitter.com) Embed | ✅
 [VideoPress](http://videopress.com) Embed | ✅
 [Vimeo](http://vimeo.com) Embed | ✅
+[Vine](https://vine.co) | N/A | Vine has been retired, and is "in an archived state"
 [WordPress Plugin Directory](http://wordpress.org/plugins) Embed | ✅
 [WordPress.tv](http://wordpress.tv) Embed |  ✅
 [YouTube](http://youtube.com) Embed | ✅
