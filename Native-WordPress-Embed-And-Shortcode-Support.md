@@ -26,7 +26,7 @@ Post Embed | ✅
 [Mixcloud](http://mixcloud.com) Embed | ✅
 [Polldaddy](http://polldaddy.com) Embed | ✅
 [Photobucket](http://photobucket.com) Embed | N/A | Seemingly [not even supported](https://github.com/Automattic/amp-wp/issues/841#issuecomment-377036632) on native WordPress
-[Reddit](http://reddit.com) Embed | 🔸 | There's still a styling issue, probably related to [amphtml#11869](https://github.com/ampproject/amphtml/issues/11869)
+[Reddit](http://reddit.com) Embed | 🔸| There's still a styling issue, probably related to [amphtml#11869](https://github.com/ampproject/amphtml/issues/11869)
 [ReverbNation](http://reverbnation.com) Embed | ✅
 [Screencast](http://screencast.com) Embed | ❌ | Doesn't display on non-AMP or AMP URLs, due to use of `.swfs` file. See [#841 (comment)](https://github.com/Automattic/amp-wp/issues/841#issuecomment-368612165).
 [Scribd](http://scribd.com) Embed | ✅
@@ -50,3 +50,4 @@ Post Embed | ✅
  ✅ Supported
  🔸 Partially supported
   ❌ Not supported
+N/A Not supported in non-AMP or AMP
