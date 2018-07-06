@@ -12,7 +12,7 @@ Post Embed | ✅
 [Animoto](http://animoto.com) Video Embed | ✅
 [Cloudup](http://cloudup.com) Image Embed |✅
 [Cloudup](http://cloudup.com) Video Embed |  ✅
-[CollegeHumor](http://collegehumor.com) Video Embed | ❌
+[CollegeHumor](http://collegehumor.com) Video Embed | ❌| Due to an issue with CollegeHumor. "The embed attempts to load http content through an https amp-iframe src (amp-iframe requires https)." See [#841 (comment)](https://github.com/Automattic/amp-wp/issues/841#issuecomment-368612165).
 [DailyMotion](http://dailymotion.com) Video Embed | ✅
 [Facebook](http://facebook.com) Post Embed | ✅
 [Facebook](http://facebook.com) Video Embed | ✅
@@ -28,7 +28,7 @@ Post Embed | ✅
 [Photobucket](http://photobucket.com) Embed | N/A | Seemingly [not even supported](https://github.com/Automattic/amp-wp/issues/841#issuecomment-377036632) on native WordPress
 [Reddit](http://reddit.com) Embed | ✅
 [ReverbNation](http://reverbnation.com) Embed | ✅
-[Screencast](http://screencast.com) Embed | ❌ | Incompatible, due to use of `.swfs` file
+[Screencast](http://screencast.com) Embed | ❌ | Doesn't display on non-AMP or AMP URLs, due to use of `.swfs` file. See [#841 (comment)](https://github.com/Automattic/amp-wp/issues/841#issuecomment-368612165).
 [Scribd](http://scribd.com) Embed | ✅
 [SlideShare](http://slideshare.net) Embed | ✅
 [SmugMug](http://www.smugmug.com) Embed | ✅
