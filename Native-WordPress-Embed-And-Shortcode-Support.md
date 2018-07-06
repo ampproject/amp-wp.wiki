@@ -19,7 +19,7 @@ Post Embed | ✅
 [Flickr](http://flickr.com) Image Embed | ✅
 [Flickr](http://flickr.com) Video Embed | 🔸 | Thumbnail appears, but there's no video player
 [Funny Or Die](https://www.funnyordie.com) Video Embed | ✅
-[Hulu](https://hulu.com) Hulu Embed | N/A | Only shows a black box on non-AMP and AMP. See [#1218 (comment)](https://github.com/Automattic/amp-wp/pull/1218#issuecomment-399341678)
+[Hulu](https://hulu.com) Embed | N/A | Only shows a black box on non-AMP and AMP. See [#1218 (comment)](https://github.com/Automattic/amp-wp/pull/1218#issuecomment-399341678)
 [Instagram](http://instagram.com) Embed | ✅
 [Issuu](http://isuu.com) Embed |  ✅
 [Kickstarter](http://kickstarter.com) Embed |  ✅
