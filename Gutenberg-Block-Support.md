@@ -8,7 +8,7 @@ Block | Support | Notes
 [(Reusable) Block](https://github.com/WordPress/gutenberg/tree/ae117ef9fcecf8043e8ee459e1401c5b7bdfa1d0/core-blocks/block)  |  ✅|
 [Button](https://github.com/WordPress/gutenberg/tree/ae117ef9fcecf8043e8ee459e1401c5b7bdfa1d0/core-blocks/button)  |  ✅|
 [Categories](https://github.com/WordPress/gutenberg/tree/ae117ef9fcecf8043e8ee459e1401c5b7bdfa1d0/core-blocks/categories)  | ✅|
-[Categories With Dropdown](https://github.com/WordPress/gutenberg/tree/ae117ef9fcecf8043e8ee459e1401c5b7bdfa1d0/core-blocks/categories)  | ❌ | Selecting an `<option>` in the dropdown doesn't redirect to the category page and this outputs an [illegal script](https://github.com/WordPress/gutenberg/blob/master/blocks/library/categories/index.php#L70) that the validator reported. See Weston's solution for the [Categories widget](https://github.com/Automattic/amp-wp/blob/develop/includes/widgets/class-amp-widget-categories.php#L70).
+[Categories With Dropdown](https://github.com/WordPress/gutenberg/tree/ae117ef9fcecf8043e8ee459e1401c5b7bdfa1d0/core-blocks/categories)  | ✅|
 [Code](https://github.com/WordPress/gutenberg/tree/ae117ef9fcecf8043e8ee459e1401c5b7bdfa1d0/core-blocks/code)  |  ✅|
 [Columns](https://github.com/WordPress/gutenberg/tree/ae117ef9fcecf8043e8ee459e1401c5b7bdfa1d0/core-blocks/columns)  | ✅|
 [Cover Image](https://github.com/WordPress/gutenberg/tree/ae117ef9fcecf8043e8ee459e1401c5b7bdfa1d0/core-blocks/cover-image)  | ✅| 
