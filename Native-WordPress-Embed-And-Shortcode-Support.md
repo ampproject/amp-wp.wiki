@@ -23,7 +23,7 @@ Post Embed | ✅
 [Imgur](https://imgur.com) Embed | ✅ | Supported, see [#1218](https://github.com/Automattic/amp-wp/pull/1218)
 [Instagram](http://instagram.com) Embed | ✅
 [Issuu](http://isuu.com) Embed |  ✅
-[Kickstarter](http://kickstarter.com) Embed |  ✅
+[Kickstarter](http://kickstarter.com) Embed | N/A | Doesn't display on non-AMP or AMP, using either the "Project short link" or `iframe` URL from this [example project](https://www.kickstarter.com/projects/1848290061/spirits-the-soul-collector-part-1/widget).
 [MeetUp](http://meetup.com) Embed | ✅
 [Mixcloud](http://mixcloud.com) Embed | ✅
 [Polldaddy](http://polldaddy.com) Embed | ✅
