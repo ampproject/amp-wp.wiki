@@ -8,11 +8,64 @@ When you enable `amp` theme support, the plugin will re-use your theme's normal 
 
 To understand how your theme templates are served in AMP, it's important to know what is happening behind the scenes. Before the template starts rendering, the plugin registers all of the content [embed handlers](https://github.com/Automattic/amp-wp/tree/develop/includes/embeds) (as returned by [`amp_get_content_embed_handlers()`](https://github.com/Automattic/amp-wp/blob/634fbb8b95b9d716dba1c79beb6608930a1c1828/includes/amp-helper-functions.php#L537-L584)) so that any embeds (and shortcodes) have the opportunity to be output as AMP markup from the start (e.g. YouTube video as `<amp-youtube>` instead of as an `<iframe>`). In the same way, the `add_buffering_hooks()` method of each registered sanitizer (as returned by [`amp_get_content_sanitizers()`](https://github.com/Automattic/amp-wp/blob/634fbb8b95b9d716dba1c79beb6608930a1c1828/includes/amp-helper-functions.php#L586-L645)) will be called so that the sanitizers have the opportunity to add/remove any actions and filters for the AMP response to preemptively output valid AMP content (which is currently only used by the `AMP_Core_Theme_Sanitizer`).  The plugin then uses output buffering to capture the raw HTML template output by your theme. When the output has finished then the buffered HTML is then loaded into a `DOMDocument` and it is post-processed via the registered sanitizers to make sure that the response is valid AMP. The [sanitizers](https://github.com/Automattic/amp-wp/tree/develop/includes/sanitizers) are responsible for converting `img` into `amp-img` (via `AMP_Img_Sanitizer`), `iframe` into `amp-iframe` (via `AMP_Iframe_Sanitizer`), POST `form[action]` into `form[action-xhr]` (via `AMP_Form_Sanitizer`), among other such mappings.
 
-By far the most important sanitizers are [`AMP_Style_Sanitizer`](https://github.com/Automattic/amp-wp/blob/develop/includes/sanitizers/class-amp-style-sanitizer.php) and [`AMP_Tag_And_Attribute_Sanitizer`](https://github.com/Automattic/amp-wp/blob/develop/includes/sanitizers/class-amp-tag-and-attribute-sanitizer.php). These are always run after all of the other sanitizers have finished. Since AMP limits CSS to a single `style` element with a [max of 50KB](https://www.ampproject.org/docs/troubleshooting/validation_errors#stylesheet-too-long), the penultimate style sanitizer fetches all external stylesheets (except for whitelisted fonts), collects all `style` elements in the document, and creates style rules from inline `style` attributes. With these stylesheets collected, it will then parse them. The parsed stylesheet is processed to ensure that there are no invalid at-rules and no disallowed CSS properties; relative paths for background images will be made absolute and any `!important` qualifiers will be transformed into style rules with higher-specificity selectors. Once the CSS has been processed, the resulting stylesheets are then minified (to remove comments and extraneous whitespace) and then serialized into a data structure where the selectors of each declaration block have their class names, tag names, and IDs extracted. The resulting data is then stored in a transient (with cache key including an md5 hash of original stylesheet) since the parsing is relatively expensive. The style sanitizer then finally needs to construct the `style[amp-custom]` element to put into the `head`. If it determines that the total CSS would be more than 50KB then does “CSS tree shaking” to remove any rules that don't apply to the current page. It does this by comparing the element names, class, and IDs which are referenced in the selectors with those which actually exist in the current document. If there is no intersection between a selector and the document, then a selector is removed. If all selectors are removed from a declaration block, then the entire declaration block is removed. The CSS tree shaking is not done by default because there could be content dynamically-added to the page after the initial load which could then end up unstyled. The style sanitizer lets you explicitly prevent a selector from being removed by skipping the removal of any selector that is under known dynamic element containers (including `amp-list` and `amp-live-list`). In general, this CSS tree shaking is critical for themes and plugins to be served as AMP since they will almost always have more than 50KB. If after tree-shaking there is still more than 50KB, then any stylesheet that takes the total over 50KB will be omitted.
+By far the most important sanitizers are [`AMP_Style_Sanitizer`](https://github.com/Automattic/amp-wp/blob/develop/includes/sanitizers/class-amp-style-sanitizer.php) and [`AMP_Tag_And_Attribute_Sanitizer`](https://github.com/Automattic/amp-wp/blob/develop/includes/sanitizers/class-amp-tag-and-attribute-sanitizer.php). These are always run after all of the other sanitizers have finished. Since AMP limits CSS to a single `style` element with a [max of 50KB](https://www.ampproject.org/docs/troubleshooting/validation_errors#stylesheet-too-long), the penultimate style sanitizer fetches all external stylesheets (except for whitelisted fonts), collects all `style` elements in the document, and creates style rules from inline `style` attributes. With these stylesheets collected, it will then parse them. The parsed stylesheet is processed to ensure that there are no invalid at-rules and no disallowed CSS properties; relative paths for background images will be made absolute and any `!important` qualifiers will be transformed into style rules with higher-specificity selectors. Once the CSS has been processed, the resulting stylesheets are then minified (to remove comments and extraneous whitespace) and then serialized into a data structure where the selectors of each declaration block have their class names, tag names, and IDs extracted. The resulting data is then stored in a transient (with cache key including an md5 hash of original stylesheet) since the parsing is relatively expensive. The style sanitizer then finally needs to construct the `style[amp-custom]` element to put into the `head`. If it determines that the total CSS would be more than 50KB then does “CSS tree shaking” to remove any rules that don't apply to the current page. It does this by comparing the element names, class, and IDs which are referenced in the selectors with those which actually exist in the current document. If there is no intersection between a selector and the document, then a selector is removed. If all selectors are removed from a declaration block, then the entire declaration block is removed. The CSS tree shaking is not done by default because there could be content dynamically-added to the page after the initial load which could then end up unstyled. The style sanitizer lets you explicitly prevent a selector from being removed by skipping the removal of any selector that is under known dynamic element containers (including `amp-list` and `amp-live-list`). In general, this CSS tree shaking is critical for themes and plugins to be served as AMP since they will almost always have more than 50KB. If after tree-shaking there is still more than 50KB, then any stylesheet that takes the total over 50KB will be omitted. For this reason there is an admin setting for whether or not to render the admin bar in AMP responses, since it requires ~17KB of CSS.
 
-After the `AMP_Style_Sanitizer` finishes its changes to the `DOMDocument` then the `AMP_Tag_And_Attribute_Sanitizer` runs. This sanitizer is also known as the “whitelist sanitizer” and it serves as a catch-all for anything that did not get sanitized by the preceding sanitizers. The whitelist sanitizer removes any elements or attributes which would cause the response to be invalid AMP. In particular, this sanitizer will remove any `script` tags or JavaScript event handler attributes, since custom JavaScript is not allowed in AMP (at least, not in the traditional way). It actually uses the AMP validator specification to inform whether something is valid. With everything invalid then removed from the document, the plugin then [ensures](https://github.com/Automattic/amp-wp/blob/014e0a0c9af9702a1d7e6d3e58b52028b6168487/includes/class-amp-theme-support.php#L927-L1003) the minimal required markup is present (e.g. the meta viewport). 
+After the `AMP_Style_Sanitizer` finishes its changes to the `DOMDocument` then the `AMP_Tag_And_Attribute_Sanitizer` runs. This sanitizer is also known as the “whitelist sanitizer” and it serves as a catch-all for anything that did not get sanitized by the preceding sanitizers. The whitelist sanitizer removes any elements or attributes which would cause the response to be invalid AMP. In particular, this sanitizer will remove any `script` tags or JavaScript event handler attributes, since custom JavaScript is not allowed in AMP (at least, not in the traditional way). It actually uses the AMP validator specification to inform whether something is valid. With everything invalid then removed from the document, the plugin then [ensures](https://github.com/Automattic/amp-wp/blob/014e0a0c9af9702a1d7e6d3e58b52028b6168487/includes/class-amp-theme-support.php#L927-L1003) the minimal required markup is present (e.g. the meta viewport).
 
 👉 Not only does the whitelist sanitizer remove any markup that is not valid AMP but when it comes across an AMP component _it will automatically enqueue the required AMP components script to the page_. In the legacy templating when you used an AMP component outside the content you would have to manually make sure that the required script is included via the `amp_post_template_data` filter (see [example](https://wordpress.org/support/topic/the-tag-amp-ad-extension-js-script-appears-more-than-once-in-the-document/#post-10262578)). Now with theme support, however, if you want to use an `<amp-ad>` in your template, all you need to do is just use it: the plugin will automatically do `wp_enqueue_script( 'amp-ad' )` for you, essentially.
+
+## Conditional Template Support
+
+As of v1.0-beta there is now the ability for you to select which templates you want to be made available in AMP and which you do not. This applies both when you use the native mode and the paired mode. You could, for example, use native AMP on your singular templates (for posts and pages) but then serve non-AMP on all other templates. When you un-check the “Serve all templates as AMP regardless of what is being queried” checkbox, then a list of the main templates of your site are listed and organized according to the WordPress [Template Hierarchy](https://developer.wordpress.org/themes/basics/template-hierarchy/):
+
+![Supported templates](images/supported-templates.png)
+
+In addition to being able to opt-in to the templates you want to serve as AMP via the admin settings screen, you can also programmatically force which templates are enabled and which are disabled. For example, when adding `amp` theme support you can do the following to force singular template to be available in AMP and forbid the search results from being in AMP:
+
+```PHP
+add_theme_support( 'amp', array(
+	'templates_supported' => array(
+		'is_singular' => true,
+		'is_search' => true,
+	),
+) );
+```
+
+The checkboxes for these templates will be disabled in the UI. Any template conditions which are omitted will allow the user to opt-in or opt-out of AMP. You can also force AMP to be supported by all templates in a theme via the following, which will prevent the “Supported Templates” section from displaying any options at all:
+
+```PHP
+add_theme_support( 'amp', array(
+	'templates_supported' => 'all',
+) );
+```
+
+If you want to add new items to the template hierarchy, you can use the `amp_supportable_templates` filter. For example, to add more granularity to the date templates, you can do:
+
+```PHP
+add_filter( 'amp_supportable_templates', function( $templates ) {
+	$templates['is_year'] = array(
+		'label'  => __( 'Year', 'example' ),
+		'parent' => 'is_date',
+	);
+	return $templates;
+} );
+```
+
+Take note of the `parent` argument to ensure that you follow the template hierarchy for the template conditionals. In this case the array keys happen to be template conditional function name. You can also specify a `callback` for each supportable template for custom templates. For example, let's say you have a template that is outside the normal template hierarchy which you serve when the `custom` query var is present (and for which you serve a template at `template_redirect`). You can add a new supportable template option for this via:
+
+```PHP
+add_filter( 'amp_supportable_templates', function( $templates ) {
+	$templates['is_custom'] = array(
+		'label'    => __( 'Custom', 'example' ),
+		'callback' => function( WP_Query $query ) {
+			return false !== $query->get( 'custom', false );
+		},
+	);
+	return $templates;
+} );
+```
+
+The conditional template support was previously implemented via the `available_callback` argument, but this is now deprecated. Additionally, conditional template is now available in both paired and native modes, whereas previously it was only available in paired mode.
 
 ## Validation Handling
 
@@ -98,20 +151,19 @@ In addition to enabling the new paired mode via the admin screen, you can also f
 
 ```php
 add_theme_support( 'amp', array(
-	'template_dir' => './',
+	'paired' => true,
 ) );
 ```
 
-The value for `template_dir` here indicates that you intend to re-use all of the same theme templates as on your non-AMP pages. You can also supply a `template_dir` that pulls in AMP templates from another location, in case you want to make significant changes that isn't facilitated by adding `is_amp_endpoint()` checks in your main template files. In the following example, AMP is only made available for singular queries and the templates are loaded from the `amp-templates` directory in your theme:
+This will automatically re-use the main theme templates in the AMP responses when accessed via AMP-specific URLs. You can also supply a `template_dir` that pulls in AMP templates from another location, in case you want to make significant changes that isn't facilitated by adding `is_amp_endpoint()` checks in your main template files.
 
 ```php
 add_theme_support( 'amp', array(
-	'template_dir'       => 'amp-templates',
-	'available_callback' => 'is_singular',
+	'template_dir' => 'amp-templates',
 ) );
 ```
 
-However, it is recommended to use `is_amp_endpoint()` in your main templates to output different content for the AMP and non-AMP versions since this reduces duplication. For example:
+Note that this implies the `paired` mode. However, it is recommended to use `is_amp_endpoint()` in your main templates to output different content for the AMP and non-AMP versions since this reduces duplication. For example:
 
 ```php
 <button
@@ -139,15 +191,25 @@ add_theme_support( 'amp', array(
 ) );
 ```
 
+You can load AMP-specific templates by specifying a `template_dir` in native mode like you can do in paired mode via:
+
+```PHP
+add_theme_support( 'amp', array(
+   'paired'       => false, // Force native mode, since template_dir implies paired.
+   'template_dir' => 'amp-templates',
+) );
+```
+
 For examples of custom Native AMP themes, please see [AMP Adventures](https://github.com/xwp/travel) and [AMP News](https://github.com/xwp/ampnews). This [screencast](https://www.youtube.com/watch?v=eHZAoHjetn4) shows a working example of the AMP News theme.
 
 ## Theme support parameters for `amp`
 
 | Parameter  | Type  | Description  |
 |---|---|---|
-|`template_dir` | string | Required. The path to the custom AMP "Paired Mode" template(s), relative to your theme. In the example above, you would add an `amp-templates/` directory to the root of your theme, and place template(s) in it, like `single.php`. |
-|`available_callback` | callable | Recommended. This callback should return a boolean that indicates whether to use "Paired Mode." In the example above, only if the request `is_singular()` will this look for an AMP template in the `template_dir`. If this callback returns `false`, there will be no AMP version of the URL, and it won't look for templates in `template_dir`. If this `available_callback` parameter isn't present, it will still look in the `template_dir` for the AMP templates.
-|`comments_live_list` | boolean | Optional. Whether [amp-live-list](https://ampbyexample.com/components/amp-live-list/) will be used for comments. On making a comment, this will display the comment without a page refresh. If this parameter isn't present or is false, the page will refresh on making a comment. This also requires adding markup to your theme, please see this [wiki page](https://github.com/Automattic/amp-wp/wiki/Commenting#live-commenting-using-a-live-list).
+|`paired` | bool | Flag indicates when paired mode should be used. If absent will default to native unless `template_dir` is supplied. |
+|`template_dir` | string | The path to the custom AMP template(s), relative to your them, to use in native or paired modes. |
+| `templates_supported` | 'all' or array | When 'all' then every template in the theme will be supported in AMP. If an array, then it's a mapping of supportable template conditions to whether or not AMP is forced. |
+|`comments_live_list` | boolean | Whether [amp-live-list](https://ampbyexample.com/components/amp-live-list/) will be used for comments. On making a comment, this will display the comment without a page refresh. If this parameter isn't present or is false, the page will refresh on making a comment. This also requires adding markup to your theme, please see this [wiki page](https://github.com/Automattic/amp-wp/wiki/Commenting#live-commenting-using-a-live-list).
 
 ### References
 * Weston Ruter's [support post](https://wordpress.org/support/topic/displaying-wp-comments/#post-10104789) on "Paired Mode"
