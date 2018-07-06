@@ -17,7 +17,7 @@ Post Embed | ✅
 [Facebook](http://facebook.com) Post Embed | ✅
 [Facebook](http://facebook.com) Video Embed | ✅
 [Flickr](http://flickr.com) Image Embed | ✅
-[Flickr](http://flickr.com) Video Embed | 🔸 | Thumbnail appears, but there's no video player
+[Flickr](http://flickr.com) Video Embed | 🔸 | Thumbnail appears, but there's no video player. It outputs a `<script>` that's disallowed by AMP. Ryan sent a support email to Flickr, but hasn't heard back. See [#841 (comment)](https://github.com/Automattic/amp-wp/issues/841#issuecomment-377036632).
 [Funny Or Die](https://www.funnyordie.com) Video Embed | ✅
 [Hulu](https://hulu.com) Embed | N/A | Only shows a black box on non-AMP and AMP. See [#1218 (comment)](https://github.com/Automattic/amp-wp/pull/1218#issuecomment-399341678)
 [Imgur](https://imgur.com) Embed | ✅ | Supported, see [#1218](https://github.com/Automattic/amp-wp/pull/1218)
