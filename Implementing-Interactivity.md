@@ -1,4 +1,16 @@
-As noted in [Adding Theme Support](Adding-Theme-Support), the baseline experience after enabling AMP on an existing theme is that it largely behaves as if JavaScript is disabled in the user's browser. Many themes and plugins already have fallbacks in case JavaScript is not available so that will serve them well in AMP. In fact, while custom `script` tags are stripped from the response, any `noscript` elements will automatically get unwrapped in the response so their contents will be used in AMP (as of v1.0-beta1, see [#1226](https://github.com/Automattic/amp-wp/pull/1226)). Therefore, most of the work entailed is to progressively enhance a theme for AMP to restore features that were lost during this graceful no-JS degradation to AMP. These enhancements for AMP generally involve the use of modern CSS selectors (e.g. `:focus-within`), [AMP components](https://www.ampproject.org/docs/reference/components) (e.g. [`amp-carousel`](https://www.ampproject.org/docs/reference/components/amp-carousel) and [`amp-position-observer`](https://www.ampproject.org/docs/reference/components/amp-position-observer)), or AMP scripting via [`amp-bind`](https://www.ampproject.org/docs/reference/components/amp-bind). With these you can achieve full feature parity in AMP with the same interactivity you expect normally in a theme. This page documents some of the common solutions. In the following `example` is used as the theme slug/prefix.
+As noted in [Adding Theme Support](Adding-Theme-Support), the baseline experience after enabling AMP on an existing theme is that it largely behaves as if JavaScript is disabled in the user's browser. Many themes and plugins already have fallbacks in case JavaScript is not available so that will serve them well in AMP. In fact, while custom `script` tags are stripped from the response, any `noscript` elements will automatically get unwrapped in the response so their contents will be used in AMP (as of v1.0-beta1, see [#1226](https://github.com/Automattic/amp-wp/pull/1226)). For example, given this original HTML:
+
+```html
+<script src="https://example.com/script.js"></script>
+<noscript><iframe src="https://example.com/fallback/" width="200" height="200"></noscript>
+```
+The `noscript` will be unwrapped in AMP as:
+
+```html
+<amp-iframe src="https://example.com/fallback/" width="200" height="200" sandbox="allow-scripts allow-same-origin" layout="intrinsic" class="amp-wp-enforced-sizes"></amp-iframe>
+```
+
+Therefore, most of the work entailed is to progressively enhance a theme for AMP to restore features that were lost during this graceful no-JS degradation to AMP. These enhancements for AMP generally involve the use of modern CSS selectors (e.g. `:focus-within`), [AMP components](https://www.ampproject.org/docs/reference/components) (e.g. [`amp-carousel`](https://www.ampproject.org/docs/reference/components/amp-carousel) and [`amp-position-observer`](https://www.ampproject.org/docs/reference/components/amp-position-observer)), or AMP scripting via [`amp-bind`](https://www.ampproject.org/docs/reference/components/amp-bind). With these you can achieve full feature parity in AMP with the same interactivity you expect normally in a theme. This page documents some of the common solutions. In the following `example` is used as the theme slug/prefix.
 
 # Skip Enqueueing JavaScript
 
