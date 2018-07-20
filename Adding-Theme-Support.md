@@ -26,7 +26,7 @@ In addition to being able to opt-in to the templates you want to serve as AMP vi
 add_theme_support( 'amp', array(
 	'templates_supported' => array(
 		'is_singular' => true,
-		'is_search' => true,
+		'is_search' => false,
 	),
 ) );
 ```
