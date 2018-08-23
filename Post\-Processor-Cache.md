@@ -1,6 +1,6 @@
 To speed up responses, the AMP plugin leverages [WordPress' object cache](https://codex.wordpress.org/Class_Reference/WP_Object_Cache) to more quickly serve the AMP response for a WordPress URL that was previously transcoded and validated by the sanitizers in the post-processor phase of the plugin.  Each time the content on a page changes or a new URL is processed, the post-processing of the output buffer of the rendered template is cached for later retrieval.  We call this post-processor caching.
 
-## Automatically Disabling of the Response Cache
+## Automatically Disabling of the Post-Processor Cache
 
 Certain themes and plugins have randomly generated content.  The content can be created by a widget, shortcode, template, or Gutenberg block.  For example, the Twenty Seventeen theme uses a random generator for setting unique HTML ID attributes.
 
