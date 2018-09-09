@@ -130,9 +130,27 @@ add_filter( 'amp_validation_error', function( $validation_error ) {
 } );
 ```
 
-This will scrub the `nonce` string from being included in the validation error's properties so that the validation error will not vary by user or the current time. The one validation error can then be accepted and new duplicate validation errors for this script will not be raised.
+This will scrub the `nonce` string from being included in the validation error's properties so that the validation error will not vary by user or the current time. The one validation error can then be accepted and new duplicate validation errors for this script will not be raised. Alternatively, you can just decide to auto-accept the sanitization for such validation errors so they never appear in the UI to accept:
 
-The `amp_validation_error_sanitized` filter can then be used to pre-accept validation errors that you cannot fix yourself. For example, you may be creating a child theme of a parent theme which has a CSS at-rule which is not allowed in AMP. For example, Firefox supports a [`@document`](https://developer.mozilla.org/en-US/docs/Web/CSS/@document) rule which AMP does not allow, and you can automatically accept the validation error for sanitization by putting the following in your `functions.php` file:
+```php
+add_filter( 'amp_validation_error_sanitized', function( $sanitized, $error ) {
+	$is_random_script = (
+		AMP_Validation_Error_Taxonomy::INVALID_ELEMENT_CODE === $error['code']
+		&&
+		'script' === $error['node_name']
+		&&
+		isset( $error['text'] )
+		&&
+		preg_match( '/"nonce":".+?",?/', $error['text'] )
+	);
+	if ( $is_random_script ) {
+		$sanitized = true;
+	}
+	return $sanitized;
+}, 10, 2 );
+```
+
+The `amp_validation_error_sanitized` filter can also be used to pre-accept validation errors that you cannot fix yourself. For example, you may be creating a child theme of a parent theme which has a CSS at-rule which is not allowed in AMP. For example, Firefox supports a [`@document`](https://developer.mozilla.org/en-US/docs/Web/CSS/@document) rule which AMP does not allow, and you can automatically accept the validation error for sanitization by putting the following in your `functions.php` file:
 
 ```php
 add_filter( 'amp_validation_error_sanitized', function( $sanitized, $error ) {
