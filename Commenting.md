@@ -18,7 +18,13 @@ In the `comments.php` file, you'll need to wrap the [wp_list_comments()](https:/
  * Comments.php
  */
 ?>
-<amp-live-list id="amp-live-comments-list-<?php the_ID(); ?>" data-max-items-per-page="10000">
+<amp-live-list id="amp-live-comments-list-<?php the_ID(); ?>" data-max-items-per-page="10000"
+	<?php
+	if ( 'desc' !== get_option( 'comment_order' ) ) {
+		echo 'sort="ascending"';
+	};
+	?>
+>
 	<ol items class="comments__list">
 		<?php
 			wp_list_comments( array(
