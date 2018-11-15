@@ -95,3 +95,53 @@ Each analytics entry must include a unique array key and the following attribute
 - `type`: `(string)` one of the [valid vendors](https://github.com/ampproject/amphtml/blob/master/extensions/amp-analytics/amp-analytics.md#analytics-vendors) for amp-analytics.
 - `attributes`: `(array)` any [additional valid  attributes](https://github.com/ampproject/amphtml/blob/master/extensions/amp-analytics/amp-analytics.md#attributes) to add to the `amp-analytics` element.
 - `config_data`: `(array)` the [config data](https://github.com/ampproject/amphtml/blob/master/extensions/amp-analytics/amp-analytics.md#configuration) to include in the `amp-analytics` script tag. This is `json_encode`-d on output.
+
+### Filtering Analytics Data In ‘Native’ and ‘Paired’ Mode
+
+There’s a different filter for analytics data when there’s theme support. This could be from calling `add_theme_support( ‘amp’ )`, or from selecting ‘Native’ or ‘Paired’ from ‘AMP Settings’ > ‘Template Mode.’
+
+When in ‘Native’ or ‘Paired’ mode, you can use the filter [amp_analytics_entries](https://github.com/Automattic/amp-wp/blob/b7affeb6758a142178d411a39e0d445a47eadd9a/includes/amp-helper-functions.php#L558), though this will also apply if there’s no theme support. If you are implementing analytics within a plugin, you may want to use this filter as well as the legacy [amp_post_template_analytics](https://github.com/Automattic/amp-wp/blob/1b3bf237993de37eaa19be86d500a61e49759421/includes/admin/functions.php#L161) in order to accomodate ‘Classic’ mode sites as well as ‘Native’ and ‘Paired’ sites.
+
+The `amp_analytics_entries` filter’s only  parameter, `$analytics_entries`, is an array of associative array(s). Each associative array should have the following keys and values:
+
+| Key  | Value Type  | Value Description  |
+|---|---|---|
+| `'type'` | string | [Analytics vendor](https://www.ampproject.org/docs/analytics/analytics-vendors), like 'googleanalytics' or 'nielsen' |
+| `'config'` | string (valid JSON) | JSON-encoded data to be output inside the `<amp-analytics>` element's `<script type="application/json">` ([example](https://www.ampproject.org/docs/reference/components/amp-analytics#sending-data-to-an-analytics-vendor)) |
+
+Here’s an example use of this filter:
+
+```php
+/**
+* Filters the analytics data for <amp-analytics> elements.
+*
+* @link https://www.ampproject.org/docs/reference/components/amp-analytics
+*
+* @param array $analytics_entries[][] {
+*     An array of associative array(s) of the analytics entries to output.
+*
+*     @type string $type   The analytics vendor, like 'googleanalytics' or 'nielsen'.
+*     @type string $config JSON-encoded data to be output inside the <amp-analytics> element's <script type="application/json">.
+* }
+*/
+add_filter( 'amp_analytics_entries', function( $analytics_entries ) {
+	unset( $analytics_entries );
+	return array(
+		array(
+			'type'    => 'googleanalytics',
+			 'config' => wp_json_encode( array(
+				'requests' => array(
+				'pageview' => 'https://example.com/view',
+				),
+				'triggers' => array(
+					'trackPageview'   => array(
+						'on'      => 'visible',
+						'request' => 'pageview',
+					)
+				)
+			) )
+		)
+		// There could be another array() here, for another <amp-analytics> element.
+	);
+} );
+```
