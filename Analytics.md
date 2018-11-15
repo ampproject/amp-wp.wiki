@@ -36,7 +36,9 @@ top of the window below the title, and again the entry form is reloaded.
 
 ### Manually
 
-Alternatively, you can use the `amp_post_template_analytics` filter:
+In 'Classic' template mode, you can use the [amp_post_template_analytics](https://github.com/Automattic/amp-wp/blob/1b3bf237993de37eaa19be86d500a61e49759421/includes/admin/functions.php#L161) filter. This template mode is set either from selecting 'Classic' in 'AMP Settings' > 'Template Mode,' or from not calling `add_theme_support( 'amp' )`.
+
+See the [section below](https://github.com/Automattic/amp-wp/wiki/Analytics#filtering-analytics-data-in-native-and-paired-mode) if you're using 'Native' or 'Paired' mode.
 
 ```php
 add_filter( 'amp_post_template_analytics', 'xyz_amp_add_custom_analytics' );
@@ -140,7 +142,7 @@ add_filter( 'amp_analytics_entries', function( $analytics_entries ) {
 					)
 				)
 			) )
-		)
+		),
 		// There could be another array() here, for another <amp-analytics> element.
 	);
 } );
