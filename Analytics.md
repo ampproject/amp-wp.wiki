@@ -131,7 +131,7 @@ add_filter( 'amp_analytics_entries', function( $analytics_entries ) {
 			'type'   => 'googleanalytics',
 			'config' => wp_json_encode( array(
 				'requests' => array(
-				'pageview' => 'https://example.com/view',
+					'pageview' => 'https://example.com/view',
 				),
 				'triggers' => array(
 					'trackPageview'   => array(
