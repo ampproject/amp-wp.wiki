@@ -128,8 +128,8 @@ add_filter( 'amp_analytics_entries', function( $analytics_entries ) {
 	unset( $analytics_entries );
 	return array(
 		array(
-			'type'    => 'googleanalytics',
-			 'config' => wp_json_encode( array(
+			'type'   => 'googleanalytics',
+			'config' => wp_json_encode( array(
 				'requests' => array(
 				'pageview' => 'https://example.com/view',
 				),
