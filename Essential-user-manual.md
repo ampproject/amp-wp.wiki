@@ -1,5 +1,3 @@
-# Essential user manual
-
 ## Introduction to the tool
 ## Brief Gutenberg context
 ## References to Gutenberg docs
