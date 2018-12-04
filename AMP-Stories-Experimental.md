@@ -4,7 +4,8 @@
 ## Summary of capabilities
 ## Getting started
 
-Process for installing AMP Stories
+## How to experiment 
+(ie. process of checking out the AMP Stories branch)
 
 ## Creating your first story
 
