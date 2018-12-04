@@ -1,6 +1,21 @@
 ## Introduction to the tool
+
+**What are AMP Stories?**
+
+AMP Stories is a powerful visual format to bring interactivity with rich media content. Our goal with this experimental project is to harness the power of WordPress content creation tools to enable authoring of AMP Stories, as an immersive interactive visual format.
+
+**Why AMP Stories in WordPress?**
+
+* Content creation can be done with rich media management
+* AMP Stories benefits from existing architecture to support the content creation process
+* The new editor in WordPress 5.0 (code named Gutenberg) provides an ideal UX for building on as a framework
+
 ## Brief Gutenberg context
-## References to Gutenberg docs
+
+In Gutenberg, the new default editor for WordPress 5.0, everything is a block. This makes it easy to create rich post layouts, provide enhanced authoring tools (word count, color contrast, document outlines, etc.), and extend with custom blocks. 
+
+[Learn more about Gutenberg](https://wordpress.org/gutenberg/) 
+
 ## Summary of capabilities
 ## Getting started
 
