@@ -13,4 +13,12 @@ Once you have AMP Stories installed on your site (see Getting Started), you can 
 1. In the WordPress admin sidebar navigate to AMP Stories > Add New
 2. 
 
+test
+
+https://cdn-std.dprcdn.net/files/acc_607977/DF22eW
+
+test2
+
+![](https://cdn-std.dprcdn.net/files/acc_607977/DF22eW)
+
 ## Examples of how to use each of the features (i.e. how to add a background image, etc).
