@@ -2,7 +2,7 @@
 
 The AMP Stories Editor is an experiment in immersive storytelling. We’ve taken the current state of nested blocks in Gutenberg and applied a streamlined UX with the forward-facing technology of AMP components to create something wonderful.
 
-![](https://cdn-std.dprcdn.net/files/acc_607977/OFoAYX)
+![](https://cdn-std.dprcdn.net/files/acc_607977/wcahYN)
 
 ## Introduction
 
