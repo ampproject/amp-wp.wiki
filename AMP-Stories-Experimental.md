@@ -1,34 +1,75 @@
-## Introduction to the tool
+![](https://cdn-std.dprcdn.net/files/acc_607977/cYjlOd)
 
-**What are AMP Stories?**
+The AMP Stories Editor is an experiment in immersive storytelling. We’ve taken the current state of nested blocks in Gutenberg and applied a streamlined UX with the forward-facing technology of AMP components to create something wonderful.
 
-AMP Stories is a powerful visual format to bring interactivity with rich media content. Our goal with this experimental project is to harness the power of WordPress content creation tools to enable authoring of AMP Stories, as an immersive interactive visual format.
+![](https://cdn-std.dprcdn.net/files/acc_607977/OFoAYX)
 
-**Why AMP Stories in WordPress?**
+## Introduction
 
-* Content creation can be done with rich media management
-* AMP Stories benefits from existing architecture to support the content creation process
-* The new editor in WordPress 5.0 (code named Gutenberg) provides an ideal UX for building on as a framework
+### What are AMP Stories?
 
-## Brief Gutenberg context
+AMP Stories offer a powerful visual format to bring interactivity with rich media content. Our goal with this experimental project is to harness the power of WordPress content creation to enable authoring of AMP Stories as an immersive visual format.
 
-In Gutenberg, the new default editor for WordPress 5.0, everything is a block. This makes it easy to create rich post layouts, provide enhanced authoring tools (word count, color contrast, document outlines, etc.), and extend with custom blocks. 
+### Why AMP Stories in WordPress?
 
-[Learn more about Gutenberg](https://wordpress.org/gutenberg/) 
+WordPress as a platform brings the creation process of building AMP Stories to more users. 
+
+Building on top of WordPress, and specifically the new Gutenberg editor available in WordPress 5.0, allows the AMP Stories creation process to benefit from the rich media management architecture available in WordPress. 
+
+
+In Gutenberg everything is a block. This makes it easy to create rich post layouts, provide enhanced authoring tools (word count, color contrast, document outlines, etc.), and extend with custom blocks. 
+
+[Learn more about Gutenberg](https://wordpress.org/gutenberg/)
 
 ## Summary of capabilities
-## Getting started
 
-## How to experiment 
-(ie. process of checking out the AMP Stories branch)
+We’ve leveraged the automatic sanitization of HTML to AMP provided by the AMP plugin. Because AMP Stories are nested AMP components in an immersive visual format, quite a bit comes out of the box. This includes:
+
+* Creating and removing new AMP Story pages
+* Creating and removing new layers for your AMP Stories
+* Ordering layers and pages 
+* Managing your content overall as part of WordPress
+* Creating new elements for layers, such as headlines, paragraphs, videos, images.
+* Basic color management for elements, opacity
+* Quotes, emoji (yay!)
 
 ## Creating your first story
 
-Once you have AMP Stories installed on your site (see Getting Started), you can create your first story. 
+Once you have the AMP Stories branch of the AMP plugin installed, you can play with creating your first story. So, let’s get started!
 
-1. In the WordPress admin sidebar navigate to AMP Stories > Add New
-2. 
+**Step 1:** In the WordPress admin sidebar navigate to AMP Stories > Add New
 
-![](https://cdn-std.dprcdn.net/files/acc_607977/bCynFL)
+**Step 2:** You’ll now see an interface that may look familiar to you, using Gutenberg as its foundation. Here’s a quick snapshot of what’s going on:
 
-## Examples of how to use each of the features (i.e. how to add a background image, etc).
+![](https://cdn-std.dprcdn.net/files/acc_607977/jbK5b2)
+
+**Step 3:** From here let’s go ahead and add an image, with some text on top, to our first page. 
+
+![](https://cdn-std.dprcdn.net/files/acc_607977/S2BmxX)
+
+Step 4: Now, let’s add a second page to the story. You can just scroll down and see a button for adding a page. 
+
+![](http://wpango.com/QXrc7O)
+
+## Examples of features
+
+Following are a few short videos walking through some of the features in AMP Stories. Each links out to a YouTube video. 
+
+* [Walkthrough of the editor](https://youtu.be/5N3yWKFM9Zk)
+* [Re-arranging layers in AMP Stories]()
+* [Adding images](https://www.youtube.com/watch?v=Y5WucwTlGIM)
+* [Adding pages](https://youtu.be/8jeKqGzMnRI)
+* [Showcase of a complete story](https://studio.youtube.com/video/r_Rij2Q7sjk/edit)
+
+## Local Build Instructions for AMP Stories
+
+Some development may have occurred since we’ve last updated the formal release. We suggest you grab the latest development release by building your own, with these simple instructions:
+
+1. Inside a WordPress install with Gutenberg, set up a local development copy of the AMP plugin (see the [Contributing guidelines](https://github.com/Automattic/amp-wp/blob/develop/contributing.md#contributing) for the official build instructions.)
+1. If you haven’t yet, be sure to run `composer install` and `npm install` and `npm run` build to finish compiling the plugin.
+1. Get the freshest copy of all remote branches by running `git fetch`.
+1. Checkout a copy of the `amp-stories` branch by running `git checkout amp-stories`.
+1. Check for additional npm packages by running  `npm install`.
+1. Re-compile the plugin by running `npm run build`.
+
+That's it!
