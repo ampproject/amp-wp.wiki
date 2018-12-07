@@ -49,7 +49,7 @@ Once you have the AMP Stories branch of the AMP plugin installed, you can play w
 
 Step 4: Now, let’s add a second page to the story. You can just scroll down and see a button for adding a page. 
 
-![](http://wpango.com/QXrc7O)
+![](https://cdn-std.dprcdn.net/files/acc_607977/S2BmxX)
 
 ## Examples of features
 
