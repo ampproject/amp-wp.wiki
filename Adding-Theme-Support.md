@@ -1,1 +1,1 @@
-This page has [moved to amp-wp.org](https://amp-wp.org/documentation/how-the-plugin-works/amp-plugin-serving-strategies/)
+This page has [moved to amp-wp.org](https://amp-wp.org/documentation/how-the-plugin-works/amp-plugin-serving-strategies/).
