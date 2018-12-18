@@ -1,1 +1,1 @@
-### ## ### 
+Please read [plugin documentation](https://amp-wp.org/documentation/) on [amp-wp.org](https://amp-wp.org)
