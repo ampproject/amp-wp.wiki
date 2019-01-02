@@ -1,1 +1,1 @@
-**Notice:** These Wiki pages are obsolete. Please read [plugin documentation](https://amp-wp.org/documentation/) on [amp-wp.org](https://amp-wp.org)
+**Notice:** These Wiki pages are obsolete. Please read [plugin documentation](https://amp-wp.org/documentation/getting-started/) on [amp-wp.org](https://amp-wp.org)
