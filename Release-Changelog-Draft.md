@@ -3,8 +3,8 @@ For the full list of issues and pull requests in this release, please see the [1
 ## Conversion Sanitizers and Embed Handlers
 
 * ✨ Introduce new sanitizers to streamline theme support for nav menu mobile toggle and submenu dropdowns. See https://github.com/ampproject/amp-wp/pull/1745, https://github.com/ampproject/amp-wp/pull/1986. Props felixarntz.
-* Fix conversion of Facebook embeds. See https://github.com/ampproject/amp-wp/pull/1956. Props westonruter.
-* Add noscript fallbacks for img, audio, and video; improve audio conversion to amp-audio; add AMP `[fallback]` for amp-audio/amp-video. See https://github.com/ampproject/amp-wp/pull/1861. Props westonruter.
+* Expand and fix conversion of Facebook embeds. See https://github.com/ampproject/amp-wp/pull/1956. Props westonruter.
+* Add `noscript` fallbacks for `img`, `audio`, and `video`; improve `audio` conversion to `amp-audio`; add AMP `[fallback]` for amp-audio/amp-video. See https://github.com/ampproject/amp-wp/pull/1861. Props westonruter.
 * Add noscript iframe fallbacks for amp-iframe for no-JS browsers. See https://github.com/ampproject/amp-wp/pull/1913. Props westonruter.
 * Add ability to filter the normalized image URL used for dimension extraction. See https://github.com/ampproject/amp-wp/pull/1960. Props alexrah, westonruter.
 * Make IDs unique in cloned elements for sticky nav menu. See https://github.com/ampproject/amp-wp/pull/2009. Props westonruter.
