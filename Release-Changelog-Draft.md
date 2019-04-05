@@ -14,6 +14,7 @@ For the full list of issues and pull requests in this release, please see the [1
 
 ## Theme Support
 
+* ✨ Add support for service worker installed via PWA feature plugin; extend service worker to cache AMP CDN assets, cache Google Fonts, and cache images (following AMP by Example). See https://github.com/ampproject/amp-wp/pull/1261, https://github.com/ampproject/amp-wp/pull/2070, https://github.com/ampproject/amp-wp/pull/2074. Props westonruter, felixarntz.
 * Rebrand Paired mode as Transitional mode. See https://github.com/ampproject/amp-wp/pull/2034. Props felixarntz, westonruter.
 * Account for ambiguity in matching templates by incorporating template priority order from core. See https://github.com/ampproject/amp-wp/pull/1938. Props westonruter.
 * Use same regex as WordPress for template hierarchy filters. See https://github.com/ampproject/amp-wp/pull/1876. Props swissspidy.
