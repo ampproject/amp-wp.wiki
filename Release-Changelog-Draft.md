@@ -9,6 +9,7 @@ For the full list of issues and pull requests in this release, please see the [1
 * Add ability to filter the normalized image URL used for dimension extraction. See https://github.com/ampproject/amp-wp/pull/1960. Props alexrah, westonruter.
 * Make IDs unique in cloned elements for sticky nav menu. See https://github.com/ampproject/amp-wp/pull/2009. Props westonruter.
 * Add support for Archives widget block when displaying as dropdown; fix display of Categories block. See https://github.com/ampproject/amp-wp/pull/2018. Props westonruter.
+* Consider element attributes when determining if an parent element is empty and can be removed. See https://github.com/ampproject/amp-wp/pull/2051. Props westonruter.
 
 ## Theme Support
 
