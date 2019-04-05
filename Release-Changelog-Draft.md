@@ -51,12 +51,13 @@ For the full list of issues and pull requests in this release, please see the [1
 * Fix tests in environments where custom content dir is set and WP_HOME/WP_SITEURL is defined. See https://github.com/ampproject/amp-wp/pull/1848. Props westonruter, felixarntz.
 * Remove changelog from readme. See https://github.com/ampproject/amp-wp/pull/1872. Props swissspidy.
 * Instruct wp-dev-lib to check all files not just those in patch. See https://github.com/ampproject/amp-wp/pull/1822. Props westonruter.
-* Drop unnecessary sanitize_hex_color() polyfill. See https://github.com/ampproject/amp-wp/pull/1817. Props felixarntz.
+* Drop unnecessary `sanitize_hex_color()` polyfill. See https://github.com/ampproject/amp-wp/pull/1817. Props felixarntz.
 * Remove unused $args variable. See https://github.com/ampproject/amp-wp/pull/1835. Props paulschreiber.
 * Use constants instead of strings in AMP_Post_Meta_Box::sanitize_status(). See https://github.com/ampproject/amp-wp/pull/1805. Props paulschreiber.
 * Add required PHPUnit testsuite name. See https://github.com/ampproject/amp-wp/pull/1875. Props swissspidy.
 * Add Security Disclosures section from amphtml project to contributing.md. See https://github.com/ampproject/amp-wp/pull/1854. Props westonruter.
 * Run tests using PHP 7.3 on Travis CI. See https://github.com/ampproject/amp-wp/pull/1818. Props swissspidy.
+* Update `install-wp-tests.sh`. See https://github.com/ampproject/amp-wp/pull/2027. Props swissspidy.
 
 ## Misc
 
