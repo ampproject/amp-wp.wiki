@@ -12,6 +12,7 @@ For the full list of issues and pull requests in this release, please see the [1
 
 ## Theme Support
 
+* Rebrand Paired mode as Transitional mode. See https://github.com/ampproject/amp-wp/pull/2034. Props felixarntz, westonruter.
 * Account for ambiguity in matching templates by incorporating template priority order from core. See https://github.com/ampproject/amp-wp/pull/1938. Props westonruter.
 * Use same regex as WordPress for template hierarchy filters. See https://github.com/ampproject/amp-wp/pull/1876. Props swissspidy.
 * Add prototype service worker streaming for AMP documents. See https://github.com/ampproject/amp-wp/pull/1503. Props westonruter.
@@ -82,6 +83,7 @@ For the full list of issues and pull requests in this release, please see the [1
 
 ## Classic mode
 
+* Rebrand Classic mode as Reader mode; add optional “Exit Reader Mode” link to header. See https://github.com/ampproject/amp-wp/pull/2034. Props felixarntz, westonruter.
 * Add CSS style to support RTL language in frontend. See https://github.com/ampproject/amp-wp/pull/1674. Props mostafaabd.
 * Remove Merriweather font in favor of Georgia. See https://github.com/ampproject/amp-wp/pull/1748. Props westonruter.
 * Remove Powered by WordPress in classic footer template. See https://github.com/ampproject/amp-wp/pull/1837. Props westonruter.
