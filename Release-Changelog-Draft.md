@@ -96,6 +96,7 @@ For the full list of issues and pull requests in this release, please see the [1
 * Update allowed tags/attributes from spec in amphtml v1903070012530. See https://github.com/ampproject/amp-wp/pull/1951. Props westonruter.
 * Update amphtml from v1902072121410 to v1902191749350. See https://github.com/ampproject/amp-wp/pull/1891. Props westonruter.
 * Update AMP spec from v1811202257200 to v1902072121410. See https://github.com/ampproject/amp-wp/pull/1862. Props westonruter.
+* Update amphtml to v1903262220080. See https://github.com/ampproject/amp-wp/pull/2041. Props westonruter.
 
 # Props
 
