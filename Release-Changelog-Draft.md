@@ -66,6 +66,7 @@ For the full list of issues and pull requests in this release, please see the [1
 * Improve I18N strings. See https://github.com/ampproject/amp-wp/pull/1866. Props swissspidy.
 * Consolidate translator comments for forgotten URLs string. See https://github.com/ampproject/amp-wp/pull/1819. Props swissspidy.
 * Use home_url() instead of site_url() where applicable. See https://github.com/ampproject/amp-wp/pull/1816. Props felixarntz, westonruter.
+* Fix printing of PHP upgrade notice. See https://github.com/ampproject/amp-wp/pull/2071. Props westonruter.
 
 ## Dependencies
 
