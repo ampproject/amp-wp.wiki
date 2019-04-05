@@ -70,6 +70,7 @@ For the full list of issues and pull requests in this release, please see the [1
 * Use home_url() instead of site_url() where applicable. See https://github.com/ampproject/amp-wp/pull/1816. Props felixarntz, westonruter.
 * Fix printing of PHP upgrade notice. See https://github.com/ampproject/amp-wp/pull/2071. Props westonruter.
 * Remove stray semicolon in `AMP_Analytics_Options_Submenu`. See https://github.com/ampproject/amp-wp/pull/2037. Props swissspidy.
+* Discontinue showing theme support admin pointer in 1.1. See https://github.com/ampproject/amp-wp/pull/2059. Props westonruter.
 
 ## Dependencies
 
