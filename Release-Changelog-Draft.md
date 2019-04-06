@@ -1,33 +1,50 @@
+
+# v1.1
+
 For the full list of issues and pull requests in this release, please see the [1.1 milestone](https://github.com/ampproject/amp-wp/milestone/10?closed=1).
+
+## Headline Changes
+
+* Introduce theme support flags to streamline implementation of nav menu mobile toggle and submenu dropdowns. See https://github.com/ampproject/amp-wp/pull/1745, https://github.com/ampproject/amp-wp/pull/1986. Props felixarntz.
+* Definitively fix issues with images in AMP not visually matching non-AMP version (e.g. with stretching or oversizing). See https://github.com/ampproject/amp-wp/pull/2036. Props westonruter.
+* Add support for service worker installed via [PWA feature plugin](https://github.com/xwp/pwa-wp/); extend service worker to cache AMP CDN assets, cache Google Fonts, and cache images (following AMP by Example). See https://github.com/ampproject/amp-wp/pull/1261, https://github.com/ampproject/amp-wp/pull/2070, https://github.com/ampproject/amp-wp/pull/2074. Props westonruter, felixarntz.
+* Rebrand Paired mode as Transitional mode. See https://github.com/ampproject/amp-wp/pull/2034. Props felixarntz, westonruter.
+* Rebrand Classic mode as Reader mode; add optional “Exit Reader Mode” link to header. See https://github.com/ampproject/amp-wp/pull/2034. Props felixarntz, westonruter.
 
 ## Conversion Sanitizers and Embed Handlers
 
-* ✨ Introduce new sanitizers to streamline theme support for nav menu mobile toggle and submenu dropdowns. See https://github.com/ampproject/amp-wp/pull/1745, https://github.com/ampproject/amp-wp/pull/1986. Props felixarntz.
-* Definitively fix issues with images in AMP not visually matching non-AMP version (e.g. with stretching or oversizing). See https://github.com/ampproject/amp-wp/pull/2036. Props westonruter. 
 * Expand and fix conversion of Facebook embeds. See https://github.com/ampproject/amp-wp/pull/1956. Props westonruter.
-* Add `noscript` fallbacks for `img`, `audio`, and `video`; improve `audio` conversion to `amp-audio`; add AMP `[fallback]` for amp-audio/amp-video. See https://github.com/ampproject/amp-wp/pull/1861. Props westonruter.
-* Add noscript iframe fallbacks for amp-iframe for no-JS browsers. See https://github.com/ampproject/amp-wp/pull/1913. Props westonruter.
-* Add ability to filter the normalized image URL used for dimension extraction. See https://github.com/ampproject/amp-wp/pull/1960. Props alexrah, westonruter.
-* Make IDs unique in cloned elements for sticky nav menu. See https://github.com/ampproject/amp-wp/pull/2009. Props westonruter.
+* Enqueue component scripts for attributes that require extensions (e.g. `amp-lightbox-gallery` for `amp-img[lightbox]`). See https://github.com/ampproject/amp-wp/pull/1855. Props westonruter.
+* Add `noscript` fallbacks for `amp-img`, `amp-audio`, `amp-video`, and `amp-iframe` (containing the original non-AMP elements); improve `audio` conversion to `amp-audio`; add AMP `[fallback]` for `amp-audio`/`amp-video`. See https://github.com/ampproject/amp-wp/pull/1861, https://github.com/ampproject/amp-wp/pull/1913. Props westonruter.
+* Introduce filter to normalize image URLs used for dimension extraction. See https://github.com/ampproject/amp-wp/pull/1960. Props alexrah, westonruter.
+* Make element IDs unique in cloned elements for sticky nav menu in Twenty Seventeen. See https://github.com/ampproject/amp-wp/pull/2009. Props westonruter.
 * Add support for Archives widget block when displaying as dropdown; fix display of Categories block. See https://github.com/ampproject/amp-wp/pull/2018. Props westonruter.
-* Consider element attributes when determining if an parent element is empty and can be removed. See https://github.com/ampproject/amp-wp/pull/2051. Props westonruter.
+* Prevent over-eager removal of parents of invalid elements by considering attributes. See https://github.com/ampproject/amp-wp/pull/2051. Props westonruter.
+* Eliminate comments walker in favor of comments sanitizer. See https://github.com/ampproject/amp-wp/pull/1878. Props swissspidy, westonruter.
 
 ## Theme Support
 
-* ✨ Add support for service worker installed via PWA feature plugin; extend service worker to cache AMP CDN assets, cache Google Fonts, and cache images (following AMP by Example). See https://github.com/ampproject/amp-wp/pull/1261, https://github.com/ampproject/amp-wp/pull/2070, https://github.com/ampproject/amp-wp/pull/2074. Props westonruter, felixarntz.
-* Rebrand Paired mode as Transitional mode. See https://github.com/ampproject/amp-wp/pull/2034. Props felixarntz, westonruter.
-* Account for ambiguity in matching templates by incorporating template priority order from core. See https://github.com/ampproject/amp-wp/pull/1938. Props westonruter.
+* Fix ambiguity in matching templates by incorporating template priority order from core. See https://github.com/ampproject/amp-wp/pull/1938. Props westonruter.
 * Use same regex as WordPress for template hierarchy filters. See https://github.com/ampproject/amp-wp/pull/1876. Props swissspidy.
 * Add prototype service worker streaming for AMP documents. See https://github.com/ampproject/amp-wp/pull/1503. Props westonruter.
-* Eliminate comments walker in favor of comments sanitizer. See https://github.com/ampproject/amp-wp/pull/1878. Props swissspidy, westonruter.
 * Prevent serving AMP for post embeds. See https://github.com/ampproject/amp-wp/pull/1934. Props westonruter.
+
+## Reader Mode
+
+* Add CSS style to support RTL language in frontend. See https://github.com/ampproject/amp-wp/pull/1674. Props mostafaabd.
+* Remove Merriweather font in favor of Georgia, eliminating external stylesheet to improve performance. See https://github.com/ampproject/amp-wp/pull/1748. Props westonruter.
+* Remove “Powered by WordPress” in classic footer template. See https://github.com/ampproject/amp-wp/pull/1837. Props westonruter.
+
+## URLs
+
 * Use more permanent redirects for AMP URLs. See https://github.com/ampproject/amp-wp/pull/1857. Props westonruter.
-* Add ETag to post-processor response with support for 304 status. See https://github.com/ampproject/amp-wp/pull/1481. Props westonruter.
-* Add double quotes around the ETag header value; recognize multiple quoted ETags in If-None-Match header. See https://github.com/ampproject/amp-wp/pull/1829. Props ataylorme, westonruter.
+* Add `ETag` to post-processor response with support for 304 status. See https://github.com/ampproject/amp-wp/pull/1481. Props westonruter.
+* Add double quotes around the `ETag` header value; recognize multiple quoted `ETag`s in `If-None-Match` header. See https://github.com/ampproject/amp-wp/pull/1829. Props ataylorme, westonruter.
+* Use of use `home_url()` instead of `site_url()` where applicable. See https://github.com/ampproject/amp-wp/pull/1816. Props felixarntz, westonruter.
+* Avoid infinite URL space under `/amp/` endpoint in classic mode. See https://github.com/ampproject/amp-wp/pull/1846. Props westonruter.
 
 ## Validation and Compatibility Tool
 
-* Enqueue component scripts for attributes that require extensions (e.g. `amp-lightbox-gallery` for `amp-img[lightbox]`). See https://github.com/ampproject/amp-wp/pull/1855. Props westonruter.
 * Add source information for Embeds; discontinue extracting iframe from paragraphs. See https://github.com/ampproject/amp-wp/pull/1468. Props westonruter.
 * Add Must-Use Plugins source in summaries. See https://github.com/ampproject/amp-wp/pull/1469. Props westonruter.
 * Improve AMP validation performance by not needlessly doing output buffering on filter calls. See https://github.com/ampproject/amp-wp/pull/1795. Props westonruter, felixarntz.
@@ -36,47 +53,49 @@ For the full list of issues and pull requests in this release, please see the [1
 ## CSS Processing
 
 * Fix tree shaking for dynamically-added class names. See https://github.com/ampproject/amp-wp/pull/1959. Props westonruter.
-* Add tree shaking for :lang() selectors. See https://github.com/ampproject/amp-wp/pull/1901. Props westonruter.
-* Prevent tree-shaking class names for amp-geo when component on page. See https://github.com/ampproject/amp-wp/pull/2017. Props westonruter.
-* Update PHP-CSS-Parser to 8.3.0. See https://github.com/ampproject/amp-wp/pull/1842. Props westonruter.
+* Add tree shaking for `:lang()` selectors. See https://github.com/ampproject/amp-wp/pull/1901. Props westonruter.
+* Prevent tree-shaking class names for `amp-geo` when component on page. See https://github.com/ampproject/amp-wp/pull/2017. Props westonruter.
 * Strip old-school CDATA and HTML comments from XHTML-compatible style elements. See https://github.com/ampproject/amp-wp/pull/1844. Props westonruter.
-* Suppress `style[amp-custom]` manifest HTML comment when not WP_DEBUG. See https://github.com/ampproject/amp-wp/pull/1843. Props westonruter, swissspidy.
-* Exclude duplicate stylesheets from amp-custom style manifest. See https://github.com/ampproject/amp-wp/pull/1858. Props westonruter.
+* Suppress `style[amp-custom]` manifest HTML comment when not `WP_DEBUG`. See https://github.com/ampproject/amp-wp/pull/1843. Props westonruter, swissspidy.
+* Exclude duplicate stylesheets from `amp-custom` style manifest. See https://github.com/ampproject/amp-wp/pull/1858. Props westonruter.
 * Fall-back to HTTP request whenever stylesheet is not found locally or a dynamic resource. See https://github.com/ampproject/amp-wp/pull/1852. Props westonruter, felixarntz.
 * Improve grammar in description of tree shaking option. See https://github.com/ampproject/amp-wp/pull/1802. Props danielmcclure.
 
 ## Infrastructure, Technical Debt, and Code Cleanup
 
-* ✨ Update coding standards and fix all violations. See https://github.com/ampproject/amp-wp/pull/1810. Props felixarntz, westonruter.
-* Check if WP_CLI is defined and true before registering a WP-CLI command. See https://github.com/ampproject/amp-wp/pull/1746. Props srtfisher.
+* Update coding standards and fix all violations. See https://github.com/ampproject/amp-wp/pull/1810. Props felixarntz, westonruter.
+* Check if `WP_CLI` is defined and true before registering a WP-CLI command. See https://github.com/ampproject/amp-wp/pull/1746. Props srtfisher.
 * Work around edge case combination of PHP 7.2+ with old ICU version. See https://github.com/ampproject/amp-wp/pull/1987. Props swissspidy.
-* Fix tests in environments where custom content dir is set and WP_HOME/WP_SITEURL is defined. See https://github.com/ampproject/amp-wp/pull/1848. Props westonruter, felixarntz.
-* Remove changelog from readme. See https://github.com/ampproject/amp-wp/pull/1872. Props swissspidy.
+* Fix tests in environments where custom content directory is set and `WP_HOME`/`WP_SITEURL` is defined. See https://github.com/ampproject/amp-wp/pull/1848. Props westonruter, felixarntz.
 * Instruct wp-dev-lib to check all files not just those in patch. See https://github.com/ampproject/amp-wp/pull/1822. Props westonruter.
 * Drop unnecessary `sanitize_hex_color()` polyfill. See https://github.com/ampproject/amp-wp/pull/1817. Props felixarntz.
-* Remove unused $args variable. See https://github.com/ampproject/amp-wp/pull/1835. Props paulschreiber.
-* Use constants instead of strings in AMP_Post_Meta_Box::sanitize_status(). See https://github.com/ampproject/amp-wp/pull/1805. Props paulschreiber.
+* Remove unused `$args` variable. See https://github.com/ampproject/amp-wp/pull/1835. Props paulschreiber.
+* Use constants instead of strings in `AMP_Post_Meta_Box::sanitize_status()`. See https://github.com/ampproject/amp-wp/pull/1805. Props paulschreiber.
 * Add required PHPUnit testsuite name. See https://github.com/ampproject/amp-wp/pull/1875. Props swissspidy.
-* Add Security Disclosures section from amphtml project to contributing.md. See https://github.com/ampproject/amp-wp/pull/1854. Props westonruter.
+* Add Security Disclosures section from amphtml project to `contributing.md`. See https://github.com/ampproject/amp-wp/pull/1854. Props westonruter.
 * Run tests using PHP 7.3 on Travis CI. See https://github.com/ampproject/amp-wp/pull/1818. Props swissspidy.
 * Update `install-wp-tests.sh`. See https://github.com/ampproject/amp-wp/pull/2027. Props swissspidy.
-
-## Misc
-
-* Use JSON_UNESCAPED_UNICODE for schema.org JSON data. See https://github.com/ampproject/amp-wp/pull/1997. Props ziodave.
-* Use JSON_UNESCAPED_UNICODE for comment state if available. See https://github.com/ampproject/amp-wp/pull/1811. Props swissspidy.
-* Fix warning triggered when filtering kses allowed attributes. See https://github.com/ampproject/amp-wp/pull/1976. Props fumikito.
-* Fix invoking is_amp_endpoint() when there is no WP_Query. See https://github.com/ampproject/amp-wp/pull/1930. Props westonruter.
-* Improve I18N strings. See https://github.com/ampproject/amp-wp/pull/1866. Props swissspidy.
-* Consolidate translator comments for forgotten URLs string. See https://github.com/ampproject/amp-wp/pull/1819. Props swissspidy.
-* Use home_url() instead of site_url() where applicable. See https://github.com/ampproject/amp-wp/pull/1816. Props felixarntz, westonruter.
-* Fix printing of PHP upgrade notice. See https://github.com/ampproject/amp-wp/pull/2071. Props westonruter.
-* Remove stray semicolon in `AMP_Analytics_Options_Submenu`. See https://github.com/ampproject/amp-wp/pull/2037. Props swissspidy.
 * Discontinue showing theme support admin pointer in 1.1. See https://github.com/ampproject/amp-wp/pull/2059. Props westonruter.
+
+## I18N
+
+* Improve I18N strings. See https://github.com/ampproject/amp-wp/pull/1866. Props swissspidy.
+* Improve readability of non-ASCII characters in Schema.org metadata by using `JSON_UNESCAPED_UNICODE`. See https://github.com/ampproject/amp-wp/pull/1997. Props ziodave.
+* Consolidate translator comments for forgotten URLs string. See https://github.com/ampproject/amp-wp/pull/1819. Props swissspidy.
+* Remove changelog from readme to facilitate translation. See https://github.com/ampproject/amp-wp/pull/1872. Props swissspidy.
+* Fix displaying commenter name when contains accented characters by using `JSON_UNESCAPED_UNICODE`. See https://github.com/ampproject/amp-wp/pull/1811. Props swissspidy.
+
+## Misc Bugfixes
+
+* Fix printing of PHP upgrade notice. See https://github.com/ampproject/amp-wp/pull/2071. Props westonruter.
+* Fix stray semicolon in `AMP_Analytics_Options_Submenu`. See https://github.com/ampproject/amp-wp/pull/2037. Props swissspidy.
+* Fix warning triggered when filtering Kses allowed attributes. See https://github.com/ampproject/amp-wp/pull/1976. Props fumikito.
+* Fix invoking `is_amp_endpoint()` when there is no `WP_Query`. See https://github.com/ampproject/amp-wp/pull/1930. Props westonruter.
 
 ## Dependencies
 
 * Configure Renovate, pin dependencies, and keep dependencies up to date. See https://github.com/ampproject/amp-wp/pull/1712, https://github.com/ampproject/amp-wp/pull/1752, https://github.com/ampproject/amp-wp/pull/1942, and [many others](https://github.com/ampproject/amp-wp/pulls?utf8=%E2%9C%93&q=is%3Apr+milestone%3Av1.1+is%3Aclosed+author%3Arenovate-bot). Props renovate-bot.
+* Update PHP-CSS-Parser to 8.3.0. See https://github.com/ampproject/amp-wp/pull/1842. Props westonruter.
 * Switch to installing wp-dev-lib via composer instead of via submodule. See https://github.com/ampproject/amp-wp/pull/1131. Props westonruter, kasparsd, felixarntz.
 * Update ESLint configuration. See https://github.com/ampproject/amp-wp/pull/1870. Props swissspidy.
 * Update Webpack to v4, install webpack-cli. See https://github.com/ampproject/amp-wp/pull/1869. Props swissspidy.
@@ -84,19 +103,11 @@ For the full list of issues and pull requests in this release, please see the [1
 * Bump 'Tested up to' in readme.txt to WordPress 5.1. See https://github.com/ampproject/amp-wp/pull/1923. Props westonruter.
 * Use version 2.0 of WPCS. See https://github.com/ampproject/amp-wp/pull/1868. Props swissspidy.
 * Add missing FasterImage and Stream vendor dependencies in builds. See https://github.com/ampproject/amp-wp/pull/1841. Props westonruter.
-* Add PHP Extension dependencies to composer.json. See https://github.com/ampproject/amp-wp/pull/1992. Props swissspidy.
-* Run npm audit fix. See https://github.com/ampproject/amp-wp/pull/1892. Props swissspidy.
+* Add PHP extension dependencies to `composer.json`. See https://github.com/ampproject/amp-wp/pull/1992. Props swissspidy.
+* Run `npm audit fix`. See https://github.com/ampproject/amp-wp/pull/1892. Props swissspidy.
 * Pin npm-run-all to 4.1.5. See https://github.com/ampproject/amp-wp/pull/1890. Props westonruter.
 
-## Classic mode
-
-* Rebrand Classic mode as Reader mode; add optional “Exit Reader Mode” link to header. See https://github.com/ampproject/amp-wp/pull/2034. Props felixarntz, westonruter.
-* Add CSS style to support RTL language in frontend. See https://github.com/ampproject/amp-wp/pull/1674. Props mostafaabd.
-* Remove Merriweather font in favor of Georgia. See https://github.com/ampproject/amp-wp/pull/1748. Props westonruter.
-* Remove Powered by WordPress in classic footer template. See https://github.com/ampproject/amp-wp/pull/1837. Props westonruter.
-* Avoid infinite URL space under /amp/ endpoint in classic mode. See https://github.com/ampproject/amp-wp/pull/1846. Props westonruter.
-
-## Spec Updates
+## AMP Spec Updates
 
 * Update allowed tags/attributes from spec in amphtml 1903141753530. See https://github.com/ampproject/amp-wp/pull/2004. Props westonruter.
 * Update allowed tags/attributes from spec in amphtml v1903070012530. See https://github.com/ampproject/amp-wp/pull/1951. Props westonruter.
@@ -104,7 +115,7 @@ For the full list of issues and pull requests in this release, please see the [1
 * Update AMP spec from v1811202257200 to v1902072121410. See https://github.com/ampproject/amp-wp/pull/1862. Props westonruter.
 * Update amphtml to v1903262220080. See https://github.com/ampproject/amp-wp/pull/2041. Props westonruter.
 
-# Props
+## Props
 
 Thanks to the code contributors to this release: 
 
@@ -127,7 +138,7 @@ Thanks as well to those who [reported issues](https://github.com/ampproject/amp-
 
 ----
 
-# How to prepare
+# How to Prepare Changelog
 
 List all pull requests in a given milestone, excluding those which have the `changelogged` label: https://github.com/ampproject/amp-wp/pulls?utf8=%E2%9C%93&q=is%3Apr+milestone%3Av1.1+is%3Aclosed+sort%3Acreated-asc+-label%3Achangelogged
 
@@ -156,4 +167,4 @@ Paste into a markdown document. For each pull request, open and determine if pro
 
 Then mark the checkbox in the pull request list and move on to the next.
 
-When done with the page, add the changelogged label to all PRs on the page, and move on to the next.
+When done with the page, add the `changelogged` label to all PRs on the page, and move on to the next.
