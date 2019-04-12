@@ -9,7 +9,7 @@ For the full list of issues and pull requests in this release, please see the [1
 * Introduce theme support flags to streamline implementation of nav menu mobile toggle and submenu dropdowns. See https://github.com/ampproject/amp-wp/pull/1745, https://github.com/ampproject/amp-wp/pull/1986. Props felixarntz.
 * Definitively fix issues with images in AMP not visually matching non-AMP version (e.g. with stretching or oversizing). See https://github.com/ampproject/amp-wp/pull/2036. Props westonruter.
 * Add support for service worker installed via [PWA feature plugin](https://github.com/xwp/pwa-wp/); extend service worker to cache AMP CDN assets, cache Google Fonts, and cache images (following AMP by Example). See https://github.com/ampproject/amp-wp/pull/1261, https://github.com/ampproject/amp-wp/pull/2070, https://github.com/ampproject/amp-wp/pull/2074. Props westonruter, felixarntz.
-* Rebrand Paired mode as Transitional mode. See https://github.com/ampproject/amp-wp/pull/2034. Props felixarntz, westonruter.
+* Rebrand Paired mode as Transitional mode. See https://github.com/ampproject/amp-wp/pull/2034, https://github.com/ampproject/amp-wp/pull/2089, https://github.com/ampproject/amp-wp/pull/2116. Props felixarntz, westonruter, albertomedina.
 * Rebrand Classic mode as Reader mode; add optional “Exit Reader Mode” link to header. See https://github.com/ampproject/amp-wp/pull/2034. Props felixarntz, westonruter.
 
 ## Conversion Sanitizers and Embed Handlers
@@ -22,6 +22,7 @@ For the full list of issues and pull requests in this release, please see the [1
 * Add support for Archives widget block when displaying as dropdown; fix display of Categories block. See https://github.com/ampproject/amp-wp/pull/2018. Props westonruter.
 * Prevent over-eager removal of parents of invalid elements by considering attributes. See https://github.com/ampproject/amp-wp/pull/2051. Props westonruter.
 * Eliminate comments walker in favor of comments sanitizer. See https://github.com/ampproject/amp-wp/pull/1878. Props swissspidy, westonruter.
+* Prevent placeholder blocks for audio and image from causing validation errors. See https://github.com/ampproject/amp-wp/pull/2090. Props westonruter.
 
 ## Theme Support
 
@@ -53,6 +54,8 @@ For the full list of issues and pull requests in this release, please see the [1
 
 ## CSS Processing
 
+* Add attribute-based CSS selector tree shaking. See https://github.com/ampproject/amp-wp/pull/2080. Props westonruter.
+* Expand externalization of `data:` URLs in `@font-face` rules, which further reduces total CSS in Twenty Nineteen. See https://github.com/ampproject/amp-wp/pull/2079. Props westonruter.
 * Fix tree shaking for dynamically-added class names. See https://github.com/ampproject/amp-wp/pull/1959. Props westonruter.
 * Add tree shaking for `:lang()` selectors. See https://github.com/ampproject/amp-wp/pull/1901. Props westonruter.
 * Prevent tree-shaking class names for `amp-geo` when component on page. See https://github.com/ampproject/amp-wp/pull/2017. Props westonruter.
@@ -102,7 +105,7 @@ For the full list of issues and pull requests in this release, please see the [1
 * Update Webpack to v4, install webpack-cli. See https://github.com/ampproject/amp-wp/pull/1869. Props swissspidy.
 * Bump minimum PHP version requirement to 5.4 and include FasterImage library dynamically. See https://github.com/ampproject/amp-wp/pull/1809. Props felixarntz, westonruter.
 * Bump 'Tested up to' in readme.txt to WordPress 5.1. See https://github.com/ampproject/amp-wp/pull/1923. Props westonruter.
-* Use version 2.0 of WPCS. See https://github.com/ampproject/amp-wp/pull/1868. Props swissspidy.
+* Use version 2.1 of WPCS. See https://github.com/ampproject/amp-wp/pull/1868, https://github.com/ampproject/amp-wp/pull/2108. Props swissspidy.
 * Add missing FasterImage and Stream vendor dependencies in builds. See https://github.com/ampproject/amp-wp/pull/1841. Props westonruter.
 * Add PHP extension dependencies to `composer.json`. See https://github.com/ampproject/amp-wp/pull/1992. Props swissspidy.
 * Run `npm audit fix`. See https://github.com/ampproject/amp-wp/pull/1892. Props swissspidy.
