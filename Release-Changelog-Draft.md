@@ -9,7 +9,7 @@ For the full list of issues and pull requests in this release, please see the [1
 * Introduce theme support flags to streamline implementation of nav menu mobile toggle and submenu dropdowns. See https://github.com/ampproject/amp-wp/pull/1745, https://github.com/ampproject/amp-wp/pull/1986. Props felixarntz.
 * Definitively fix issues with images in AMP not visually matching non-AMP version (e.g. with stretching or oversizing). See https://github.com/ampproject/amp-wp/pull/2036. Props westonruter.
 * Add support for service worker installed via [PWA feature plugin](https://github.com/xwp/pwa-wp/); extend service worker to cache AMP CDN assets, cache Google Fonts, and cache images (following AMP by Example). See https://github.com/ampproject/amp-wp/pull/1261, https://github.com/ampproject/amp-wp/pull/2070, https://github.com/ampproject/amp-wp/pull/2074. Props westonruter, felixarntz.
-* Rebrand Paired mode as Transitional mode. See https://github.com/ampproject/amp-wp/pull/2034, https://github.com/ampproject/amp-wp/pull/2089, https://github.com/ampproject/amp-wp/pull/2116. Props felixarntz, westonruter, albertomedina.
+* Rebrand Paired mode as Transitional mode; update descriptions for Native and Transitional modes. See https://github.com/ampproject/amp-wp/pull/2034, https://github.com/ampproject/amp-wp/pull/2089, https://github.com/ampproject/amp-wp/pull/2116. Props felixarntz, westonruter, albertomedina.
 * Rebrand Classic mode as Reader mode; add optional “Exit Reader Mode” link to header. See https://github.com/ampproject/amp-wp/pull/2034. Props felixarntz, westonruter.
 
 ## Conversion Sanitizers and Embed Handlers
