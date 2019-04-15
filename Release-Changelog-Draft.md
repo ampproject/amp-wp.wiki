@@ -17,6 +17,7 @@ For the full list of issues and pull requests in this release, please see the [1
 * Expand and fix conversion of Facebook embeds. See https://github.com/ampproject/amp-wp/pull/1956. Props westonruter.
 * Enqueue component scripts for attributes that require extensions (e.g. `amp-lightbox-gallery` for `amp-img[lightbox]`). See https://github.com/ampproject/amp-wp/pull/1855. Props westonruter.
 * Add `noscript` fallbacks for `amp-img`, `amp-audio`, `amp-video`, and `amp-iframe` (containing the original non-AMP elements); improve `audio` conversion to `amp-audio`; add AMP `[fallback]` for `amp-audio`/`amp-video`. See https://github.com/ampproject/amp-wp/pull/1861, https://github.com/ampproject/amp-wp/pull/1913. Props westonruter.
+* Prevent doubling of validation errors for `noscript` fallbacks; introduce `add_noscript_fallback` sanitizer param to control whether fallbacks are added; prevent using `img` as `noscript` if it uses the HTTP protocol. See https://github.com/ampproject/amp-wp/pull/2131. Props westonruter, felixarntz.
 * Introduce filter to normalize image URLs used for dimension extraction. See https://github.com/ampproject/amp-wp/pull/1960. Props alexrah, westonruter.
 * Make element IDs unique in cloned elements for sticky nav menu in Twenty Seventeen. See https://github.com/ampproject/amp-wp/pull/2009. Props westonruter.
 * Add support for Archives widget block when displaying as dropdown; fix display of Categories block. See https://github.com/ampproject/amp-wp/pull/2018. Props westonruter.
@@ -59,6 +60,7 @@ For the full list of issues and pull requests in this release, please see the [1
 * Fix tree shaking for dynamically-added class names. See https://github.com/ampproject/amp-wp/pull/1959. Props westonruter.
 * Add tree shaking for `:lang()` selectors. See https://github.com/ampproject/amp-wp/pull/1901. Props westonruter.
 * Prevent tree-shaking class names for `amp-geo` when component on page. See https://github.com/ampproject/amp-wp/pull/2017. Props westonruter.
+* Prevent erroneously converting `form` to `amp-form` in CSS selectors. See https://github.com/ampproject/amp-wp/pull/2130. Props westonruter.
 * Strip old-school CDATA and HTML comments from XHTML-compatible style elements. See https://github.com/ampproject/amp-wp/pull/1844. Props westonruter.
 * Suppress `style[amp-custom]` manifest HTML comment when not `WP_DEBUG`. See https://github.com/ampproject/amp-wp/pull/1843. Props westonruter, swissspidy.
 * Exclude duplicate stylesheets from `amp-custom` style manifest. See https://github.com/ampproject/amp-wp/pull/1858. Props westonruter.
