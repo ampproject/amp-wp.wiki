@@ -120,6 +120,7 @@ For the full list of issues and pull requests in this release, please see the [1
 * Update amphtml from v1902072121410 to v1902191749350. See https://github.com/ampproject/amp-wp/pull/1891. Props westonruter.
 * Update AMP spec from v1811202257200 to v1902072121410. See https://github.com/ampproject/amp-wp/pull/1862. Props westonruter.
 * Update amphtml to v1903262220080. See https://github.com/ampproject/amp-wp/pull/2041. Props westonruter.
+* Update amphtml to v1904021746450, including experimental support for `amp-script`. See https://github.com/ampproject/amp-wp/pull/2129. Props westonruter.
 
 ## Props
 
@@ -140,7 +141,7 @@ Thanks to the code contributors to this release:
 [Takahashi Fumiki](https://github.com/fumikito/) (fumikito), and
 [Weston Ruter](https://github.com/westonruter/) (westonruter).
 
-Thanks as well to those who [reported issues](https://github.com/ampproject/amp-wp/issues?q=is%3Aissue+milestone%3Av1.1) during this release.
+Thanks as well to those who [reported issues](https://github.com/ampproject/amp-wp/issues?q=is%3Aissue+milestone%3Av1.1) and those who tested beta versions during this release.
 
 ----
 
