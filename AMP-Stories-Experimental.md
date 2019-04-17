@@ -28,8 +28,8 @@ We’ve leveraged the automatic sanitization of HTML to AMP provided by the AMP 
 * Dragging and dropping blocks
 * Managing your content overall as part of WordPress
 * Creating new elements, such as text, videos, images
-* Change the background color and opacity, and add a gradient
-* Animate the text, rotate it, and select a Google font
+* Changing the background color and opacity, and adding a gradient
+* Animating the text, rotating it, and selecting a Google font
 
 ## Creating your first story
 
