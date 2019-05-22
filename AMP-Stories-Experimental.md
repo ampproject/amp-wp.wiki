@@ -2,7 +2,7 @@
 
 The AMP Stories Editor allows immersive storytelling. We’ve applied a streamlined UX with the forward-facing technology of AMP components to create something wonderful.
 
-Download the preview release: https://github.com/ampproject/amp-wp/releases/tag/1.2-alpha1
+[Download the preview release](https://github.com/ampproject/amp-wp/releases)
 
 ## Introduction
 
