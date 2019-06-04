@@ -4,7 +4,13 @@ This is the second beta of the AMP plugin with AMP Stories editor. For an overvi
 
 For AMP Stories, there have been [28+ pull requests](https://github.com/ampproject/amp-wp/pulls?q=is%3Apr+is%3Amerged+merged%3A2019-05-22T00%3A05%3A23Z..2019-06-04+milestone%3Av1.2+label%3AAMP-Stories) merged since [1.2-beta1](https://github.com/ampproject/amp-wp/releases/tag/1.2-beta1). Some changes to highlight include:
 
-* ...
+* Add new filter for adding support for `<amp-story-auto-ads>`. See https://github.com/ampproject/amp-wp/pull/2492.
+* Add `amp_story_supports_landscape` filter for initial opt-in to landscape support for stories. See https://github.com/ampproject/amp-wp/pull/2468.
+* Add Tag and Category taxonomies to Stories. See https://github.com/ampproject/amp-wp/pull/2469.
+* Improve behavior for editing selected blocks. See https://github.com/ampproject/amp-wp/pull/2459.
+* Improve template insertion and add a new template with rotated text. See https://github.com/ampproject/amp-wp/pull/2343, https://github.com/ampproject/amp-wp/pull/2481.
+* Add color options to Call-to-Action block. See https://github.com/ampproject/amp-wp/pull/2478.
+* Greatly improve font size calculation and resizing of blocks. See https://github.com/ampproject/amp-wp/pull/2446, https://github.com/ampproject/amp-wp/pull/2458, https://github.com/ampproject/amp-wp/pull/2416, https://github.com/ampproject/amp-wp/pull/2385.
 
 For general AMP changes, there have been [33+ pull requests](https://github.com/ampproject/amp-wp/pulls?utf8=%E2%9C%93&q=is%3Apr+is%3Amerged+merged%3A2019-05-22T00%3A05%3A23Z..2019-06-04+milestone%3Av1.2+-label%3AAMP-Stories+) merged since 1.2-beta1. Some changes to highlight include:
 
