@@ -10,7 +10,7 @@ For general AMP changes, there have been [33+ pull requests](https://github.com/
 
 * Adding support for remaining core themes, including Twenty Ten, Twenty Eleven, Twenty Twelve, Twenty Thirteen, and Twenty Fourteen. See https://github.com/ampproject/amp-wp/pull/2476, https://github.com/ampproject/amp-wp/pull/2407, https://github.com/ampproject/amp-wp/pull/1873.
 * Introduce stylesheet prioritization when determining which to concatenate. This is a big one as it prevents unimportant stylesheets (like the admin bar or prints styles) from being included while excluding the all important theme styles. Now the `style.css` from the theme should always be included (unless after tree shaking it is more than 50KB). See https://github.com/ampproject/amp-wp/pull/2346, https://github.com/ampproject/amp-wp/pull/2405.
-* Improve form handling when submission handler does no redirection. See https://github.com/ampproject/amp-wp/pull/2425.
+* Improve form handling when submission handler does no redirection. See https://github.com/ampproject/amp-wp/pull/2425. Please also read the [Handling Form Submissions](https://amp-wp.org/documentation/playbooks/handling-form-submissions/) playbook.
 * Improve validation of the nodes in the `head`. See https://github.com/ampproject/amp-wp/pull/2420.
 * Enforce the `unique` constraints from the validator. See https://github.com/ampproject/amp-wp/pull/2451.
 
