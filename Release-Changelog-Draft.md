@@ -2,7 +2,7 @@
 
 This is the second beta of the AMP plugin with AMP Stories editor. For an overview of the experimental editor for AMP Stories, please see the [AMP Stories Experimental docs](https://github.com/ampproject/amp-wp/wiki/AMP-Stories-Experimental).
 
-For AMP Stories, there have been [28+ pull requests](https://github.com/ampproject/amp-wp/pulls?q=is%3Apr+is%3Amerged+merged%3A2019-05-22T00%3A05%3A23Z..2019-06-04+milestone%3Av1.2+label%3AAMP-Stories) merged since 1.2-beta1. Some changes to highlight include:
+For AMP Stories, there have been [28+ pull requests](https://github.com/ampproject/amp-wp/pulls?q=is%3Apr+is%3Amerged+merged%3A2019-05-22T00%3A05%3A23Z..2019-06-04+milestone%3Av1.2+label%3AAMP-Stories) merged since [1.2-beta1](https://github.com/ampproject/amp-wp/releases/tag/1.2-beta1). Some changes to highlight include:
 
 * ...
 
