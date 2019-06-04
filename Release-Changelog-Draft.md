@@ -1,3 +1,24 @@
+# v1.2-beta2
+
+This is the second beta of the AMP plugin with AMP Stories editor. For an overview of the experimental editor for AMP Stories, please see the [AMP Stories Experimental docs](https://github.com/ampproject/amp-wp/wiki/AMP-Stories-Experimental).
+
+For AMP Stories, there have been [28+ pull requests](https://github.com/ampproject/amp-wp/pulls?q=is%3Apr+is%3Amerged+merged%3A2019-05-22T00%3A05%3A23Z..2019-06-04+milestone%3Av1.2+label%3AAMP-Stories) merged since 1.2-beta1. Some changes to highlight include:
+
+* ...
+
+For general AMP changes, there have been [33+ pull requests](https://github.com/ampproject/amp-wp/pulls?utf8=%E2%9C%93&q=is%3Apr+is%3Amerged+merged%3A2019-05-22T00%3A05%3A23Z..2019-06-04+milestone%3Av1.2+-label%3AAMP-Stories+) merged since 1.2-beta1. Some changes to highlight include:
+
+* Adding support for remaining core themes, including Twenty Ten, Twenty Eleven, Twenty Twelve, Twenty Thirteen, and Twenty Fourteen. See https://github.com/ampproject/amp-wp/pull/2476, https://github.com/ampproject/amp-wp/pull/2407, https://github.com/ampproject/amp-wp/pull/1873.
+* Introduce stylesheet prioritization when determining which to concatenate. This is a big one as it prevents unimportant stylesheets (like the admin bar or prints styles) from being included while excluding the all important theme styles. Now the `style.css` from the theme should always be included (unless after tree shaking it is more than 50KB). See https://github.com/ampproject/amp-wp/pull/2346, https://github.com/ampproject/amp-wp/pull/2405.
+* Improve form handling when submission handler does no redirection. See https://github.com/ampproject/amp-wp/pull/2425.
+* Improve validation of the nodes in the head. See https://github.com/ampproject/amp-wp/pull/2420.
+* Unique validator constraints are now enforced. See https://github.com/ampproject/amp-wp/pull/2451.
+
+Please review the [v1.2 milestone](https://github.com/ampproject/amp-wp/milestone/13) for what else to expect in subsequent pre-releases and the next stable release.
+
+To test AMP Stories, you will need the latest version of the [Gutenberg plugin](https://wordpress.org/plugins/gutenberg/) installed, since the AMP Stories editor uses bleeding-edge features of WordPress's block editor which are not yet in a WordPress core release. You can then install the `amp.zip` build below by [uploading it in the WordPress admin](https://codex.wordpress.org/Plugins_Add_New_Screen#Upload_Plugins). Once active, enable the AMP Stories feature from the AMP admin settings screen.
+
+<!--To install as a Git submodule, consider https://github.com/ampproject/amp-wp/releases/tag/1.2-beta1-built-->
 
 # v1.1
 
