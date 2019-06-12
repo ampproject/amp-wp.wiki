@@ -4,21 +4,15 @@ This is the first release candidate of the AMP plugin with AMP Stories editor. F
 
 For AMP Stories, there have been [17+ pull requests](https://github.com/ampproject/amp-wp/pulls?utf8=%E2%9C%93&q=is%3Apr+is%3Amerged+merged%3A2019-06-04T16%3A59%3A45Z..2019-06-12T19%3A00%3A00Z+milestone%3Av1.2+label%3A%22AMP+Stories%22) merged since [1.2-beta2](https://github.com/ampproject/amp-wp/releases/tag/1.2-beta2). Some changes to highlight include:
 
-* Add new filter for adding support for `<amp-story-auto-ads>`. See https://github.com/ampproject/amp-wp/pull/2492.
-* Add `amp_story_supports_landscape` filter for initial opt-in to landscape support for stories. See https://github.com/ampproject/amp-wp/pull/2468.
-* Add Tag and Category taxonomies to Stories. See https://github.com/ampproject/amp-wp/pull/2469.
-* Improve behavior for editing selected blocks. See https://github.com/ampproject/amp-wp/pull/2459.
-* Improve template insertion and add a new template with rotated text. See https://github.com/ampproject/amp-wp/pull/2343, https://github.com/ampproject/amp-wp/pull/2481.
-* Add color options to Call-to-Action block. See https://github.com/ampproject/amp-wp/pull/2478.
-* Greatly improve font size calculation and resizing of blocks. See https://github.com/ampproject/amp-wp/pull/2446, https://github.com/ampproject/amp-wp/pull/2458, https://github.com/ampproject/amp-wp/pull/2416, https://github.com/ampproject/amp-wp/pull/2385.
+* 
 
 For general AMP changes, there have been [16+ pull requests](https://github.com/ampproject/amp-wp/pulls?utf8=%E2%9C%93&q=is%3Apr+is%3Amerged+merged%3A2019-06-04T16%3A59%3A45Z..2019-06-12T19%3A00%3A00Z+milestone%3Av1.2+-label%3A%22AMP+Stories%22) merged since 1.2-beta2. Some changes to highlight include:
 
-* Add support for remaining core themes, including Twenty Ten, Twenty Eleven, Twenty Twelve, Twenty Thirteen, and Twenty Fourteen. See https://github.com/ampproject/amp-wp/pull/2476, https://github.com/ampproject/amp-wp/pull/2407, https://github.com/ampproject/amp-wp/pull/1873.
-* Introduce stylesheet prioritization when determining which to concatenate. This is a big one as it prevents unimportant stylesheets (like the admin bar or print styles) from being included while excluding the all important theme styles. Now the `style.css` from the theme should always be included (unless after tree shaking it is more than 50KB). See https://github.com/ampproject/amp-wp/pull/2346, https://github.com/ampproject/amp-wp/pull/2405.
-* Improve form handling when submission handler does no redirection. See https://github.com/ampproject/amp-wp/pull/2425. Please also read the [Handling Form Submissions](https://amp-wp.org/documentation/playbooks/handling-form-submissions/) playbook.
-* Improve validation of the nodes in the `head`. See https://github.com/ampproject/amp-wp/pull/2420.
-* Enforce the `unique` constraints from the validator. See https://github.com/ampproject/amp-wp/pull/2451.
+* Suppress admin bar from being shown during validation requests. See https://github.com/ampproject/amp-wp/pull/2500.
+* Always perform CSS tree shaking, regardless of total size. This removes the tree shaking checkbox from the admin screen. See https://github.com/ampproject/amp-wp/pull/2508. See https://github.com/ampproject/amp-wp/pull/2536.
+* Update AMP validator spec to v1905292322390. See https://github.com/ampproject/amp-wp/pull/2537.
+* Prevent sending response through post-processor if Content-Type is not text/html. This fixes integration with plugins that generate non-HTML templates, like XML sitemaps. See https://github.com/ampproject/amp-wp/pull/2536.
+* Fix layout of Gallery as amp-carousel. See https://github.com/ampproject/amp-wp/pull/2505.
 
 Please review the [v1.2 milestone](https://github.com/ampproject/amp-wp/milestone/13) for what else to expect in subsequent pre-releases and the next stable release.
 
