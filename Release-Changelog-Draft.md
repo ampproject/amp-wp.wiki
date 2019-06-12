@@ -21,7 +21,7 @@ For general AMP changes, there have been [15+ pull requests](https://github.com/
 * Prevent sending response through post-processor if Content-Type is not text/html. This fixes integration with plugins that generate non-HTML templates, like XML sitemaps. See https://github.com/ampproject/amp-wp/pull/2536.
 * Fix layout of Gallery as amp-carousel. See https://github.com/ampproject/amp-wp/pull/2505.
 
-Please review the [v1.2 milestone](https://github.com/ampproject/amp-wp/milestone/13) for what else to expect in subsequent pre-releases and the next stable release.
+Please review the [v1.2 milestone](https://github.com/ampproject/amp-wp/milestone/13) for what else to expect in the subsequent stable release.
 
 To test AMP Stories, you will need the latest version of the [Gutenberg plugin](https://wordpress.org/plugins/gutenberg/) installed (v5.8+ specifically), since the AMP Stories editor uses bleeding-edge features of WordPress's block editor which are not yet in a WordPress core release. You can then install the `amp.zip` build below by [uploading it in the WordPress admin](https://codex.wordpress.org/Plugins_Add_New_Screen#Upload_Plugins). Once active, enable the AMP Stories feature from the AMP admin settings screen.
 
