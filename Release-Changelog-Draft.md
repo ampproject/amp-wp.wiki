@@ -2,7 +2,7 @@
 
 This is the first release candidate of the AMP plugin with AMP Stories editor. For an overview of the editor for AMP Stories, please see the [AMP Stories Experimental docs](https://github.com/ampproject/amp-wp/wiki/AMP-Stories-Experimental).
 
-For AMP Stories, there have been [17+ pull requests](https://github.com/ampproject/amp-wp/pulls?utf8=%E2%9C%93&q=is%3Apr+is%3Amerged+merged%3A2019-06-04T16%3A59%3A45Z..T19%3A00%3A00Z+milestone%3Av1.2+label%3A%22AMP+Stories%22) merged since [1.2-beta2](https://github.com/ampproject/amp-wp/releases/tag/1.2-beta2). Some changes to highlight include:
+For AMP Stories, there have been [17+ pull requests](https://github.com/ampproject/amp-wp/pulls?utf8=%E2%9C%93&q=is%3Apr+is%3Amerged+merged%3A2019-06-04T16%3A59%3A45Z..2019-06-12T19%3A00%3A00Z+milestone%3Av1.2+label%3A%22AMP+Stories%22) merged since [1.2-beta2](https://github.com/ampproject/amp-wp/releases/tag/1.2-beta2). Some changes to highlight include:
 
 * Add new filter for adding support for `<amp-story-auto-ads>`. See https://github.com/ampproject/amp-wp/pull/2492.
 * Add `amp_story_supports_landscape` filter for initial opt-in to landscape support for stories. See https://github.com/ampproject/amp-wp/pull/2468.
@@ -12,7 +12,7 @@ For AMP Stories, there have been [17+ pull requests](https://github.com/ampproje
 * Add color options to Call-to-Action block. See https://github.com/ampproject/amp-wp/pull/2478.
 * Greatly improve font size calculation and resizing of blocks. See https://github.com/ampproject/amp-wp/pull/2446, https://github.com/ampproject/amp-wp/pull/2458, https://github.com/ampproject/amp-wp/pull/2416, https://github.com/ampproject/amp-wp/pull/2385.
 
-For general AMP changes, there have been [34+ pull requests](https://github.com/ampproject/amp-wp/pulls?utf8=%E2%9C%93&q=is%3Apr+is%3Amerged+merged%3A2019-06-04T16%3A59%3A45Z..T19%3A00%3A00Z+milestone%3Av1.2+-label%3A%22AMP+Stories%22) merged since 1.2-beta2. Some changes to highlight include:
+For general AMP changes, there have been [34+ pull requests](https://github.com/ampproject/amp-wp/pulls?utf8=%E2%9C%93&q=is%3Apr+is%3Amerged+merged%3A2019-06-04T16%3A59%3A45Z..2019-06-12T19%3A00%3A00Z+milestone%3Av1.2+-label%3A%22AMP+Stories%22) merged since 1.2-beta2. Some changes to highlight include:
 
 * Add support for remaining core themes, including Twenty Ten, Twenty Eleven, Twenty Twelve, Twenty Thirteen, and Twenty Fourteen. See https://github.com/ampproject/amp-wp/pull/2476, https://github.com/ampproject/amp-wp/pull/2407, https://github.com/ampproject/amp-wp/pull/1873.
 * Introduce stylesheet prioritization when determining which to concatenate. This is a big one as it prevents unimportant stylesheets (like the admin bar or print styles) from being included while excluding the all important theme styles. Now the `style.css` from the theme should always be included (unless after tree shaking it is more than 50KB). See https://github.com/ampproject/amp-wp/pull/2346, https://github.com/ampproject/amp-wp/pull/2405.
