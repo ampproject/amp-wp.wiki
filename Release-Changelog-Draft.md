@@ -4,10 +4,17 @@ This is the first release candidate of the AMP plugin with AMP Stories editor. F
 
 For AMP Stories, there have been [22+ pull requests](https://github.com/ampproject/amp-wp/pulls?utf8=%E2%9C%93&q=is%3Apr+is%3Amerged+merged%3A2019-06-04T16%3A59%3A45Z..2019-06-12T19%3A00%3A00Z+milestone%3Av1.2+label%3A%22AMP+Stories%22) merged since [1.2-beta2](https://github.com/ampproject/amp-wp/releases/tag/1.2-beta2). Some changes to highlight include:
 
-* 
+* AMP Stories can now be used exclusively, without needing to also use AMP for the rest of the website. The AMP settings screen now has checkboxes for the “Website” and “Stories” experiences, allowing you to pick which are appropriate for your site. See https://github.com/ampproject/amp-wp/issues/2470, https://github.com/ampproject/amp-wp/pull/2550.
+* Allow dragging of entire blocks, eliminating the drag handle. See https://github.com/ampproject/amp-wp/pull/2389.
+* Add story page templates for fandom vertical. See https://github.com/ampproject/amp-wp/pull/2479.
+* Improve "Resolve Block" flow when block validation errors occur. See https://github.com/ampproject/amp-wp/pull/2484.
+* Add a new image size that is optimized for the story page height, eliminating the use of the oversized `full` image, and thus saving bandwidth. Add warning when adding a video to a page background when it is larger than 1MB per second. See https://github.com/ampproject/amp-wp/pull/2509.
+* Fix ability to duplicate story pages. See https://github.com/ampproject/amp-wp/pull/2540.
 
 For general AMP changes, there have been [15+ pull requests](https://github.com/ampproject/amp-wp/pulls?utf8=%E2%9C%93&q=is%3Apr+is%3Amerged+merged%3A2019-06-04T16%3A59%3A45Z..2019-06-12T19%3A00%3A00Z+milestone%3Av1.2+-label%3A%22AMP+Stories%22) merged since 1.2-beta2. Some changes to highlight include:
 
+* The “Native” mode has been renamed as “Standard”. This is the AMP-first website experience, where the “Transitional” mode is paired AMP scheme that can be used on the road to going AMP-first. The Reader mode remains as is with its classic templates. See https://github.com/ampproject/amp-wp/issues/2507, https://github.com/ampproject/amp-wp/pull/2550.
+* Always allow switching from Transitional to Standard on sites that are defined with `add_theme_support('amp', ['paired' => true])`. See https://github.com/ampproject/amp-wp/issues/2312, https://github.com/ampproject/amp-wp/pull/2550.
 * Suppress admin bar from being shown during validation requests. See https://github.com/ampproject/amp-wp/pull/2500.
 * Always perform CSS tree shaking, regardless of total size. This removes the tree shaking checkbox from the admin screen. See https://github.com/ampproject/amp-wp/pull/2508. See https://github.com/ampproject/amp-wp/pull/2536.
 * Update AMP validator spec to v1905292322390. See https://github.com/ampproject/amp-wp/pull/2537.
@@ -16,7 +23,7 @@ For general AMP changes, there have been [15+ pull requests](https://github.com/
 
 Please review the [v1.2 milestone](https://github.com/ampproject/amp-wp/milestone/13) for what else to expect in subsequent pre-releases and the next stable release.
 
-To test AMP Stories, you will need the latest version of the [Gutenberg plugin](https://wordpress.org/plugins/gutenberg/) installed, since the AMP Stories editor uses bleeding-edge features of WordPress's block editor which are not yet in a WordPress core release. You can then install the `amp.zip` build below by [uploading it in the WordPress admin](https://codex.wordpress.org/Plugins_Add_New_Screen#Upload_Plugins). Once active, enable the AMP Stories feature from the AMP admin settings screen.
+To test AMP Stories, you will need the latest version of the [Gutenberg plugin](https://wordpress.org/plugins/gutenberg/) installed (v5.8+ specifically), since the AMP Stories editor uses bleeding-edge features of WordPress's block editor which are not yet in a WordPress core release. You can then install the `amp.zip` build below by [uploading it in the WordPress admin](https://codex.wordpress.org/Plugins_Add_New_Screen#Upload_Plugins). Once active, enable the AMP Stories feature from the AMP admin settings screen.
 
 <!--To install as a Git submodule, consider [1.2-RC1-built](https://github.com/ampproject/amp-wp/releases/tag/1.2-RC1-built).-->
 
