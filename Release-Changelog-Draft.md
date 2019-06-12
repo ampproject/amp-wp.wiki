@@ -2,7 +2,7 @@
 
 This is the first release candidate of the AMP plugin with AMP Stories editor. For an overview of the editor for AMP Stories, please see the [AMP Stories Experimental docs](https://github.com/ampproject/amp-wp/wiki/AMP-Stories-Experimental).
 
-For AMP Stories, there have been [22+ pull requests](https://github.com/ampproject/amp-wp/pulls?utf8=%E2%9C%93&q=is%3Apr+is%3Amerged+merged%3A2019-06-05T00%3A30%3A00Z..2019-06-12T19%3A00%3A00Z+milestone%3Av1.2+label%3A%22AMP+Stories%22) merged since [1.2-beta2](https://github.com/ampproject/amp-wp/releases/tag/1.2-beta2). Some changes to highlight include:
+For AMP Stories, there have been [23+ pull requests](https://github.com/ampproject/amp-wp/pulls?utf8=%E2%9C%93&q=is%3Apr+is%3Amerged+merged%3A2019-06-05T00%3A30%3A00Z..2019-06-12T19%3A00%3A00Z+milestone%3Av1.2+label%3A%22AMP+Stories%22) merged since [1.2-beta2](https://github.com/ampproject/amp-wp/releases/tag/1.2-beta2). Some changes to highlight include:
 
 * AMP Stories can now be used exclusively, without needing to also use AMP for the rest of the website. The AMP settings screen now has checkboxes for the “Website” and “Stories” experiences, allowing you to pick which are appropriate for your site. See https://github.com/ampproject/amp-wp/issues/2470, https://github.com/ampproject/amp-wp/pull/2550.
 * Allow dragging of entire blocks, eliminating the drag handle. See https://github.com/ampproject/amp-wp/pull/2389.
