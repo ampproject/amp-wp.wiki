@@ -18,9 +18,9 @@ Please review the [v1.2 milestone](https://github.com/ampproject/amp-wp/mileston
 
 To test AMP Stories, you will need the latest version of the [Gutenberg plugin](https://wordpress.org/plugins/gutenberg/) installed, since the AMP Stories editor uses bleeding-edge features of WordPress's block editor which are not yet in a WordPress core release. You can then install the `amp.zip` build below by [uploading it in the WordPress admin](https://codex.wordpress.org/Plugins_Add_New_Screen#Upload_Plugins). Once active, enable the AMP Stories feature from the AMP admin settings screen.
 
-To install as a Git submodule, consider [1.2-beta2-built](https://github.com/ampproject/amp-wp/releases/tag/1.2-beta2-built).
+<!--To install as a Git submodule, consider [1.2-RC1-built](https://github.com/ampproject/amp-wp/releases/tag/1.2-RC1-built).-->
 
-<!-- _The 1.2 stable release is due by June 20th, 2019._ -->
+_The 1.2 stable release is due by June 20th, 2019._
 
 # v1.1
 
