@@ -2,7 +2,7 @@
 
 This is the first release candidate of the AMP plugin with AMP Stories editor. For an overview of the editor for AMP Stories, please see the [AMP Stories Experimental docs](https://github.com/ampproject/amp-wp/wiki/AMP-Stories-Experimental).
 
-For AMP Stories, there have been [35+ pull requests](https://github.com/ampproject/amp-wp/pulls?utf8=%E2%9C%93&q=is%3Apr+is%3Amerged+merged%3A2019-06-05T00%3A30%3A00Z..2019-06-14T18%3A30%3A00Z+milestone%3Av1.2+label%3A%22AMP+Stories%22) merged since [1.2-beta2](https://github.com/ampproject/amp-wp/releases/tag/1.2-beta2). Some changes to highlight include:
+For AMP Stories, there have been [36+ pull requests](https://github.com/ampproject/amp-wp/pulls?utf8=%E2%9C%93&q=is%3Apr+is%3Amerged+merged%3A2019-06-05T00%3A30%3A00Z..2019-06-14T18%3A30%3A00Z+milestone%3Av1.2+label%3A%22AMP+Stories%22) merged since [1.2-beta2](https://github.com/ampproject/amp-wp/releases/tag/1.2-beta2). Some changes to highlight include:
 
 * AMP Stories can now be used exclusively, without needing to also use AMP for the rest of the website. The AMP settings screen now has checkboxes for the “Website” and “Stories” experiences, allowing you to pick which are appropriate for your site. See https://github.com/ampproject/amp-wp/issues/2470, https://github.com/ampproject/amp-wp/pull/2550.
 * Allow dragging of entire blocks, eliminating the drag handle. See https://github.com/ampproject/amp-wp/pull/2389.
@@ -10,11 +10,14 @@ For AMP Stories, there have been [35+ pull requests](https://github.com/ampproje
 * Improve "Resolve Block" flow when block validation errors occur. See https://github.com/ampproject/amp-wp/pull/2484.
 * Add a new image size that is optimized for the story page height, eliminating the use of the oversized `full` image, and thus saving bandwidth. Add warning when adding a video to a page background when it is larger than 1MB per second. See https://github.com/ampproject/amp-wp/pull/2509.
 * Fix ability to duplicate story pages. See https://github.com/ampproject/amp-wp/pull/2540.
+* Let newly-added blank pages omit the initial Text block that is present when starting new stories. See https://github.com/ampproject/amp-wp/pull/2633.
 
-For general AMP changes, there have been [14+ pull requests](https://github.com/ampproject/amp-wp/pulls?utf8=%E2%9C%93&q=is%3Apr+is%3Amerged+merged%3A2019-06-05T00%3A30%3A00Z..2019-06-14T18%3A30%3A00Z+milestone%3Av1.2+-label%3A%22AMP+Stories%22) merged since 1.2-beta2. Some changes to highlight include:
+👉 Please note that old stories authored in previous releases will likely appear with block validation errors in the editor. This is because the block format has been in flux during development, but once 1.2 stable is released then backwards compatibility for old block formats will be maintained.
+
+For general AMP changes, there have been [15+ pull requests](https://github.com/ampproject/amp-wp/pulls?utf8=%E2%9C%93&q=is%3Apr+is%3Amerged+merged%3A2019-06-05T00%3A30%3A00Z..2019-06-14T18%3A30%3A00Z+milestone%3Av1.2+-label%3A%22AMP+Stories%22) merged since 1.2-beta2. Some changes to highlight include:
 
 * The “Native” mode has been renamed as “Standard”. This is the AMP-first website experience, where the “Transitional” mode is paired AMP scheme that can be used on the road to going AMP-first. The Reader mode remains as is with its classic templates. See https://github.com/ampproject/amp-wp/issues/2507, https://github.com/ampproject/amp-wp/pull/2550.
-* Always allow switching from Transitional to Standard on sites that are defined with `add_theme_support('amp', ['paired' => true])`. See https://github.com/ampproject/amp-wp/issues/2312, https://github.com/ampproject/amp-wp/pull/2550.
+* Always allow switching between Standard, Transitional, and Reader modes even on sites that are defined with `amp` theme support; the default mode will correspond to what the theme defines (with `add_theme_support('amp')` defaulting to Standard, and `add_theme_support('amp', ['paired' => true])` defaulting to Transitional), but the user can always override based on their site's needs. See https://github.com/ampproject/amp-wp/issues/2312, https://github.com/ampproject/amp-wp/pull/2550, https://github.com/ampproject/amp-wp/pull/2622.
 * Suppress admin bar from being shown during validation requests. See https://github.com/ampproject/amp-wp/pull/2500.
 * Always perform CSS tree shaking, regardless of total size. This removes the tree shaking checkbox from the admin screen. See https://github.com/ampproject/amp-wp/pull/2508. See https://github.com/ampproject/amp-wp/pull/2536.
 * Update AMP validator spec to v1905292322390. See https://github.com/ampproject/amp-wp/pull/2537.
