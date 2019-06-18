@@ -11,18 +11,18 @@ For an overview of the editor for AMP Stories, please see the [AMP Stories Exper
 * Multiple story pages can be added in a horizontal editing interface. 
 * Pages can be reordered with drag and drop.
 * Text block (the default instead of Paragraph) allows for text to automatically resize to fit the container.
-* Text block be styled from among 40 font families.  
-* Blocks can be dragged and rotated anywhere on a page, with ability to move in front or behind other blocks.
+* Text block can be styled from among 40 font families.  
+* Blocks can be dragged and rotated anywhere on a page, with ability to move in front of or behind other blocks.
 * Pre-composted page templates are available in addition to inserting blank pages.
 * Text block can have varying background color opacity.
 * Blocks on a given page are listed in a persistent table of contents (with drag and drop).
 * Story pages can have background video or image (with focal point).
-* Pages can have solid background color or gradient, including opacity for overlaying background image/video.
-* CTA block can be added to a page with link to another webpage for more information.
-* Meta blocks are available for automatically including the story title, author, and publish date in the page.
+* Pages can have a solid background color or gradient, including opacity for overlaying background image/video.
+* A Call-to-Action block can be added to a page with a link to another webpage for more information.
+* Further blocks are available for automatically including the story title, author, and publish date in the page.
 * Blocks can be animated to appear on the page, with controls over the speed, duration, and order.
 * Pages can be set to automatically advance to the next page, including after a specific duration or when media has finished playing.
-* Stories can be embedded in other posts via Post embed block or via the Latest Stories block.  
+* Stories can be embedded in other posts via the regular embed block or via the Latest Stories block.  
 * An RSS feed for stories is automatically added to ensure stories are discoverable.
 * Filters for adding auto-ads (`amp_story_auto_ads_configuration`) and opting-in to landscape support (`amp_story_supports_landscape`). 
 
