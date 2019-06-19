@@ -87,8 +87,6 @@ Thanks to the many contributors who made this release possible through work on d
 
 [Alberto Medina](https://github.com/amedina), [Anne Louise Currie](https://github.com/alcurrie), [Cathi Bosco](https://github.com/cathibosco), [Claudio Sossi](https://github.com/csossi), [Dawid Młynarz](https://github.com/dawidmlynarz), [Felix Arntz](https://github.com/felixarntz), [Jacob Schweitzer](https://github.com/jacobschweitzer), [Joshua Wold](https://github.com/jwold), [Leo Postovoit](https://github.com/postphotos), [Mackenzie Hartung](https://github.com/MackenzieHartung), [Miina Sikk](https://github.com/miina), [Mike Crantea](https://github.com/mehigh), [Pascal Birchler](https://github.com/swissspidy), [Ryan Kienstra](https://github.com/kienstra), [Shannon MacMillan](https://github.com/bluestormcreative), [Thierry Muller](https://github.com/ThierryA), and [Weston Ruter](https://github.com/westonruter).
 
-...
-
 <!--To install as a Git submodule, consider [1.2-built](https://github.com/ampproject/amp-wp/releases/tag/1.2-built).-->
 
 # v1.2-RC1
