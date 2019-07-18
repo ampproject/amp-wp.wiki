@@ -1,3 +1,70 @@
+# v1.2.1-beta1
+
+This is the first beta of version 1.2.1 of the AMP plugin.
+
+For the full list of issues and pull requests in this release, please see the [1.2.1 milestone](https://github.com/ampproject/amp-wp/milestone/19?closed=1), with over 120 issues and pull requests. The major highlights in this release include:
+
+## AMP Stories
+
+To summarize the story editor changes in this release:
+
+* Added a new option to [export a story](https://amp-wp.org/documentation/amp-stories/exporting-stories/) as a portable ZIP archive.
+* The editor now ensures that only media files with the correct mime types can be uploaded.
+* Added an option to turn off captions for videos.
+* Internationalization improvements to make translation eaiser.
+* Various styling improvements in the editor UI.
+* Improved UX of the template inserter.
+* Fixed an edge case in the Latest Stories block.
+* Various fixes around block resizing and font size calculations.
+* Fixed an issue where HTML was erroneously stripped for users with Author role.
+
+This release's focus was on further improving the AMP Stories experience and fixing the most pressing issues that came up since 1.2.0.
+
+See the [410+ issues and pull requests](https://github.com/ampproject/amp-wp/issues?utf8=%E2%9C%93&q=milestone%3Av1.2+is%3Aclosed+label%3A%22AMP+Stories%22) in this release for stories.
+
+## Website Mode Updates
+
+### Embeds
+
+* Improve Soundcloud embeds to support playlists, improve layout, and add a fallback. https://github.com/ampproject/amp-wp/issues/2715
+* Improve support for Facebook widget layout. https://github.com/ampproject/amp-wp/pull/2776
+
+### CSS Handling
+
+* Prevent tree-shaking dynamic class names for `amp-date-picker`. https://github.com/ampproject/amp-wp/issues/2658
+* Fix conversion of CSS selectors when HTML tag maps to multiple AMP tags. https://github.com/ampproject/amp-wp/issues/2792
+
+### Developer Improvements
+
+* Fixes compatibility with other plugins and older WordPress installations by correcting the polyfills for WordPress 4.9. https://github.com/ampproject/amp-wp/issues/2679
+* Added a new `amp_post_template_body_open` hook to the Reader mode template. https://github.com/ampproject/amp-wp/pull/1143
+
+### Validation Changes
+
+* Guard against infinite recursion when matching a theme source. https://github.com/ampproject/amp-wp/issues/2547
+* Prevent errors around handling validation of widgets. https://github.com/ampproject/amp-wp/issues/2698
+* Improve handling of iframes. https://github.com/ampproject/amp-wp/pull/2712
+
+### Themes and Templates
+
+* Fixes a regression with using Reader mode in combination with an AMP-compatible theme. https://github.com/ampproject/amp-wp/issues/2753
+* Improved featured image handling and cropping. https://github.com/ampproject/amp-wp/pull/2711
+* Add support for looping video headers. https://github.com/ampproject/amp-wp/pull/2642
+
+## Infrastructure, Technical Debt, and Code Cleanup
+
+* Made sure the main plugin file is still parseable on PHP 5.2+. https://github.com/ampproject/amp-wp/pull/2766
+* Major code readability and maintainability improvements. https://github.com/ampproject/amp-wp/pull/2493
+* Converted all of the PHP source code to use short array syntax. https://github.com/ampproject/amp-wp/pull/2767
+
+## Props
+
+Thanks to the many contributors who made this release possible through work on development, design, testing, project management, and more:
+
+[Alberto Medina](https://github.com/amedina), [Cathi Bosco](https://github.com/cathibosco), [Claudio Sossi](https://github.com/csossi), [Dawid Młynarz](https://github.com/dawidmlynarz), [Mackenzie Hartung](https://github.com/MackenzieHartung), [Miina Sikk](https://github.com/miina), [Pascal Birchler](https://github.com/swissspidy), [Ryan Kienstra](https://github.com/kienstra) [Thierry Muller](https://github.com/ThierryA), and [Weston Ruter](https://github.com/westonruter).
+
+<!--To install as a Git submodule, consider [1.2.1-beta1-built](https://github.com/ampproject/amp-wp/releases/tag/1.2.1-beta1-built).-->
+
 # v1.2
 
 For the full list of issues and pull requests in this release, please see the [1.2 milestone](https://github.com/ampproject/amp-wp/milestone/13?closed=1), with nearly 500 issues and pull requests. The major highlights in this release include:
@@ -6,7 +73,7 @@ For the full list of issues and pull requests in this release, please see the [1
 
 By far the biggest feature of this release is the introduction of the [AMP Stories](https://amp.dev/about/stories) experience: stories is a visual storytelling format for the open web which immerses your readers in fast-loading, full-screen, and visually rich experiences. A new Story post type has been added along with an editor built on top of WordPress's block editor ([Gutenberg](https://github.com/WordPress/gutenberg)). The AMP plugin can now be used exclusively for creating stories without having to use AMP for the rest of your website. You can use AMP for stories, AMP for your website, or both.
 
-For an overview of the editor for AMP Stories, please see the [AMP Stories Experimental docs](https://github.com/ampproject/amp-wp/wiki/AMP-Stories-Experimental). To summarize the  story editor capabilities in this release: 
+For an overview of the editor for AMP Stories, please see the [AMP Stories Experimental docs](https://github.com/ampproject/amp-wp/wiki/AMP-Stories-Experimental). To summarize the story editor capabilities in this release: 
 
 * Multiple story pages can be added in a horizontal editing interface. 
 * Pages can be reordered with drag and drop.
