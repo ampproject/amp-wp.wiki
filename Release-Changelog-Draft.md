@@ -34,7 +34,7 @@ There are also [55+ issues and pull requests](https://github.com/ampproject/amp-
 ### CSS Handling
 
 * Prevent tree-shaking dynamic class names for `amp-date-picker`. https://github.com/ampproject/amp-wp/issues/2658
-* Fix conversion of CSS selectors when HTML tag maps to multiple AMP tags. https://github.com/ampproject/amp-wp/issues/2792
+* Fix conversion of CSS selectors when HTML tag maps to multiple AMP tags. Fixes center-aligned animated GIFs appearing stretched. https://github.com/ampproject/amp-wp/issues/2792
 
 ### Developer Improvements
 
@@ -53,7 +53,6 @@ There are also [55+ issues and pull requests](https://github.com/ampproject/amp-
 * Fixes a regression with using Reader mode in combination with an AMP-compatible theme. https://github.com/ampproject/amp-wp/issues/2753
 * Improved featured image handling and cropping. https://github.com/ampproject/amp-wp/pull/2711
 * Add support for looping video headers. https://github.com/ampproject/amp-wp/pull/2642
-* Ensure AMP customizer gets initialized in Reader mode. https://github.com/ampproject/amp-wp/pull/2754
 
 ## Infrastructure, Technical Debt, and Code Cleanup
 
