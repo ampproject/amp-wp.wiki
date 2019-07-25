@@ -4,15 +4,15 @@ This is the first release candidate of version 1.2.1 of the AMP plugin.
 
 For AMP Stories, there have been [3+ pull requests] merged since [1.2.1-beta1](https://github.com/ampproject/amp-wp/releases/tag/1.2.1-beta1). The most notable changes include:
 
-* Automatic extraction of poster images when uploading videos. See #903.
-* Improved styling of the Call to Action block. See #2706.
+* Automatic extraction of poster images when uploading videos. https://github.com/ampproject/amp-wp/issues/903.
+* Improved styling of the Call to Action block. https://github.com/ampproject/amp-wp/issues/2706.
 
 For general AMP changes, there have been [4+ pull requests]() merged since 1.2.1-beta1. Some changes to highlight include:
 
-* Fixed an incompatibility with the columns block in the regular block editor. See #2870.
-* Prevent exceptions when dealing with invalid attributes on DOM elements. See #2866.
-* Added missing `alt` attribute to `amp-img` elements in carousel generated via gallery shortcode. See #2848.
-* Fix handling of bound `amp-bind` attributes in self-closing tags. See #2854.
+* Fixed an incompatibility with the columns block in the regular block editor. https://github.com/ampproject/amp-wp/issues/2870.
+* Prevent exceptions when dealing with invalid attributes on DOM elements. https://github.com/ampproject/amp-wp/issues/2866.
+* Added missing `alt` attribute to `amp-img` elements in carousel generated via gallery shortcode. https://github.com/ampproject/amp-wp/issues/2848.
+* Fix handling of bound `amp-bind` attributes in self-closing tags. https://github.com/ampproject/amp-wp/issues/2854.
 
 For the full list of issues and pull requests in this release, please see the [1.2.1 milestone](https://github.com/ampproject/amp-wp/milestone/19?closed=1), with over 140 issues and pull requests. The major highlights in this release include:
 
