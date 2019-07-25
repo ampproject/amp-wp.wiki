@@ -8,12 +8,13 @@ For AMP Stories, there have been [3+ pull requests] merged since [1.2.1-beta1](h
 * Improved styling of the Call to Action block. https://github.com/ampproject/amp-wp/issues/2706.
 * Prevent story templates from appearing in the reusable blocks section of the regular block editor. https://github.com/ampproject/amp-wp/issues/2873.
 
-For general AMP changes, there have been [4+ pull requests]() merged since 1.2.1-beta1. Some changes to highlight include:
+For general AMP changes, there have been [5+ pull requests]() merged since 1.2.1-beta1. Some changes to highlight include:
 
 * Fixed an incompatibility with the columns block in the regular block editor. https://github.com/ampproject/amp-wp/issues/2870.
 * Prevent exceptions when dealing with invalid attributes on DOM elements. https://github.com/ampproject/amp-wp/issues/2866.
 * Added missing `alt` attribute to `amp-img` elements in carousel generated via gallery shortcode. https://github.com/ampproject/amp-wp/issues/2848.
 * Fix handling of bound `amp-bind` attributes in self-closing tags. https://github.com/ampproject/amp-wp/issues/2854.
+* Improves sizing of differently shaped images in a gallery carousel. https://github.com/ampproject/amp-wp/pull/2864.
 
 For the full list of issues and pull requests in this release, please see the [1.2.1 milestone](https://github.com/ampproject/amp-wp/milestone/19?closed=1), with over 140 issues and pull requests. The major highlights in this release include:
 
