@@ -6,6 +6,7 @@ For AMP Stories, there have been [3+ pull requests] merged since [1.2.1-beta1](h
 
 * Automatic extraction of poster images when uploading videos. https://github.com/ampproject/amp-wp/issues/903.
 * Improved styling of the Call to Action block. https://github.com/ampproject/amp-wp/issues/2706.
+* Prevent story templates from appearing in the reusable blocks section of the regular block editor. https://github.com/ampproject/amp-wp/issues/2873.
 
 For general AMP changes, there have been [4+ pull requests]() merged since 1.2.1-beta1. Some changes to highlight include:
 
