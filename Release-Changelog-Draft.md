@@ -30,8 +30,6 @@ For general AMP changes, there have been [~29 pull requests](https://github.com/
 * Tidy up templates directory for Reader mode. https://github.com/ampproject/amp-wp/pull/2935
 * Fix handling of `child_tag_name_oneof` constraint in tag spec, which fixes issues with `nav` elements in `amp-sidebar`. https://github.com/ampproject/amp-wp/pull/2926
 
-For the full list of issues and pull requests in this release, please see the [1.2.1 milestone](https://github.com/ampproject/amp-wp/milestone/19?closed=1), with over 140 issues and pull requests. The major highlights in this release include:
-
 Please review the [v1.2.1 milestone](https://github.com/ampproject/amp-wp/milestone/19) for what else to expect in the subsequent stable release. See also diff [1.2.1-beta1...1.2.1-beta2](https://github.com/ampproject/amp-wp/compare/1.2.1-beta1...1.2.1-beta2).
 
 As a reminder, you will need the latest version of the [Gutenberg plugin](https://wordpress.org/plugins/gutenberg/) installed (v5.8+ specifically) to use AMP Stories, since the AMP Stories editor uses bleeding-edge features of WordPress's block editor which are not yet in a WordPress core release. You can then install the `amp.zip` build below by [uploading it in the WordPress admin](https://codex.wordpress.org/Plugins_Add_New_Screen#Upload_Plugins). Once active, enable the AMP Stories feature from the AMP admin settings screen.
