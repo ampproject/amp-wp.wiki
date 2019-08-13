@@ -11,6 +11,7 @@ For AMP Stories, there have been [XYZ+ pull requests] merged since [1.2.1-beta1]
 * Improve compatibility with Gutenberg 6.3.0. https://github.com/ampproject/amp-wp/pull/2919, https://github.com/ampproject/amp-wp/pull/3020.
 * Ensure additional story images and fallback publisher image are included in schema.org metadata. https://github.com/ampproject/amp-wp/pull/2930.
 * Improved usability of reordering elements in the layers panel. https://github.com/ampproject/amp-wp/pull/2920.
+* New "snapping" feature that makes it easy to nicely rotate elements. https://github.com/ampproject/amp-wp/pull/2967.
 
 For general AMP changes, there have been [XYZ+ pull requests]() merged since 1.2.1-beta1. Some changes to highlight include:
 
