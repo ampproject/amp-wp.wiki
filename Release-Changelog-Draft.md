@@ -2,7 +2,7 @@
 
 This is the second beta of version 1.2.1 of the AMP plugin, following [1.2.1-beta1](https://github.com/ampproject/amp-wp/releases/tag/1.2.1-beta1).
 
-For AMP Stories there have been [21+ pull requests](https://github.com/ampproject/amp-wp/pulls?q=is%3Apr+merged%3A2019-07-18T19%3A13%3A39Z..2019-08-13T19%3A52%3A00Z+is%3Aclosed+label%3A%22AMP+Stories%22) merged (and [8 issues closed](https://github.com/ampproject/amp-wp/issues?utf8=%E2%9C%93&q=is%3Aissue+closed%3A2019-07-18T19%3A13%3A39Z..2019-08-13T19%3A52%3A00Z+is%3Aclosed+label%3A%22AMP+Stories%22+milestone%3Av1.2.1+)) since the previous pre-release. The most notable changes include:
+For AMP Stories there have been [21+ pull requests](https://github.com/ampproject/amp-wp/pulls?q=is%3Apr+merged%3A2019-07-18T19%3A13%3A39Z..2019-08-13T19%3A52%3A00Z+is%3Aclosed+label%3A%22AMP+Stories%22) merged (and [25 issues closed](https://github.com/ampproject/amp-wp/issues?utf8=%E2%9C%93&q=is%3Aissue+closed%3A2019-07-18T19%3A13%3A39Z..2019-08-13T19%3A52%3A00Z+is%3Aclosed+label%3A%22AMP+Stories%22+milestone%3Av1.2.1+)) since the previous pre-release. The most notable changes include:
 
 * Automatic extraction of poster images when uploading videos. https://github.com/ampproject/amp-wp/issues/903
 * Improved styling and positioning of the Call to Action block. https://github.com/ampproject/amp-wp/issues/2706
