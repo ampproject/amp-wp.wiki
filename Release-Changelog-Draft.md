@@ -36,4 +36,4 @@ As a reminder, you will need the latest version of the [Gutenberg plugin](https:
 
 To install as a Git submodule, consider [1.2.1-beta2-built](https://github.com/ampproject/amp-wp/releases/tag/1.2.1-beta2-built).
 
-_The 1.2.1 stable release is due by August 20th, 2019._
+_The 1.2.1 stable release is due by late August._
