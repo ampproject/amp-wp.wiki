@@ -2,11 +2,11 @@
 
 This is the first release candidate of version 1.2.1 of the AMP plugin, following [1.2.1-beta2](https://github.com/ampproject/amp-wp/releases/tag/1.2.1-beta2) and [1.2.1-beta1](https://github.com/ampproject/amp-wp/releases/tag/1.2.1-beta1).
 
-For AMP Stories there have been [~21 pull requests](https://github.com/ampproject/amp-wp/pulls?q=is%3Apr+merged%3A2019-07-18T19%3A13%3A39Z..2019-08-13T19%3A52%3A00Z+is%3Aclosed+label%3A%22AMP+Stories%22+milestone%3Av1.2.1) merged (and [~25 issues closed](https://github.com/ampproject/amp-wp/issues?utf8=%E2%9C%93&q=is%3Aissue+closed%3A2019-07-18T19%3A13%3A39Z..2019-08-13T19%3A52%3A00Z+is%3Aclosed+label%3A%22AMP+Stories%22+milestone%3Av1.2.1+)) since the previous pre-release. The most notable changes include:
+For AMP Stories there have been [~1 pull requests](https://github.com/ampproject/amp-wp/pulls?utf8=%E2%9C%93&q=is%3Apr+merged%3A2019-08-13T19%3A52%3A00Z..2019-08-20T19%3A00%3A00Z+is%3Aclosed+label%3A%22AMP+Stories%22+milestone%3Av1.2.1+) merged (and [~4 issues closed](https://github.com/ampproject/amp-wp/issues?utf8=%E2%9C%93&q=is%3Aissue+closed%3A2019-08-13T19%3A52%3A00Z..2019-08-20T19%3A00%3A00Z+is%3Aclosed+label%3A%22AMP+Stories%22+milestone%3Av1.2.1+)) since the previous pre-release. The most notable changes include:
 
 * ...
 
-For general AMP changes, there have been [~29 pull requests](https://github.com/ampproject/amp-wp/pulls?q=is%3Apr+merged%3A2019-07-18T19%3A13%3A39Z..2019-08-13T19%3A52%3A00Z+is%3Aclosed+-label%3A%22AMP+Stories%22+-author%3Arenovate-bot+milestone%3Av1.2.1) merged (and [~8 issues closed](https://github.com/ampproject/amp-wp/issues?utf8=%E2%9C%93&q=is%3Aissue+closed%3A2019-07-18T19%3A13%3A39Z..2019-08-13T19%3A52%3A00Z+is%3Aclosed+-label%3A%22AMP+Stories%22+milestone%3Av1.2.1+)) since 1.2.1-beta1. Some changes to highlight include:
+For general AMP changes, there have been [~2 pull requests](https://github.com/ampproject/amp-wp/pulls?q=is%3Apr+merged%3A2019-08-13T19%3A52%3A00Z..2019-08-20T19%3A00%3A00Z+is%3Aclosed+-label%3A%22AMP+Stories%22+-author%3Arenovate-bot+milestone%3Av1.2.1) merged (and [~0 issues closed](https://github.com/ampproject/amp-wp/issues?utf8=%E2%9C%93&q=is%3Aissue+closed%3A2019-08-13T19%3A52%3A00Z..2019-08-20T19%3A00%3A00Z+is%3Aclosed+-label%3A%22AMP+Stories%22+milestone%3Av1.2.1+)) since 1.2.1-beta2. Some changes to highlight include:
 
 * ...
 
