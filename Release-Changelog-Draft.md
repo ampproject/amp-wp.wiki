@@ -4,7 +4,7 @@ This is the first release candidate of version 1.2.1 of the AMP plugin, followin
 
 For AMP Stories there have been [~5 pull requests](https://github.com/ampproject/amp-wp/pulls?utf8=%E2%9C%93&q=is%3Apr+merged%3A2019-08-13T19%3A52%3A00Z..2019-08-20T19%3A00%3A00Z+is%3Aclosed+label%3A%22AMP+Stories%22+milestone%3Av1.2.1+) merged (and [~4 issues closed](https://github.com/ampproject/amp-wp/issues?utf8=%E2%9C%93&q=is%3Aissue+closed%3A2019-08-13T19%3A52%3A00Z..2019-08-20T19%3A00%3A00Z+is%3Aclosed+label%3A%22AMP+Stories%22+milestone%3Av1.2.1+)) since the previous pre-release. The most notable changes include:
 
-* Add inline text color support. https://github.com/ampproject/amp-wp/pull/3033
+* Add inline text color support (flat text background scrim). https://github.com/ampproject/amp-wp/pull/3033
 * Require double click (or just two clicks) for editing. https://github.com/ampproject/amp-wp/pull/2863
 * Harden logic for normalizing image metadata before adding story images. https://github.com/ampproject/amp-wp/pull/3049
 * Wait until content loaded before calculating font size. https://github.com/ampproject/amp-wp/pull/3052
