@@ -8,15 +8,61 @@ The major highlights in this release include:
 
 ## AMP Stories
 
-...
+To summarize the story editor changes in this release:
+
+* Added a new option to [export a story](https://amp-wp.org/documentation/amp-stories/exporting-stories/) as a portable ZIP archive.
+* The editor now ensures that only media files with the correct mime types can be uploaded.
+* Added an option to turn off captions for videos.
+* Internationalization improvements to make translation eaiser.
+* Various styling improvements in the editor UI.
+* Improved UX of the template inserter.
+* Fixed an edge case in the Latest Stories block.
+* Various fixes around block resizing and font size calculations.
+* Fixed an issue where HTML was erroneously stripped for users with Author role.
+
+This release's focus was on further improving the AMP Stories experience and fixing the most pressing issues that came up since 1.2.0.
 
 As a reminder, you will need the latest version of the [Gutenberg plugin](https://wordpress.org/plugins/gutenberg/) installed (v5.8+ specifically) to use AMP Stories, since the AMP Stories editor uses bleeding-edge features of WordPress's block editor which are not yet in a WordPress core release.
 
 ## Website Mode Updates
 
-...
+There are also [55+ issues and pull requests](https://github.com/ampproject/amp-wp/issues?q=milestone%3Av1.2+is%3Aclosed+-label%3A%22AMP+Stories%22+-involves%3Arenovate-bot) that have been closed for the website experience.
 
+### Embeds
 
+* Improve Soundcloud embeds to support playlists, improve layout, and add a fallback. https://github.com/ampproject/amp-wp/issues/2715
+* Improve support for Facebook widget layout. https://github.com/ampproject/amp-wp/pull/2776
+
+### CSS Handling
+
+* Prevent tree-shaking dynamic class names for `amp-date-picker`. https://github.com/ampproject/amp-wp/issues/2658
+* Fix conversion of CSS selectors when HTML tag maps to multiple AMP tags. Fixes center-aligned animated GIFs appearing stretched. https://github.com/ampproject/amp-wp/issues/2792
+
+### Developer Improvements
+
+* Fixes compatibility with other plugins and older WordPress installations by correcting the polyfills for WordPress 4.9. https://github.com/ampproject/amp-wp/issues/2679
+* Added a new `amp_post_template_body_open` hook to the Reader mode template. https://github.com/ampproject/amp-wp/pull/1143
+
+### Validation Changes
+
+* Guard against infinite recursion when matching a theme source. https://github.com/ampproject/amp-wp/issues/2547
+* Prevent errors around handling validation of widgets. https://github.com/ampproject/amp-wp/issues/2698
+* Improve handling of iframes. https://github.com/ampproject/amp-wp/pull/2712
+* Update allowed tags/attributes from spec in amphtml 1907022322580. https://github.com/ampproject/amp-wp/pull/2816
+
+### Themes and Templates
+
+* Fixes a regression with using Reader mode in combination with an AMP-compatible theme. https://github.com/ampproject/amp-wp/issues/2753
+* Improved featured image handling and cropping. https://github.com/ampproject/amp-wp/pull/2711
+* Add support for looping video headers. https://github.com/ampproject/amp-wp/pull/2642
+
+### Infrastructure, Technical Debt, and Code Cleanup
+
+* Made sure the main plugin file is still parseable on PHP 5.2+. https://github.com/ampproject/amp-wp/pull/2766
+* Major code readability and maintainability improvements. https://github.com/ampproject/amp-wp/pull/2493
+* Converted all of the PHP source code to use short array syntax. https://github.com/ampproject/amp-wp/pull/2767
+* Add webpackbar plugin to have nicer output. https://github.com/ampproject/amp-wp/pull/2814 https://github.com/ampproject/amp-wp/pull/2818
+* Begin with some E2E Tests. https://github.com/ampproject/amp-wp/pull/2708
 
 ## Props
 
@@ -28,6 +74,7 @@ Thanks to the many contributors who made this release possible through work on d
 [Chris Christoff](https://github.com/chriscct7),
 [Claudio Sossi](https://github.com/csossi),
 [Daniele Scasciafratte](https://github.com/Mte90),
+[Dawid Młynarz](https://github.com/dawidmlynarz),
 [Derek Herman](https://github.com/valendesigns),
 [Dhruva Gupta](https://github.com/dhruva205),
 [Felix Arntz](https://github.com/felixarntz),
