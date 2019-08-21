@@ -8,7 +8,7 @@ The major highlights in this release include:
 
 ## AMP Stories
 
-To summarize the story editor changes in this release:
+See the [119+ issues and pull requests](https://github.com/ampproject/amp-wp/issues?q=milestone%3Av1.2.1+is%3Aclosed+label%3A%22AMP+Stories%22) in this release for stories. To summarize the story editor changes in this release:
 
 * Added a new option to [export a story](https://amp-wp.org/documentation/amp-stories/exporting-stories/) as a portable ZIP archive.
 * The editor now ensures that only media files with the correct mime types can be uploaded.
@@ -26,7 +26,7 @@ As a reminder, you will need the latest version of the [Gutenberg plugin](https:
 
 ## Website Mode Updates
 
-There are also [55+ issues and pull requests](https://github.com/ampproject/amp-wp/issues?q=milestone%3Av1.2+is%3Aclosed+-label%3A%22AMP+Stories%22+-involves%3Arenovate-bot) that have been closed for the website experience.
+There are also [72+ issues and pull requests](https://github.com/ampproject/amp-wp/issues?q=milestone%3Av1.2.1+is%3Aclosed+-label%3A%22AMP+Stories%22+-involves%3Arenovate-bot) that have been closed for the website experience.
 
 ### Embeds
 
