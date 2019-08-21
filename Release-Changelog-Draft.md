@@ -23,17 +23,27 @@ As a reminder, you will need the latest version of the [Gutenberg plugin](https:
 Thanks to the many contributors who made this release possible through work on development, design, testing, project management, and more:
 
 [Alberto Medina](https://github.com/amedina),
+[Birgit Pauli-Haack](https://github.com/bph),
 [Cathi Bosco](https://github.com/cathibosco),
+[Chris Christoff](https://github.com/chriscct7),
 [Claudio Sossi](https://github.com/csossi),
+[Daniele Scasciafratte](https://github.com/Mte90),
 [Derek Herman](https://github.com/valendesigns),
+[Dhruva Gupta](https://github.com/dhruva205),
 [Felix Arntz](https://github.com/felixarntz),
+[Jackie D'Elia](https://github.com/jdelia),
+[Jefferson Rabb](https://github.com/jeffersonrabb),
+[Jory Hogeveen](https://github.com/JoryHogeveen),
+[maciejmackowiak](https://github.com/maciejmackowiak),
 [Mackenzie Hartung](https://github.com/MackenzieHartung),
 [Miina Sikk](https://github.com/miina),
+[Mika Epstein](https://github.com/Ipstenu),
 [Mike Crantea](https://github.com/mehigh),
 [PatOnTheBack](https://github.com/PatOnTheBack),
 [Pascal Birchler](https://github.com/swissspidy),
 [Ryan Kienstra](https://github.com/kienstra),
 [Thierry Muller](https://github.com/ThierryA),
+[Vinay Mahagaokar](https://github.com/vinaymahag),
 [Vincent Koc](https://github.com/koconder),
 and [Weston Ruter](https://github.com/westonruter).
 
