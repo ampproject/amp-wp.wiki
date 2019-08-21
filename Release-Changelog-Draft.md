@@ -10,21 +10,20 @@ The major highlights in this release include:
 
 See the [119+ issues and pull requests](https://github.com/ampproject/amp-wp/issues?q=milestone%3Av1.2.1+is%3Aclosed+label%3A%22AMP+Stories%22) in this release for stories. To summarize the story editor changes in this release:
 
-* Added a new option to [export a story](https://amp-wp.org/documentation/amp-stories/exporting-stories/) as a portable ZIP archive.
-* The editor now ensures that only media files with the correct mime types can be uploaded.
-* Added an option to turn off captions for videos.
-* Internationalization improvements to make translation easier.
-* Various styling improvements in the editor UI.
-* Improved UX of the template inserter.
-* Fixed an edge case in the Latest Stories block.
-* Various fixes around block resizing and font size calculations.
-* Fixed an issue where HTML was erroneously stripped for users with Author role.
-* Automatic extraction of poster images when uploading videos. https://github.com/ampproject/amp-wp/issues/903
-* Improved styling and positioning of the Call to Action block. https://github.com/ampproject/amp-wp/issues/2706
+* Add a new option to [export a story](https://amp-wp.org/documentation/amp-stories/exporting-stories/) as a portable ZIP archive.
+* Ensure only media files with the correct mime types can be uploaded.
+* Add an option to turn off captions for videos.
+* Make various styling improvements in the editor UI.
+* Improve UX of the template inserter.
+* Fix an edge case in the Latest Stories block.
+* Improve block resizing and font size calculations.
+* Fix an issue where HTML was erroneously stripped for users with Author role.
+* Add automatic extraction of poster images when uploading videos. https://github.com/ampproject/amp-wp/issues/903
+* Improve styling and positioning of the Call to Action block. https://github.com/ampproject/amp-wp/issues/2706
 * Improve compatibility with Gutenberg 6.3.0. https://github.com/ampproject/amp-wp/pull/2919, https://github.com/ampproject/amp-wp/pull/3020
 * Ensure additional story images and fallback publisher image are included in schema.org metadata. https://github.com/ampproject/amp-wp/pull/2930
-* Improved usability of reordering elements in the layers panel. https://github.com/ampproject/amp-wp/pull/2920
-* New "snapping" feature that makes it easy to nicely rotate elements. https://github.com/ampproject/amp-wp/pull/2967
+* Improve usability of reordering elements in the layers panel. https://github.com/ampproject/amp-wp/pull/2920
+* Add "snapping" feature that makes it easy to nicely rotate elements. https://github.com/ampproject/amp-wp/pull/2967
 * Add inline text color support (flat text background scrim). https://github.com/ampproject/amp-wp/pull/3033
 * Require double click (or just two clicks) for editing. https://github.com/ampproject/amp-wp/pull/2863
 * Improve story page background media with image srcset, reduced image size, and a11y text. https://github.com/ampproject/amp-wp/pull/3006
