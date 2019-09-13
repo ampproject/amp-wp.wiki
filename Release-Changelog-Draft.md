@@ -12,7 +12,7 @@ For AMP Stories there have been [~19 pull requests](https://github.com/ampprojec
 * Add ability to copy/paste elements across pages. https://github.com/ampproject/amp-wp/issues/2785, https://github.com/ampproject/amp-wp/issues/2786, https://github.com/ampproject/amp-wp/issues/2996, https://github.com/ampproject/amp-wp/issues/2989, https://github.com/ampproject/amp-wp/issues/2990.
 * Allow selection of arbitrary Google Fonts. https://github.com/ampproject/amp-wp/issues/2877, https://github.com/ampproject/amp-wp/issues/3026, https://github.com/ampproject/amp-wp/issues/3027
 * Support assistive (alt) text for images/video. https://github.com/ampproject/amp-wp/issues/2983, https://github.com/ampproject/amp-wp/issues/3185, https://github.com/ampproject/amp-wp/issues/3186.
-* Improve discoverability of of background media. https://github.com/ampproject/amp-wp/issues/2699
+* Improve discoverability of background media. https://github.com/ampproject/amp-wp/issues/2699
 * Add previewing of animations inside the editor. https://github.com/ampproject/amp-wp/issues/3069, https://github.com/ampproject/amp-wp/issues/3070.
 * Add configuration for default page advancements at global and story level. https://github.com/ampproject/amp-wp/issues/1995
 
