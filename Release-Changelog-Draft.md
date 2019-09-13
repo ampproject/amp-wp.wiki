@@ -47,6 +47,7 @@ Thanks to the many contributors who made this release possible through work on d
 [Cathi Bosco](https://github.com/cathibosco),
 [Claudio Sossi](https://github.com/csossi),
 [Evan Mattson](https://github.com/aaemnnosttv),
+[Jaroslav Polakovič](https://github.com/dero),
 [Jonny Harris](https://github.com/spacedmonkey),
 [Mackenzie Hartung](https://github.com/MackenzieHartung),
 [Miina Sikk](https://github.com/miina),
