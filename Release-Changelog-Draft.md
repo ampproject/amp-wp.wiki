@@ -15,6 +15,7 @@ For AMP Stories there have been [~21 pull requests](https://github.com/ampprojec
 * Improve discoverability of background media. https://github.com/ampproject/amp-wp/issues/2699
 * Add previewing of animations inside the editor. https://github.com/ampproject/amp-wp/issues/3069, https://github.com/ampproject/amp-wp/issues/3070.
 * Add configuration for default page advancements at global and story level. https://github.com/ampproject/amp-wp/issues/1995
+* Introduce `amp_story_head` action which runs where `wp_head` normally would, allowing plugins like Jetpack and WordPress SEO to augment stories with metadata. https://github.com/ampproject/amp-wp/issues/2968, https://github.com/ampproject/amp-wp/pull/3039, https://github.com/ampproject/amp-wp/pull/3175, https://github.com/Automattic/jetpack/pull/13416, https://github.com/Yoast/wordpress-seo/pull/13446.
 
 As a reminder, you will need the latest version of the [Gutenberg plugin](https://wordpress.org/plugins/gutenberg/) installed (v5.9+ specifically) to use AMP Stories, since the AMP Stories editor uses bleeding-edge features of WordPress's block editor which are not yet in a WordPress core release.
 
@@ -22,7 +23,7 @@ As a reminder, you will need the latest version of the [Gutenberg plugin](https:
 
 For the Website experience there have been [~39 pull requests](https://github.com/ampproject/amp-wp/pulls?q=is%3Apr+merged%3A%3C2019-09-13T20%3A00%3A00Z+is%3Aclosed+-label%3A%22AMP+Stories%22+milestone%3Av1.3+-involves%3Arenovate-bot) merged (and [~18 issues closed](https://github.com/ampproject/amp-wp/issues?q=is%3Aissue+closed%3A%3C2019-09-13T20%3A00%3A00Z+is%3Aclosed+-label%3A%22AMP+Stories%22+milestone%3Av1.3)) since the previous stable release. The most notable changes include:
 
-...
+* Add `amp_print_analytics` action triggering before printing entries as `<amp-analytics>`. https://github.com/ampproject/amp-wp/pull/3106
 
 ## Props
 
