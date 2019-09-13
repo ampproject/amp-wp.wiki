@@ -29,6 +29,7 @@ For the Website experience there have been [~39 pull requests](https://github.co
 Thanks to the many contributors who made this release possible through work on development, design, testing, project management, and more:
 
 [Alain Schlesser](https://github.com/schlessera),
+[Alberto Medina](https://github.com/amedina),
 [Ben Bowler](https://github.com/benbowler),
 [Cathi Bosco](https://github.com/cathibosco),
 [Claudio Sossi](https://github.com/csossi),
