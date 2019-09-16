@@ -63,4 +63,8 @@ Thanks to the many contributors who made this release possible through work on d
 [Vinay Mahagaokar](https://github.com/vinaymahag),
 and [Weston Ruter](https://github.com/westonruter).
 
+## Installation
+
+You can then install the `amp.zip` build below by [uploading it in the WordPress admin](https://codex.wordpress.org/Plugins_Add_New_Screen#Upload_Plugins). Once active, enable the AMP Stories feature from the AMP admin settings screen.
+
 <!--To install as a Git submodule, consider [1.3-beta1-built](https://github.com/ampproject/amp-wp/releases/tag/1.3-beta1-built).-->
