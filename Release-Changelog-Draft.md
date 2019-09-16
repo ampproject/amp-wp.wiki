@@ -33,6 +33,9 @@ For the Website experience there have been [~39 pull requests](https://github.co
 * Add warning notice to AMP settings screen when not using HTTPS. https://github.com/ampproject/amp-wp/issues/2006, https://github.com/ampproject/amp-wp/pull/3219.
 * Show notice when a theme is designed for Reader mode, in the same way a notice is displayed when a theme is designed for Standard/Transitional modes. https://github.com/ampproject/amp-wp/pull/3188
 * Add `amp_print_analytics` action triggering before printing entries as `<amp-analytics>`. https://github.com/ampproject/amp-wp/pull/3106
+* Refactor tag-and-attribute sanitizer to use recursive depth-first post-order traversal, keeping track of the open elements to improve performance and facilitate validation. https://github.com/ampproject/amp-wp/pull/3243
+* Improve validation error reporting for nested invalid elements. https://github.com/ampproject/amp-wp/issues/1493, https://github.com/ampproject/amp-wp/pull/3243
+* Prevent enforcing validation constraints on element attributes containing Mustache variables when inside of `template` elements. https://github.com/ampproject/amp-wp/issues/3137, https://github.com/ampproject/amp-wp/pull/3243
 * Improve validation of URLs. https://github.com/ampproject/amp-wp/pull/3151
 * Add missing lightbox attributes & node on aligned image blocks, and fix lightbox on file-linked galleries. https://github.com/ampproject/amp-wp/pull/3099, https://github.com/ampproject/amp-wp/pull/3097.
 * Improve reliability of plugin build task. https://github.com/ampproject/amp-wp/pull/3183
