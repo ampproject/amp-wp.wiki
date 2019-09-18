@@ -1,3 +1,19 @@
+# v1.3-RC1
+
+For the full list of issues and pull requests in this release, please see the [1.3 milestone](https://github.com/ampproject/amp-wp/milestone/18?closed=1), with ~175 issues and pull requests. Since [1.3-beta1](https://github.com/ampproject/amp-wp/releases/tag/1.3-beta1), there have been [11 closed issues and merged pull requests](https://github.com/ampproject/amp-wp/issues?utf8=%E2%9C%93&q=closed%3A2019-09-16T18%3A50%3A00Z..2019-09-18T20%3A00%3A00Z+is%3Aclosed+milestone%3Av1.3+-involves%3Arenovate-bot), including:
+
+* Fix resize for non-fit text box in Stories. https://github.com/ampproject/amp-wp/pull/3259, https://github.com/ampproject/amp-wp/issues/3199
+* Fix issue with keyboard cut to clipboard in Stories. https://github.com/ampproject/amp-wp/pull/3246, https://github.com/ampproject/amp-wp/issues/3250
+* Strip 100% width/height from layout=fill elements. https://github.com/ampproject/amp-wp/pull/3295, https://github.com/ampproject/amp-wp/issues/3277
+* Remove unused Google Fonts SVGs. https://github.com/ampproject/amp-wp/pull/3289
+* Use `template_dir` consistently as signal for Transitional mode. https://github.com/ampproject/amp-wp/pull/3286 
+
+## Installation
+
+You can install the `amp.zip` build below by [uploading it in the WordPress admin](https://codex.wordpress.org/Plugins_Add_New_Screen#Upload_Plugins). Once active, enable the AMP Stories feature from the AMP admin settings screen.
+
+<!--To install as a Git submodule, consider [1.3-beta1-built](https://github.com/ampproject/amp-wp/releases/tag/1.3-beta1-built).-->
+
 # v1.3-beta1
 
 For the full list of issues and pull requests in this release, please see the [1.3 milestone](https://github.com/ampproject/amp-wp/milestone/18?closed=1), with over 120 issues and pull requests.
