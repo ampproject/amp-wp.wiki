@@ -1,3 +1,32 @@
+# v1.3-RC2
+
+This is the second release candidate of v1.3, following [1.3-RC1](https://github.com/ampproject/amp-wp/releases/tag/1.3-RC1). For the full list of issues and pull requests in this release, please see the [1.3 milestone](https://github.com/ampproject/amp-wp/milestone/18?closed=1), with ~186 issues and pull requests. Please review the [1.3-beta1 release notes](https://github.com/ampproject/amp-wp/releases/tag/1.3-beta1). Since RC1, there have been [12 closed issues and merged pull requests](https://github.com/ampproject/amp-wp/issues?q=closed%3A2019-09-18T20%3A00%3A00Z..2019-09-24T19%3A00%3A00Z+is%3Aclosed+milestone%3Av1.3+-involves%3Arenovate-bot), including:
+
+* Improve accessibility and implement automated accessibility testing using Axe. https://github.com/ampproject/amp-wp/pull/3294, https://github.com/ampproject/amp-wp/issues/3301
+* Prevent selection of unsupported video types when inserting background video. https://github.com/ampproject/amp-wp/issues/3308, https://github.com/ampproject/amp-wp/pull/3314
+* Prevent `the_content` filters from adding content which causes the `amp-story` element and `amp-story-page` element to be removed from the page. https://github.com/ampproject/amp-wp/issues/3321, https://github.com/ampproject/amp-wp/pull/3336
+* Fix `excessive_css` validation error which occurred upon selecting a custom font in a story. https://github.com/ampproject/amp-wp/pull/3328
+* Improve handling of Stories in Compatibility Tool, including allowing a validation error to be rejected without an infinite redirect ensuing on the frontend. https://github.com/ampproject/amp-wp/pull/3329
+* Ensure all AMP scripts (including `v0.js`) get moved to the `head`; this prevents a validation error for an invalid `script` from appearing when adding a Latest Stories block to a page. https://github.com/ampproject/amp-wp/pull/3334
+
+## Installation
+
+You can install the `amp.zip` build below by [uploading it in the WordPress admin](https://codex.wordpress.org/Plugins_Add_New_Screen#Upload_Plugins). Once active, enable the AMP Stories feature from the AMP admin settings screen.
+
+<!--To install as a Git submodule, consider [1.3-RC2-built](https://github.com/ampproject/amp-wp/releases/tag/1.3-RC2-built).-->
+
+
+
+
+
+
+
+
+
+
+
+
+
 # v1.3-RC1
 
 For the full list of issues and pull requests in this release, please see the [1.3 milestone](https://github.com/ampproject/amp-wp/milestone/18?closed=1), with ~175 issues and pull requests. Please review the [1.3-beta1 release notes](https://github.com/ampproject/amp-wp/releases/tag/1.3-beta1). Since beta1, there have been [11 closed issues and merged pull requests](https://github.com/ampproject/amp-wp/issues?utf8=%E2%9C%93&q=closed%3A2019-09-16T18%3A50%3A00Z..2019-09-18T20%3A00%3A00Z+is%3Aclosed+milestone%3Av1.3+-involves%3Arenovate-bot), including:
@@ -12,7 +41,7 @@ For the full list of issues and pull requests in this release, please see the [1
 
 You can install the `amp.zip` build below by [uploading it in the WordPress admin](https://codex.wordpress.org/Plugins_Add_New_Screen#Upload_Plugins). Once active, enable the AMP Stories feature from the AMP admin settings screen.
 
-<!--To install as a Git submodule, consider [1.3-beta1-built](https://github.com/ampproject/amp-wp/releases/tag/1.3-beta1-built).-->
+<!--To install as a Git submodule, consider [1.3-RC1-built](https://github.com/ampproject/amp-wp/releases/tag/1.3-RC1-built).-->
 
 # v1.3-beta1
 
