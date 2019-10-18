@@ -24,7 +24,7 @@ Once WordPress 5.3 is released, the Gutenberg requirement will be dropped in fav
 
 ## Website Experience
 
-For the Website experience there have been [~31 pull requests](https://github.com/ampproject/amp-wp/pulls?utf8=%E2%9C%93&q=is%3Apr+is%3Aclosed+-label%3A%22AMP+Stories%22+milestone%3Av1.4+-involves%3Arenovate-bot) merged (and [~15 issues closed](https://github.com/ampproject/amp-wp/issues?utf8=%E2%9C%93&q=is%3Aissue+is%3Aclosed+-label%3A%22AMP+Stories%22+milestone%3Av1.4)) since the previous stable release. The most notable changes include:
+For the Website experience there have been [~34 pull requests](https://github.com/ampproject/amp-wp/pulls?utf8=%E2%9C%93&q=is%3Apr+is%3Amerged+closed%3A%3C2019-10-18T22%3A45%3A00Z+-label%3A%22AMP+Stories%22+milestone%3Av1.4+-author%3Arenovate-bot) merged (and [~17 issues closed](https://github.com/ampproject/amp-wp/issues?utf8=%E2%9C%93&q=is%3Aissue+closed%3A%3C2019-10-18T22%3A45%3A00Z+-label%3A%22AMP+Stories%22+milestone%3Av1.4)) since the previous stable release. The most notable changes include:
 
 * Discontinue excluding excessive CSS by default on Standard mode sites. https://github.com/ampproject/amp-wp/issues/2326
 * Remove validation handling options with the checkbox to disable auto-accepting sanitization. https://github.com/ampproject/amp-wp/issues/3350
