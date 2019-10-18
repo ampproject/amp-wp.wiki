@@ -47,7 +47,7 @@ For the Website experience there have been [~34 pull requests](https://github.co
 
 Thanks to the many contributors who made this release possible through work on development, design, testing, project management, and more:
 
-[Alain Schlesser](https://github.com/schlessera), [Alberto Medina](https://github.com/amedina), [Cathi Bosco](https://github.com/cathibosco), [Claudio Sossi](https://github.com/csossi), [Jonny Harris](https://github.com/spacedmonkey), [Mackenzie Hartung](https://github.com/MackenzieHartung), [Miina Sikk](https://github.com/miina), [Morten Barklund](https://github.com/barklund), [Pascal Birchler](https://github.com/swissspidy), [Pierre Gordon](https://github.com/pierlon), [Ryan Kienstra](https://github.com/kienstra), [samitron7](https://github.com/samitron7), [Thierry Muller](https://github.com/ThierryA), [Thrijith Thankachan](https://github.com/thrijith), [Vamsee Jasti](https://github.com/jasti), and [Weston Ruter](https://github.com/westonruter).
+[Alain Schlesser](https://github.com/schlessera), [Alberto Medina](https://github.com/amedina), [Cathi Bosco](https://github.com/cathibosco), [Claudio Sossi](https://github.com/csossi), [Jonny Harris](https://github.com/spacedmonkey), [Mackenzie Hartung](https://github.com/MackenzieHartung), [Miina Sikk](https://github.com/miina), [Morten Barklund](https://github.com/barklund), [Pascal Birchler](https://github.com/swissspidy), [Pierre Gordon](https://github.com/pierlon), [Ryan Kienstra](https://github.com/kienstra), [samitron7](https://github.com/samitron7), [Thierry Muller](https://github.com/ThierryA), [Vamsee Jasti](https://github.com/jasti), and [Weston Ruter](https://github.com/westonruter).
 
 ## Installation
 
