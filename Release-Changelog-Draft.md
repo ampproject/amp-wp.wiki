@@ -6,7 +6,7 @@ The major highlights in this release include:
 
 ## Stories Experience
 
-For AMP Stories there have been [~27 pull requests](https://github.com/ampproject/amp-wp/pulls?utf8=%E2%9C%93&q=is%3Apr+is%3Amerged+closed%3A%3C2019-10-18T22%3A45%3A00Z+label%3A%22AMP+Stories%22+milestone%3Av1.4) merged (and [~21 issues closed](https://github.com/ampproject/amp-wp/issues?utf8=%E2%9C%93&q=is%3Aissue+is%3Aclosed+label%3A%22AMP+Stories%22+milestone%3Av1.4)) since the previous stable release. The most notable changes include:
+For AMP Stories there have been [~27 pull requests](https://github.com/ampproject/amp-wp/pulls?utf8=%E2%9C%93&q=is%3Apr+is%3Amerged+closed%3A%3C2019-10-18T22%3A45%3A00Z+label%3A%22AMP+Stories%22+milestone%3Av1.4) merged (and [~23 issues closed](https://github.com/ampproject/amp-wp/issues?utf8=%E2%9C%93&q=is%3Aissue+closed%3A%3C2019-10-18T22%3A45%3A00Z+label%3A%22AMP+Stories%22+milestone%3Av1.4)) since the previous stable release. The most notable changes include:
 
 * Snapping: Added guidelines when resizing or moving elements. https://github.com/ampproject/amp-wp/issues/2992, https://github.com/ampproject/amp-wp/issues/2993, https://github.com/ampproject/amp-wp/issues/2994, https://github.com/ampproject/amp-wp/issues/2995, https://github.com/ampproject/amp-wp/issues/3458
 * Support for dragging elements across pages. https://github.com/ampproject/amp-wp/issues/3311
