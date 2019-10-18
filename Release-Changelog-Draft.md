@@ -26,14 +26,18 @@ Once WordPress 5.3 is released, the Gutenberg requirement will be dropped in fav
 
 For the Website experience there have been [~34 pull requests](https://github.com/ampproject/amp-wp/pulls?utf8=%E2%9C%93&q=is%3Apr+is%3Amerged+closed%3A%3C2019-10-18T22%3A45%3A00Z+-label%3A%22AMP+Stories%22+milestone%3Av1.4+-author%3Arenovate-bot) merged (and [~17 issues closed](https://github.com/ampproject/amp-wp/issues?utf8=%E2%9C%93&q=is%3Aissue+closed%3A%3C2019-10-18T22%3A45%3A00Z+-label%3A%22AMP+Stories%22+milestone%3Av1.4)) since the previous stable release. The most notable changes include:
 
+* Improve display and usability of validated URL screen. Add overview information about what errors mean. Surface more information about validation error sources, including hook priorities, whether a handle is for a script/style, including the file/line the error is coming from, link to the theme/plugin editor, and ability to connect the link to an external IDE. https://github.com/ampproject/amp-wp/pull/3505
 * Discontinue excluding excessive CSS by default on Standard mode sites. https://github.com/ampproject/amp-wp/issues/2326
+* Eliminate the checkbox option to disable auto-acceptance of sanitization of validation errors. Sites can default to rejecting new validation errors via the `amp_validation_error_default_sanitized` filter ([example](https://gist.github.com/westonruter/c1496d668b2a73a44aa423e6547a59b7)). https://github.com/ampproject/amp-wp/pull/3545, https://github.com/ampproject/amp-wp/issues/3350
 * Remove validation handling options with the checkbox to disable auto-accepting sanitization. https://github.com/ampproject/amp-wp/issues/3350
 * Always replace `no-svg` class with `svg` if exists. https://github.com/ampproject/amp-wp/issues/3009
-* Properly handle processing instructions in sanitizer. https://github.com/ampproject/amp-wp/issues/3409
-* Improve support for Scribd embeds. https://github.com/ampproject/amp-wp/issues/3424
+* Properly handle processing instructions in sanitizer. https://github.com/ampproject/amp-wp/issues/3409, https://github.com/ampproject/amp-wp/pull/3544
+* Improve support for Scribd embeds. https://github.com/ampproject/amp-wp/issues/3424, https://github.com/ampproject/amp-wp/pull/3473
 * Improve support for AMP input mode classes. https://github.com/ampproject/amp-wp/issues/3456
-* Improve support for Giphy embeds. https://github.com/ampproject/amp-wp/issues/3501
-* Set iframe layout to responsive if the embed is aligned to full width. https://github.com/ampproject/amp-wp/issues/3506
+* Set elements layout to responsive if the embed is aligned to full width. 
+* Automatically set `layout=fill` on necessary elements. https://github.com/ampproject/amp-wp/issues/3501, https://github.com/ampproject/amp-wp/pull/3543, https://github.com/ampproject/amp-wp/issues/3142, https://github.com/ampproject/amp-wp/pull/3209, https://github.com/ampproject/amp-wp/pull/3295, https://github.com/ampproject/amp-wp/issues/3506, https://github.com/ampproject/amp-wp/pull/3507
+
+* Add direct support for WordPress TV embeds. https://github.com/ampproject/amp-wp/issues/3508, https://github.com/ampproject/amp-wp/pull/3542
 
 ## Props
 
