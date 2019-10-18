@@ -1,12 +1,12 @@
 # 1.4.0-beta1
 
-For the full list of issues and pull requests in this release, please see the [1.4 milestone](https://github.com/ampproject/amp-wp/milestone/22?closed=1), with over [40 closed issues](https://github.com/ampproject/amp-wp/issues?utf8=%E2%9C%93&q=is%3Aissue+closed%3A%3C2019-10-18T22%3A45%3A00Z+is%3Aclosed+milestone%3Av1.4) and [127 merged pull requests](https://github.com/ampproject/amp-wp/issues?utf8=%E2%9C%93&q=closed%3A%3C2019-10-18T22%3A45%3A00Z+is%3Aclosed+milestone%3Av1.4+is%3Amerged).
+For the full list of issues and pull requests in this release, please see the [1.4 milestone](https://github.com/ampproject/amp-wp/milestone/22?closed=1), with over [40 closed issues](https://github.com/ampproject/amp-wp/issues?utf8=%E2%9C%93&q=is%3Aissue+closed%3A%3C2019-10-18T23%3A30%3A00Z+is%3Aclosed+milestone%3Av1.4) and [127 merged pull requests](https://github.com/ampproject/amp-wp/issues?utf8=%E2%9C%93&q=closed%3A%3C2019-10-18T23%3A30%3A00Z+is%3Aclosed+milestone%3Av1.4+is%3Amerged).
 
 The major highlights in this release include:
 
 ## Stories Experience
 
-For AMP Stories there have been [~27 pull requests](https://github.com/ampproject/amp-wp/pulls?utf8=%E2%9C%93&q=is%3Apr+is%3Amerged+closed%3A%3C2019-10-18T22%3A45%3A00Z+label%3A%22AMP+Stories%22+milestone%3Av1.4) merged (and [~23 issues closed](https://github.com/ampproject/amp-wp/issues?utf8=%E2%9C%93&q=is%3Aissue+closed%3A%3C2019-10-18T22%3A45%3A00Z+label%3A%22AMP+Stories%22+milestone%3Av1.4)) since the previous stable release. The most notable changes include:
+For AMP Stories there have been [~27 pull requests](https://github.com/ampproject/amp-wp/pulls?utf8=%E2%9C%93&q=is%3Apr+is%3Amerged+closed%3A%3C2019-10-18T23%3A30%3A00Z+label%3A%22AMP+Stories%22+milestone%3Av1.4) merged (and [~23 issues closed](https://github.com/ampproject/amp-wp/issues?utf8=%E2%9C%93&q=is%3Aissue+closed%3A%3C2019-10-18T23%3A30%3A00Z+label%3A%22AMP+Stories%22+milestone%3Av1.4)) since the previous stable release. The most notable changes include:
 
 * Snapping: Added guidelines when resizing or moving elements. https://github.com/ampproject/amp-wp/issues/2992, https://github.com/ampproject/amp-wp/issues/2993, https://github.com/ampproject/amp-wp/issues/2994, https://github.com/ampproject/amp-wp/issues/2995, https://github.com/ampproject/amp-wp/issues/3458
 * Support for dragging elements across pages. https://github.com/ampproject/amp-wp/issues/3311
@@ -24,7 +24,7 @@ Once WordPress 5.3 is released, the Gutenberg requirement will be dropped in fav
 
 ## Website Experience
 
-For the Website experience there have been [~34 pull requests](https://github.com/ampproject/amp-wp/pulls?utf8=%E2%9C%93&q=is%3Apr+is%3Amerged+closed%3A%3C2019-10-18T22%3A45%3A00Z+-label%3A%22AMP+Stories%22+milestone%3Av1.4+-author%3Arenovate-bot) merged (and [~17 issues closed](https://github.com/ampproject/amp-wp/issues?utf8=%E2%9C%93&q=is%3Aissue+closed%3A%3C2019-10-18T22%3A45%3A00Z+-label%3A%22AMP+Stories%22+milestone%3Av1.4)) since the previous stable release. The most notable changes include:
+For the Website experience there have been [~34 pull requests](https://github.com/ampproject/amp-wp/pulls?utf8=%E2%9C%93&q=is%3Apr+is%3Amerged+closed%3A%3C2019-10-18T23%3A30%3A00Z+-label%3A%22AMP+Stories%22+milestone%3Av1.4+-author%3Arenovate-bot) merged (and [~17 issues closed](https://github.com/ampproject/amp-wp/issues?utf8=%E2%9C%93&q=is%3Aissue+closed%3A%3C2019-10-18T23%3A30%3A00Z+-label%3A%22AMP+Stories%22+milestone%3Av1.4)) since the previous stable release. The most notable changes include:
 
 * Add core theme support for Twenty Twenty, the new default theme for WordPress 5.3. https://github.com/ampproject/amp-wp/issues/3342, https://github.com/ampproject/amp-wp/pull/3403
 * Improve display and usability of validated URL screen. Add overview information about what errors mean. Surface more information about validation error sources, including hook priorities, whether a handle is for a script/style, including the file/line the error is coming from, link to the theme/plugin editor, and ability to connect the link to an external IDE. https://github.com/ampproject/amp-wp/pull/3505
