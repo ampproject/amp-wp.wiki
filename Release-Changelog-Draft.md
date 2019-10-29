@@ -17,12 +17,6 @@ For AMP Stories there have been [~15 pull requests](https://github.com/ampprojec
 * Fix to always paste new content on top layer. https://github.com/ampproject/amp-wp/issues/3430, https://github.com/ampproject/amp-wp/pull/3600
 * Fix new element initial positioning. https://github.com/ampproject/amp-wp/issues/3541, https://github.com/ampproject/amp-wp/pull/3584
 
-Perhaps already in previous release:
-
-* Fix uploading videos. https://github.com/ampproject/amp-wp/issues/3463, 3487
-* Add context menu option to move block to previous/next page. https://github.com/ampproject/amp-wp/issues/3330 (3417)
-* Add easier way to duplicate a page. https://github.com/ampproject/amp-wp/issues/2532
-
 ## Website Experience
 
 For the Website experience there have been [~23 pull requests](https://github.com/ampproject/amp-wp/pulls?utf8=%E2%9C%93&q=is%3Apr+is%3Amerged+closed%3A2019-10-18T23%3A30%3A00Z..2019-10-29T04%3A00%3A00Z+-label%3A%22AMP+Stories%22+milestone%3Av1.4+-author%3Arenovate-bot) merged (and [~16 issues closed](https://github.com/ampproject/amp-wp/issues?utf8=%E2%9C%93&q=is%3Aissue+closed%3A2019-10-18T23%3A30%3A00Z..2019-10-29T04%3A00%3A00Z+-label%3A%22AMP+Stories%22+milestone%3Av1.4)) since beta1. The most notable changes include:
