@@ -16,6 +16,19 @@ For the Website experience there have been [~23 pull requests](https://github.co
 
 * ...
 
+## Props
+
+Thanks to the many contributors who made this release possible through work on development, design, testing, project management, and more:
+
+[Alain Schlesser](https://github.com/schlessera), [Alberto Medina](https://github.com/amedina), [Cathi Bosco](https://github.com/cathibosco), [Claudio Sossi](https://github.com/csossi), [Ethan Clevenger](https://github.com/ethanclevenger91), [Jonny Harris](https://github.com/spacedmonkey), [Mackenzie Hartung](https://github.com/MackenzieHartung), [Miina Sikk](https://github.com/miina), [Morten Barklund](https://github.com/barklund), [Pascal Birchler](https://github.com/swissspidy), [Paul Bakaus](https://github.com/pbakaus), [Pierre Gordon](https://github.com/pierlon), [Ryan Kienstra](https://github.com/kienstra), [samitron7](https://github.com/samitron7), [Vamsee Jasti](https://github.com/jasti), and [Weston Ruter](https://github.com/westonruter).
+
+## Installation
+
+Now available to [install via WordPress.org](https://wordpress.org/plugins/amp/).
+
+You can also install the `amp.zip` build linked below by [uploading it in the WordPress admin](https://codex.wordpress.org/Plugins_Add_New_Screen#Upload_Plugins). Once active, enable the AMP Stories feature from the AMP admin settings screen.
+
+<!--To install as a Git submodule, consider [1.4.0-RC1-built](https://github.com/ampproject/amp-wp/releases/tag/1.4.0-RC1-built).-->
 
 
 
