@@ -1,3 +1,37 @@
+# 1.4.0
+
+For the full list of issues and pull requests in this release, please see the [1.4 milestone](https://github.com/ampproject/amp-wp/milestone/22?closed=1), with over [145 closed issues](https://github.com/ampproject/amp-wp/issues?q=is%3Aissue+milestone%3Av1.4+is%3Aclosed) and [135 merged pull requests](https://github.com/ampproject/amp-wp/pulls?utf8=%E2%9C%93&q=is%3Amerged+is%3Apr+milestone%3Av1.4).
+
+The major highlights in this release include:
+
+## Stories Experience
+
+For AMP Stories there have been [~33 pull requests](https://github.com/ampproject/amp-wp/pulls?utf8=%E2%9C%93&q=is%3Apr+is%3Aclosed+label%3A%22AMP+Stories%22+milestone%3Av1.4) merged (and [~32 issues closed](https://github.com/ampproject/amp-wp/issues?utf8=%E2%9C%93&q=is%3Aissue+is%3Aclosed+label%3A%22AMP+Stories%22+milestone%3Av1.4)) since the previous stable release. The most notable changes include:
+
+* ...
+
+As a reminder, you will need the latest version of the [Gutenberg plugin](https://wordpress.org/plugins/gutenberg/) installed (v?.?+ specifically) to use AMP Stories, since the AMP Stories editor uses bleeding-edge features of WordPress's block editor which are not yet in a WordPress core release.
+
+## Website Experience
+
+For the Website experience there have been [~55 pull requests](https://github.com/ampproject/amp-wp/pulls?utf8=%E2%9C%93&q=is%3Apr+is%3Aclosed+-label%3A%22AMP+Stories%22+milestone%3Av1.4+-involves%3Arenovate-bot) merged (and [~24 issues closed](https://github.com/ampproject/amp-wp/issues?utf8=%E2%9C%93&q=is%3Aissue+is%3Aclosed+-label%3A%22AMP+Stories%22+milestone%3Av1.4)) since the previous stable release. The most notable changes include:
+
+* ...
+
+## Props
+
+Thanks to the many contributors who made this release possible through work on development, design, testing, project management, and more:
+
+...
+
+## Installation
+
+Now available to [install via WordPress.org](https://wordpress.org/plugins/amp/).
+
+You can also install the `amp.zip` build linked below by [uploading it in the WordPress admin](https://codex.wordpress.org/Plugins_Add_New_Screen#Upload_Plugins). Once active, enable the AMP Stories feature from the AMP admin settings screen.
+
+To install as a Git submodule, consider [1.4.0-built](https://github.com/ampproject/amp-wp/releases/tag/1.4.0-built).
+
 # 1.4.0-RC1
 
 For the full list of issues and pull requests in this release, please see the [1.4 milestone](https://github.com/ampproject/amp-wp/milestone/22?closed=1), with over [69 closed issues](https://github.com/ampproject/amp-wp/issues?q=is%3Aissue+closed%3A%3C2019-10-29T04%3A00%3A00Z+is%3Aclosed+milestone%3Av1.4) and [191 merged pull requests](https://github.com/ampproject/amp-wp/issues?q=merged%3A%3C2019-10-29T04%3A00%3A00Z+is%3Amerged+milestone%3Av1.4).
