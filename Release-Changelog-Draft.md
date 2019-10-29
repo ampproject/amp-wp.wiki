@@ -6,11 +6,21 @@ Since [1.4.0-beta1](https://github.com/ampproject/amp-wp/releases/tag/1.4.0-beta
 
 ## Stories Experience
 
-For AMP Stories there have been [~27 pull requests](https://github.com/ampproject/amp-wp/pulls?utf8=%E2%9C%93&q=is%3Apr+is%3Amerged+closed%3A2019-10-18T23%3A30%3A00Z..2019-10-29T04%3A00%3A00Z+label%3A%22AMP+Stories%22+milestone%3Av1.4) merged (and [~23 issues closed](https://github.com/ampproject/amp-wp/issues?utf8=%E2%9C%93&q=is%3Aissue+closed%3A2019-10-18T23%3A30%3A00Z..2019-10-29T04%3A00%3A00Z+label%3A%22AMP+Stories%22+milestone%3Av1.4)) since beta1. The most notable changes include:
+For AMP Stories there have been [~15 pull requests](https://github.com/ampproject/amp-wp/pulls?utf8=%E2%9C%93&q=is%3Apr+is%3Amerged+closed%3A2019-10-18T23%3A30%3A00Z..2019-10-29T04%3A00%3A00Z+label%3A%22AMP+Stories%22+milestone%3Av1.4) merged (and [~14 issues closed](https://github.com/ampproject/amp-wp/issues?utf8=%E2%9C%93&q=is%3Aissue+closed%3A2019-10-18T23%3A30%3A00Z..2019-10-29T04%3A00%3A00Z+label%3A%22AMP+Stories%22+milestone%3Av1.4)) since beta1. The most notable changes include:
+
+* ...
 
 ## Website Experience
 
-For the Website experience there have been [~34 pull requests](https://github.com/ampproject/amp-wp/pulls?utf8=%E2%9C%93&q=is%3Apr+is%3Amerged+closed%3A2019-10-18T23%3A30%3A00Z..2019-10-29T04%3A00%3A00Z+-label%3A%22AMP+Stories%22+milestone%3Av1.4+-author%3Arenovate-bot) merged (and [~17 issues closed](https://github.com/ampproject/amp-wp/issues?utf8=%E2%9C%93&q=is%3Aissue+closed%3A2019-10-18T23%3A30%3A00Z..2019-10-29T04%3A00%3A00Z+-label%3A%22AMP+Stories%22+milestone%3Av1.4)) since beta1. The most notable changes include:
+For the Website experience there have been [~23 pull requests](https://github.com/ampproject/amp-wp/pulls?utf8=%E2%9C%93&q=is%3Apr+is%3Amerged+closed%3A2019-10-18T23%3A30%3A00Z..2019-10-29T04%3A00%3A00Z+-label%3A%22AMP+Stories%22+milestone%3Av1.4+-author%3Arenovate-bot) merged (and [~16 issues closed](https://github.com/ampproject/amp-wp/issues?utf8=%E2%9C%93&q=is%3Aissue+closed%3A2019-10-18T23%3A30%3A00Z..2019-10-29T04%3A00%3A00Z+-label%3A%22AMP+Stories%22+milestone%3Av1.4)) since beta1. The most notable changes include:
+
+* ...
+
+
+
+
+
+
 
 
 
