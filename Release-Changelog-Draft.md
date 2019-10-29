@@ -2,6 +2,18 @@
 
 For the full list of issues and pull requests in this release, please see the [1.4 milestone](https://github.com/ampproject/amp-wp/milestone/22?closed=1), with over [69 closed issues](https://github.com/ampproject/amp-wp/issues?q=is%3Aissue+closed%3A%3C2019-10-29T04%3A00%3A00Z+is%3Aclosed+milestone%3Av1.4) and [191 merged pull requests](https://github.com/ampproject/amp-wp/issues?q=merged%3A%3C2019-10-29T04%3A00%3A00Z+is%3Amerged+milestone%3Av1.4).
 
+Since [1.4.0-beta1](https://github.com/ampproject/amp-wp/releases/tag/1.4.0-beta1), there have been [68 closed issues and merged pull requests](https://github.com/ampproject/amp-wp/issues?q=closed%3A2019-10-18T23%3A30%3A00Z..2019-10-29T04%3A00%3A00Z+is%3Aclosed+milestone%3Av1.4+-involves%3Arenovate-bot). The major highlights in this pre-release include:
+
+## Stories Experience
+
+For AMP Stories there have been [~27 pull requests](https://github.com/ampproject/amp-wp/pulls?utf8=%E2%9C%93&q=is%3Apr+is%3Amerged+closed%3A2019-10-18T23%3A30%3A00Z..2019-10-29T04%3A00%3A00Z+label%3A%22AMP+Stories%22+milestone%3Av1.4) merged (and [~23 issues closed](https://github.com/ampproject/amp-wp/issues?utf8=%E2%9C%93&q=is%3Aissue+closed%3A2019-10-18T23%3A30%3A00Z..2019-10-29T04%3A00%3A00Z+label%3A%22AMP+Stories%22+milestone%3Av1.4)) since beta1. The most notable changes include:
+
+## Website Experience
+
+For the Website experience there have been [~34 pull requests](https://github.com/ampproject/amp-wp/pulls?utf8=%E2%9C%93&q=is%3Apr+is%3Amerged+closed%3A2019-10-18T23%3A30%3A00Z..2019-10-29T04%3A00%3A00Z+-label%3A%22AMP+Stories%22+milestone%3Av1.4+-author%3Arenovate-bot) merged (and [~17 issues closed](https://github.com/ampproject/amp-wp/issues?utf8=%E2%9C%93&q=is%3Aissue+closed%3A2019-10-18T23%3A30%3A00Z..2019-10-29T04%3A00%3A00Z+-label%3A%22AMP+Stories%22+milestone%3Av1.4)) since beta1. The most notable changes include:
+
+
+
 # 1.4.0-beta1
 
 For the full list of issues and pull requests in this release, please see the [1.4 milestone](https://github.com/ampproject/amp-wp/milestone/22?closed=1), with over [40 closed issues](https://github.com/ampproject/amp-wp/issues?utf8=%E2%9C%93&q=is%3Aissue+closed%3A%3C2019-10-18T23%3A30%3A00Z+is%3Aclosed+milestone%3Av1.4) and [127 merged pull requests](https://github.com/ampproject/amp-wp/issues?utf8=%E2%9C%93&q=closed%3A%3C2019-10-18T23%3A30%3A00Z+is%3Aclosed+milestone%3Av1.4+is%3Amerged).
