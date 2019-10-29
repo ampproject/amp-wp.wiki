@@ -8,7 +8,7 @@ The major highlights in this release include:
 
 For AMP Stories there have been [~?? pull requests](https://github.com/ampproject/amp-wp/pulls?utf8=%E2%9C%93&q=is%3Apr+is%3Aclosed+label%3A%22AMP+Stories%22+milestone%3Av1.4) merged (and [~?? issues closed](https://github.com/ampproject/amp-wp/issues?utf8=%E2%9C%93&q=is%3Aissue+is%3Aclosed+label%3A%22AMP+Stories%22+milestone%3Av1.4)) since the previous stable release. The most notable changes include:
 
-* ...
+* TODO: Merge the items from beta1 and RC1.
 
 As a reminder, you will need the latest version of the [Gutenberg plugin](https://wordpress.org/plugins/gutenberg/) installed (v?.?+ specifically) to use AMP Stories, since the AMP Stories editor uses bleeding-edge features of WordPress's block editor which are not yet in a WordPress core release.
 
@@ -16,13 +16,13 @@ As a reminder, you will need the latest version of the [Gutenberg plugin](https:
 
 For the Website experience there have been [~?? pull requests](https://github.com/ampproject/amp-wp/pulls?utf8=%E2%9C%93&q=is%3Apr+is%3Aclosed+-label%3A%22AMP+Stories%22+milestone%3Av1.4+-involves%3Arenovate-bot) merged (and [~?? issues closed](https://github.com/ampproject/amp-wp/issues?utf8=%E2%9C%93&q=is%3Aissue+is%3Aclosed+-label%3A%22AMP+Stories%22+milestone%3Av1.4)) since the previous stable release. The most notable changes include:
 
-* ...
+* TODO: Merge the items from beta1 and RC1.
 
 ## Props
 
 Thanks to the many contributors who made this release possible through work on development, design, testing, project management, and more:
 
-...
+* TODO: Merge props from beta1 and RC1.
 
 ## Installation
 
