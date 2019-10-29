@@ -1,12 +1,12 @@
 # 1.4.0
 
-For the full list of issues and pull requests in this release, please see the [1.4 milestone](https://github.com/ampproject/amp-wp/milestone/22?closed=1), with over [145 closed issues](https://github.com/ampproject/amp-wp/issues?q=is%3Aissue+milestone%3Av1.4+is%3Aclosed) and [135 merged pull requests](https://github.com/ampproject/amp-wp/pulls?utf8=%E2%9C%93&q=is%3Amerged+is%3Apr+milestone%3Av1.4).
+For the full list of issues and pull requests in this release, please see the [1.4 milestone](https://github.com/ampproject/amp-wp/milestone/22?closed=1), with over [?? closed issues](https://github.com/ampproject/amp-wp/issues?q=is%3Aissue+milestone%3Av1.4+is%3Aclosed) and [??? merged pull requests](https://github.com/ampproject/amp-wp/pulls?utf8=%E2%9C%93&q=is%3Amerged+is%3Apr+milestone%3Av1.4).
 
 The major highlights in this release include:
 
 ## Stories Experience
 
-For AMP Stories there have been [~33 pull requests](https://github.com/ampproject/amp-wp/pulls?utf8=%E2%9C%93&q=is%3Apr+is%3Aclosed+label%3A%22AMP+Stories%22+milestone%3Av1.4) merged (and [~32 issues closed](https://github.com/ampproject/amp-wp/issues?utf8=%E2%9C%93&q=is%3Aissue+is%3Aclosed+label%3A%22AMP+Stories%22+milestone%3Av1.4)) since the previous stable release. The most notable changes include:
+For AMP Stories there have been [~?? pull requests](https://github.com/ampproject/amp-wp/pulls?utf8=%E2%9C%93&q=is%3Apr+is%3Aclosed+label%3A%22AMP+Stories%22+milestone%3Av1.4) merged (and [~?? issues closed](https://github.com/ampproject/amp-wp/issues?utf8=%E2%9C%93&q=is%3Aissue+is%3Aclosed+label%3A%22AMP+Stories%22+milestone%3Av1.4)) since the previous stable release. The most notable changes include:
 
 * ...
 
@@ -14,7 +14,7 @@ As a reminder, you will need the latest version of the [Gutenberg plugin](https:
 
 ## Website Experience
 
-For the Website experience there have been [~55 pull requests](https://github.com/ampproject/amp-wp/pulls?utf8=%E2%9C%93&q=is%3Apr+is%3Aclosed+-label%3A%22AMP+Stories%22+milestone%3Av1.4+-involves%3Arenovate-bot) merged (and [~24 issues closed](https://github.com/ampproject/amp-wp/issues?utf8=%E2%9C%93&q=is%3Aissue+is%3Aclosed+-label%3A%22AMP+Stories%22+milestone%3Av1.4)) since the previous stable release. The most notable changes include:
+For the Website experience there have been [~?? pull requests](https://github.com/ampproject/amp-wp/pulls?utf8=%E2%9C%93&q=is%3Apr+is%3Aclosed+-label%3A%22AMP+Stories%22+milestone%3Av1.4+-involves%3Arenovate-bot) merged (and [~?? issues closed](https://github.com/ampproject/amp-wp/issues?utf8=%E2%9C%93&q=is%3Aissue+is%3Aclosed+-label%3A%22AMP+Stories%22+milestone%3Av1.4)) since the previous stable release. The most notable changes include:
 
 * ...
 
