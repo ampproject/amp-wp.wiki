@@ -10,7 +10,7 @@ For AMP Stories there have been [~15 pull requests](https://github.com/ampprojec
 
 * Improve RTL support. https://github.com/ampproject/amp-wp/issues/3012, https://github.com/ampproject/amp-wp/issues/3634, https://github.com/ampproject/amp-wp/issues/3607, https://github.com/ampproject/amp-wp/pull/3637, https://github.com/ampproject/amp-wp/pull/3633, https://github.com/ampproject/amp-wp/pull/3558
 * Add responsiveness to CTA button. https://github.com/ampproject/amp-wp/pull/3582, https://github.com/ampproject/amp-wp/pull/3655, https://github.com/ampproject/amp-wp/issues/3343
-* Make several quick UX wins for the next release. https://github.com/ampproject/amp-wp/issues/3623, https://github.com/ampproject/amp-wp/pull/3611
+* Make several quick UX wins. https://github.com/ampproject/amp-wp/issues/3623, https://github.com/ampproject/amp-wp/pull/3611
 * Adjust Gutenberg / WordPress requirement. https://github.com/ampproject/amp-wp/issues/3546, https://github.com/ampproject/amp-wp/pull/3609
 * Disable code editor. https://github.com/ampproject/amp-wp/issues/3496, https://github.com/ampproject/amp-wp/pull/3608
 * Prevent Page Attachment from being copied to a Page where CTA already exists. https://github.com/ampproject/amp-wp/issues/3575, https://github.com/ampproject/amp-wp/pull/3601
