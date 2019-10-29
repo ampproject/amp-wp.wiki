@@ -41,8 +41,6 @@ Thanks to the many contributors who made this release possible through work on d
 
 ## Installation
 
-Now available to [install via WordPress.org](https://wordpress.org/plugins/amp/).
-
 You can also install the `amp.zip` build linked below by [uploading it in the WordPress admin](https://codex.wordpress.org/Plugins_Add_New_Screen#Upload_Plugins). Once active, enable the AMP Stories feature from the AMP admin settings screen.
 
 <!--To install as a Git submodule, consider [1.4.0-RC1-built](https://github.com/ampproject/amp-wp/releases/tag/1.4.0-RC1-built).-->
