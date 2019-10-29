@@ -8,7 +8,20 @@ Since [1.4.0-beta1](https://github.com/ampproject/amp-wp/releases/tag/1.4.0-beta
 
 For AMP Stories there have been [~15 pull requests](https://github.com/ampproject/amp-wp/pulls?utf8=%E2%9C%93&q=is%3Apr+is%3Amerged+closed%3A2019-10-18T23%3A30%3A00Z..2019-10-29T04%3A00%3A00Z+label%3A%22AMP+Stories%22+milestone%3Av1.4) merged (and [~14 issues closed](https://github.com/ampproject/amp-wp/issues?utf8=%E2%9C%93&q=is%3Aissue+closed%3A2019-10-18T23%3A30%3A00Z..2019-10-29T04%3A00%3A00Z+label%3A%22AMP+Stories%22+milestone%3Av1.4)) since beta1. The most notable changes include:
 
-* ...
+* Improve RTL support. https://github.com/ampproject/amp-wp/issues/3012, https://github.com/ampproject/amp-wp/issues/3634, https://github.com/ampproject/amp-wp/issues/3607, https://github.com/ampproject/amp-wp/pull/3637, https://github.com/ampproject/amp-wp/pull/3633, https://github.com/ampproject/amp-wp/pull/3558
+* Add responsiveness to CTA button. https://github.com/ampproject/amp-wp/pull/3582, https://github.com/ampproject/amp-wp/pull/3655, https://github.com/ampproject/amp-wp/issues/3343
+* Make several quick UX wins for the next release. https://github.com/ampproject/amp-wp/issues/3623, https://github.com/ampproject/amp-wp/pull/3611
+* Adjust Gutenberg / WordPress requirement. https://github.com/ampproject/amp-wp/issues/3546, https://github.com/ampproject/amp-wp/pull/3609
+* Disable code editor. https://github.com/ampproject/amp-wp/issues/3496, https://github.com/ampproject/amp-wp/pull/3608
+* Prevent Page Attachment from being copied to a Page where CTA already exists. https://github.com/ampproject/amp-wp/issues/3575, https://github.com/ampproject/amp-wp/pull/3601
+* Fix to always paste new content on top layer. https://github.com/ampproject/amp-wp/issues/3430, https://github.com/ampproject/amp-wp/pull/3600
+* Fix new element initial positioning. https://github.com/ampproject/amp-wp/issues/3541, https://github.com/ampproject/amp-wp/pull/3584
+
+Perhaps already in previous release:
+
+* Fix uploading videos. https://github.com/ampproject/amp-wp/issues/3463, 3487
+* Add context menu option to move block to previous/next page. https://github.com/ampproject/amp-wp/issues/3330 (3417)
+* Add easier way to duplicate a page. https://github.com/ampproject/amp-wp/issues/2532
 
 ## Website Experience
 
