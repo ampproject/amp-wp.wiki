@@ -8,15 +8,15 @@ The major highlights in this release include:
 
 For AMP Stories there have been [~?? pull requests](https://github.com/ampproject/amp-wp/pulls?utf8=%E2%9C%93&q=is%3Apr+is%3Aclosed+label%3A%22AMP+Stories%22+milestone%3Av1.4) merged (and [~?? issues closed](https://github.com/ampproject/amp-wp/issues?utf8=%E2%9C%93&q=is%3Aissue+is%3Aclosed+label%3A%22AMP+Stories%22+milestone%3Av1.4)) since the previous stable release. The most notable changes include:
 
-* Snapping: Added guidelines when resizing or moving elements. https://github.com/ampproject/amp-wp/issues/2992, https://github.com/ampproject/amp-wp/issues/2993, https://github.com/ampproject/amp-wp/issues/2994, https://github.com/ampproject/amp-wp/issues/2995, https://github.com/ampproject/amp-wp/issues/3458
-* Support for dragging elements across pages. https://github.com/ampproject/amp-wp/issues/3311
+* Add guidelines when resizing or moving elements (as part of work on snapping). https://github.com/ampproject/amp-wp/issues/2992, https://github.com/ampproject/amp-wp/issues/2993, https://github.com/ampproject/amp-wp/issues/2994, https://github.com/ampproject/amp-wp/issues/2995, https://github.com/ampproject/amp-wp/issues/3458
+* Add support for dragging elements across pages. https://github.com/ampproject/amp-wp/issues/3311
 * Further extended the new context menu (accessible via keyboard or right click) to perform common actions. https://github.com/ampproject/amp-wp/issues/3407, https://github.com/ampproject/amp-wp/issues/3330, https://github.com/ampproject/amp-wp/issues/3330, https://github.com/ampproject/amp-wp/issues/2532
-* Added a new button to the sidebar to easily remove pages. https://github.com/ampproject/amp-wp/issues/3279
-* Added support for reordering pages by dragging carousel indicators. https://github.com/ampproject/amp-wp/issues/2525
-* Lots of improvements around resizing and dragging elements. https://github.com/ampproject/amp-wp/issues/3396, https://github.com/ampproject/amp-wp/issues/3291, https://github.com/ampproject/amp-wp/issues/3397, https://github.com/ampproject/amp-wp/issues/3447, https://github.com/ampproject/amp-wp/issues/3444, https://github.com/ampproject/amp-wp/issues/3461
-* Improved responsiveness of Call-to-Action button. https://github.com/ampproject/amp-wp/issues/3343
-* Updated color scheme to match new WordPress 5.3 colors. https://github.com/ampproject/amp-wp/issues/3475
-* Optimized loading of Google Fonts by using `font-display: swap`. https://github.com/ampproject/amp-wp/issues/2367
+* Add a new button to the sidebar to easily remove pages. https://github.com/ampproject/amp-wp/issues/3279
+* Add support for reordering pages by dragging carousel indicators. https://github.com/ampproject/amp-wp/issues/2525
+* Improve resizing and dragging elements. https://github.com/ampproject/amp-wp/issues/3396, https://github.com/ampproject/amp-wp/issues/3291, https://github.com/ampproject/amp-wp/issues/3397, https://github.com/ampproject/amp-wp/issues/3447, https://github.com/ampproject/amp-wp/issues/3444, https://github.com/ampproject/amp-wp/issues/3461
+* Improve responsiveness of Call-to-Action button. https://github.com/ampproject/amp-wp/issues/3343
+* Update color scheme to match new WordPress 5.3 colors. https://github.com/ampproject/amp-wp/issues/3475
+* Optimize loading of Google Fonts by using `font-display: swap`. https://github.com/ampproject/amp-wp/issues/2367
 * Improve RTL support. https://github.com/ampproject/amp-wp/issues/3012, https://github.com/ampproject/amp-wp/issues/3634, https://github.com/ampproject/amp-wp/issues/3607, https://github.com/ampproject/amp-wp/pull/3637, https://github.com/ampproject/amp-wp/pull/3633, https://github.com/ampproject/amp-wp/pull/3558
 * Add responsiveness to CTA button. https://github.com/ampproject/amp-wp/pull/3582, https://github.com/ampproject/amp-wp/pull/3655, https://github.com/ampproject/amp-wp/issues/3343
 * Make several quick UX wins. https://github.com/ampproject/amp-wp/issues/3623, https://github.com/ampproject/amp-wp/pull/3611
