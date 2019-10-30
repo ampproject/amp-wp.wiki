@@ -60,7 +60,7 @@ For the Website experience there have been [~?? pull requests](https://github.co
 
 Thanks to the many contributors who made this release possible through work on development, design, testing, project management, and more:
 
-* TODO: Merge props from beta1 and RC1.
+[Alain Schlesser](https://github.com/schlessera), [Alberto Medina](https://github.com/amedina), [Cathi Bosco](https://github.com/cathibosco), [Claudio Sossi](https://github.com/csossi), [Ethan Clevenger](https://github.com/ethanclevenger91), [Jonny Harris](https://github.com/spacedmonkey), [Mackenzie Hartung](https://github.com/MackenzieHartung), [Miina Sikk](https://github.com/miina), [Morten Barklund](https://github.com/barklund), [Pascal Birchler](https://github.com/swissspidy), [Paul Bakaus](https://github.com/pbakaus), [Pierre Gordon](https://github.com/pierlon), [Ryan Kienstra](https://github.com/kienstra), [Sam Cheung](https://github.com/samitron7), [Thierry Muller](https://github.com/ThierryA), [Vamsee Jasti](https://github.com/jasti), and [Weston Ruter](https://github.com/westonruter). 
 
 ## Installation
 
