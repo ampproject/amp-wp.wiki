@@ -45,14 +45,14 @@ For the Website experience there have been [~?? pull requests](https://github.co
 * Add lightbox support to core image blocks with links. https://github.com/ampproject/amp-wp/issues/3450, https://github.com/ampproject/amp-wp/pull/3460
 * Fix incompatibility with Polylang's language taxonomy by only supporting public post-types/taxonomies for template support. https://github.com/ampproject/amp-wp/issues/1786, https://github.com/ampproject/amp-wp/pull/3622
 * Prevent stripping spaces in quoted CSS `url()` values, fixing image circle masks in Gutenberg. https://github.com/ampproject/amp-wp/pull/3561, https://github.com/ampproject/amp-wp/issues/2542, https://github.com/ampproject/amp-wp/issues/3503
-* Always replace `no-svg` class with `svg` if exists. https://github.com/ampproject/amp-wp/issues/3009
+* Always replace `no-svg` class with `svg` if it exists, eliminating a common step for adding AMP compatibility to themes. https://github.com/ampproject/amp-wp/issues/3009
 * Properly handle processing instructions in sanitizer. https://github.com/ampproject/amp-wp/issues/3409, https://github.com/ampproject/amp-wp/pull/3544
 * Improve support for Scribd embeds. https://github.com/ampproject/amp-wp/issues/3424, https://github.com/ampproject/amp-wp/pull/3473
 * Improve support for AMP input mode classes. https://github.com/ampproject/amp-wp/issues/3456
-* Set elements layout to responsive if the embed is aligned to full width. 
+* Set `layout=responsive` on `iframe` elements if the embed is aligned to full width. https://github.com/ampproject/amp-wp/issues/3506, https://github.com/ampproject/amp-wp/pull/3507
 * Automatically set `layout=fill` on necessary elements. https://github.com/ampproject/amp-wp/issues/3501, https://github.com/ampproject/amp-wp/pull/3543, https://github.com/ampproject/amp-wp/issues/3142, https://github.com/ampproject/amp-wp/pull/3209, https://github.com/ampproject/amp-wp/pull/3295, https://github.com/ampproject/amp-wp/issues/3506, https://github.com/ampproject/amp-wp/pull/3507
 * Add direct support for WordPress TV embeds. https://github.com/ampproject/amp-wp/issues/3508, https://github.com/ampproject/amp-wp/pull/3542
-* Prevent removal of AMP classes for input mode. https://github.com/ampproject/amp-wp/issues/3456, https://github.com/ampproject/amp-wp/pull/3457
+* Prevent CSS tree shaker from removing of AMP classes for input mode. https://github.com/ampproject/amp-wp/issues/3456, https://github.com/ampproject/amp-wp/pull/3457
 * Fix Admin Bar positioning on mobile viewport. https://github.com/ampproject/amp-wp/issues/3436, https://github.com/ampproject/amp-wp/pull/3440
 * Optimize CSS tree shaker when checking if class names are present in document. https://github.com/ampproject/amp-wp/issues/3310, https://github.com/ampproject/amp-wp/pull/3319
 
