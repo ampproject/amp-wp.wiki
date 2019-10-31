@@ -1,6 +1,6 @@
 # 1.4.0
 
-For the full list of issues and pull requests in this release, please see the [1.4 milestone](https://github.com/ampproject/amp-wp/milestone/22?closed=1), with [71 closed issues](https://github.com/ampproject/amp-wp/issues?q=is%3Aissue+milestone%3Av1.4+is%3Aclosed) and [197 merged pull requests](https://github.com/ampproject/amp-wp/pulls?utf8=%E2%9C%93&q=is%3Amerged+is%3Apr+milestone%3Av1.4).
+For the full list of issues and pull requests in this release, please see the [1.4 milestone](https://github.com/ampproject/amp-wp/milestone/22?closed=1), with [71 closed issues](https://github.com/ampproject/amp-wp/issues?q=is%3Aissue+milestone%3Av1.4+is%3Aclosed) and [199 merged pull requests](https://github.com/ampproject/amp-wp/pulls?utf8=%E2%9C%93&q=is%3Amerged+is%3Apr+milestone%3Av1.4).
 
 The major highlights in this release include:
 
