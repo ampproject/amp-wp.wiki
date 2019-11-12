@@ -8,7 +8,15 @@ For the full list of issues and pull requests in this release, please see the [1
 
 For the Website experience there have been [12 pull requests](https://github.com/ampproject/amp-wp/pulls?utf8=%E2%9C%93&q=is%3Apr+is%3Aclosed+-label%3A%22AMP+Stories%22+milestone%3Av1.4.1+-involves%3Arenovate-bot) merged (and [4 issues closed](https://github.com/ampproject/amp-wp/issues?utf8=%E2%9C%93&q=is%3Aissue+is%3Aclosed+-label%3A%22AMP+Stories%22+milestone%3Av1.4.1)) since the previous stable release. The most notable changes include:
 
-* 
+* Fix DOM exception "Not Found Error" when cleaning up after invalid attribute removal. https://github.com/ampproject/amp-wp/pull/3682
+* Improve a11y for Reader templates by removing `maximum-scale=1` and `user-scalable=no` meta viewport. https://github.com/ampproject/amp-wp/pull/3681, https://github.com/ampproject/amp-wp/pull/3690
+* Include CSS text of `style` elements in validation error context, ensuring that removed/kept status is made distinct for each instance. Also display the CSS text in the validated URL screen for inspection. https://github.com/ampproject/amp-wp/pull/3717
+* Fix identifying sources for validation errors coming child themes. https://github.com/ampproject/amp-wp/pull/3708, https://github.com/ampproject/amp-wp/pull/3709
+* Remove potentially expensive query from AMP Customizer link in admin menu in Reader mode. https://github.com/ampproject/amp-wp/issues/3684, https://github.com/ampproject/amp-wp/pull/3715
+* Replace deprecated `WP_Admin_Bar::add_menu()` with `WP_Admin_Bar::add_node()`. https://github.com/ampproject/amp-wp/issues/3704, https://github.com/ampproject/amp-wp/pull/3683
+* Omit obsolete `mozallowfullscreen` and `webkitallowfullscreen` attributes when sanitizing iframe, eliminating validation error noise. https://github.com/ampproject/amp-wp/issues/3425, https://github.com/ampproject/amp-wp/pull/3698
+* Remove inconsistent `amp_validate` query var from Validated URL 'View' row action. https://github.com/ampproject/amp-wp/pull/3706
+* Harden escaping of translated strings. https://github.com/ampproject/amp-wp/issues/3217, https://github.com/ampproject/amp-wp/pull/3703
 
 ## Stories Experience
 
