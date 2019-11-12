@@ -2,7 +2,7 @@
 
 This pre-release is a follow-up on [1.4.0](https://github.com/ampproject/amp-wp/releases/tag/1.4.0), fixing a few issues reported in that release as well as making a few other enhancements. 
 
-For the full list of issues and pull requests in this release, please see the [1.4.1 milestone](https://github.com/ampproject/amp-wp/milestone/23?closed=1), with [5 closed issues](https://github.com/ampproject/amp-wp/issues?utf8=%E2%9C%93&q=is%3Aissue+milestone%3Av1.4.1+is%3Aclosed) and [6 merged pull requests](https://github.com/ampproject/amp-wp/pulls?q=is%3Apr+milestone%3Av1.4.1+is%3Aclosed). See [full diff of changes](https://github.com/ampproject/amp-wp/compare/1.4.0...1.4.1-RC1). 
+For the full list of issues and pull requests in this release, please see the [1.4.1 milestone](https://github.com/ampproject/amp-wp/milestone/23?closed=1), with [5 closed issues](https://github.com/ampproject/amp-wp/issues?utf8=%E2%9C%93&q=is%3Aissue+milestone%3Av1.4.1+is%3Aclosed) and [16 merged pull requests](https://github.com/ampproject/amp-wp/pulls?q=is%3Apr+milestone%3Av1.4.1+is%3Aclosed). See [full diff of changes](https://github.com/ampproject/amp-wp/compare/1.4.0...1.4.1-RC1). 
 
 ## Fixes
 
