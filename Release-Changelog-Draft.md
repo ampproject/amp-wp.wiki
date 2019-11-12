@@ -6,7 +6,7 @@ For the full list of issues and pull requests in this release, please see the [1
 
 ## Website Experience
 
-For the Website experience there have been [12 pull requests](https://github.com/ampproject/amp-wp/pulls?utf8=%E2%9C%93&q=is%3Apr+is%3Aclosed+-label%3A%22AMP+Stories%22+milestone%3Av1.4.1+-involves%3Arenovate-bot) merged (and [4 issues closed](https://github.com/ampproject/amp-wp/issues?utf8=%E2%9C%93&q=is%3Aissue+is%3Aclosed+-label%3A%22AMP+Stories%22+milestone%3Av1.4.1)) since the previous stable release. The most notable changes include:
+For the Website experience there have been [11 pull requests](https://github.com/ampproject/amp-wp/pulls?utf8=%E2%9C%93&q=is%3Apr+is%3Aclosed+-label%3A%22AMP+Stories%22+milestone%3Av1.4.1+-involves%3Arenovate-bot) merged (and [4 issues closed](https://github.com/ampproject/amp-wp/issues?utf8=%E2%9C%93&q=is%3Aissue+is%3Aclosed+-label%3A%22AMP+Stories%22+milestone%3Av1.4.1)) since the previous stable release. The most notable changes include:
 
 * Fix DOM exception "Not Found Error" when cleaning up after invalid attribute removal. https://github.com/ampproject/amp-wp/pull/3682
 * Improve a11y for Reader templates by removing `maximum-scale=1` and `user-scalable=no` meta viewport. https://github.com/ampproject/amp-wp/pull/3681, https://github.com/ampproject/amp-wp/pull/3690
