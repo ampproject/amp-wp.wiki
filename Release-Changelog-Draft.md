@@ -22,13 +22,14 @@ For the Website experience there have been [12 pull requests](https://github.com
 
 For AMP Stories there have been [4 pull requests](https://github.com/ampproject/amp-wp/pulls?utf8=%E2%9C%93&q=is%3Apr+is%3Aclosed+label%3A%22AMP+Stories%22+milestone%3Av1.4.1) merged (and [3 issues](https://github.com/ampproject/amp-wp/issues?utf8=%E2%9C%93&q=is%3Aissue+label%3A%22AMP+Stories%22+milestone%3Av1.4.1)) since the previous stable release. The most notable changes include:
 
-* 
+* Allow right click on meta blocks for context menu. https://github.com/ampproject/amp-wp/pull/3676, https://github.com/ampproject/amp-wp/issues/3416
+* Prevent opening context menu when right-clicking on Toolbar buttons. https://github.com/ampproject/amp-wp/pull/3661
 
 # Props
 
 Thanks to the many contributors who made this release possible through work on development, design, testing, project management, and more:
 
-...
+[Miina Sikk](https://github.com/miina), [Morten Barklund](https://github.com/barklund), [Pierre Gordon](https://github.com/pierlon), [Jonny Harris](https://github.com/spacedmonkey), and [Weston Ruter](https://github.com/westonruter). 
 
 <!--To install as a Git submodule, consider [1.4.1-RC1](https://github.com/ampproject/amp-wp/releases/tag/1.4.1-RC1-built).-->
 
