@@ -9,7 +9,12 @@ What follows are the key changes in this released, broken down into categories.
 * Enable generation of Optimized (aka Transformed) AMP pages. https://github.com/ampproject/amp-wp/issues/958, https://github.com/ampproject/amp-wp/pull/4019
 * Remove duplicate script entries. https://github.com/ampproject/amp-wp/issues/3489, https://github.com/ampproject/amp-wp/pull/3732
 * Remove scripts for components that were not detected in output buffer. https://github.com/ampproject/amp-wp/pull/3705
-* Namespace structure. https://github.com/ampproject/amp-wp/issues/3810
+* Namespace structure. https://github.com/ampproject/amp-wp/issues/3810, https://github.com/ampproject/amp-wp/issues/4188
+
+### Parsing
+
+* Prevent removal of closing `table` and `td` tags in `script[template="amp-mustache"]`. Fixes Mustache templates for tables using `script[type=text/plain]` are corrupted. https://github.com/ampproject/amp-wp/issues/4254, https://github.com/ampproject/amp-wp/pull/4333
+* Support content after HTML end tag. Fixes failure to normalize documents with HTML comments after `</body>`. https://github.com/ampproject/amp-wp/issues/4282, https://github.com/ampproject/amp-wp/pull/4297
 
 ### Transitional Mode and Paired Browsing
 
@@ -17,6 +22,7 @@ What follows are the key changes in this released, broken down into categories.
 * Restrict paired browsing to when dev mode is enabled. https://github.com/ampproject/amp-wp/pull/3863
 * Fix enqueueing of paired browsing JS on WP 4.9. https://github.com/ampproject/amp-wp/pull/3963
 * Allow opting-out of AMP-to-AMP links. https://github.com/ampproject/amp-wp/issues/3689, https://github.com/ampproject/amp-wp/pull/4146
+* Prevent validation errors on valid `mailto:` links; restrict AMP-to-AMP linking to HTTP(S) protocol links. https://github.com/ampproject/amp-wp/issues/4182, https://github.com/ampproject/amp-wp/pull/4251
 * Paired browsing JS fails to load in WordPress 4.9. https://github.com/ampproject/amp-wp/issues/3932
 
 ### Reader Mode
@@ -24,11 +30,16 @@ What follows are the key changes in this released, broken down into categories.
 * Pass entire Reader mode templates through post-processor. https://github.com/ampproject/amp-wp/issues/2202, https://github.com/ampproject/amp-wp/pull/3781
 * CSS in Reader mode is not minified. https://github.com/ampproject/amp-wp/issues/688
 * build_post_featured_image() runs unnecessarily. https://github.com/ampproject/amp-wp/issues/732
+* Redirect to non-AMP version when making non-singular AMP request. https://github.com/ampproject/amp-wp/pull/4184
+* Avoid entering The Loop when rendering Reader template. https://github.com/ampproject/amp-wp/pull/4185
+* Add core block stylesheets to Reader mode template. https://github.com/ampproject/amp-wp/issues/4204, https://github.com/ampproject/amp-wp/pull/4299
+* Split Reader mode style template part stylesheet from action-supplied styles. https://github.com/ampproject/amp-wp/pull/4205
+* Ensure AMP is not available for disabled posts in Reader mode. https://github.com/ampproject/amp-wp/pull/4209
 
 ### Validation and Sanitization
 
 * Improve validating sanitizer with context for why element/attribute is invalid. https://github.com/ampproject/amp-wp/issues/1420, https://github.com/ampproject/amp-wp/pull/3780
-* Add support for `mandatory_oneof` and `mandatory_anyof` attribute constraints. https://github.com/ampproject/amp-wp/issues/938
+* Add support for `mandatory_oneof` and `mandatory_anyof` attribute constraints. https://github.com/ampproject/amp-wp/issues/938, https://github.com/ampproject/amp-wp/pull/4285
 * Serve back JSON exclusively in amp_validate requests. This fixes validation requests to prevent the error: “URL validation failed to due to the absence of the expected JSON-containing `AMP_VALIDATION` comment after the body”. https://github.com/ampproject/amp-wp/issues/3887, https://github.com/ampproject/amp-wp/pull/3898, https://github.com/ampproject/amp-wp/pull/4045
 * Prevent `decoding=async` from being copied from `img` to `amp-img` since invalid (and built-in); raise validation error for `loading!=lazy`. https://github.com/ampproject/amp-wp/issues/3938, https://github.com/ampproject/amp-wp/pull/3940
 * Prevent `loading=lazy` from being copied from `iframe` to `amp-iframe` since invalid (and built-in). https://github.com/ampproject/amp-wp/issues/3939, https://github.com/ampproject/amp-wp/pull/3941
@@ -45,6 +56,8 @@ What follows are the key changes in this released, broken down into categories.
 * Automatically convert `head[profile]` to `head > link[rel=profile]`. https://github.com/ampproject/amp-wp/issues/4131, https://github.com/ampproject/amp-wp/pull/4193
 * Conditionally remove `html[xmlns]`, convert `html[xml:lang]` to `html[lang]`. https://github.com/ampproject/amp-wp/issues/4132, https://github.com/ampproject/amp-wp/pull/4194
 * Add source information for script/style dependencies and inline scripts/styles. Fixes scripts and styles enqueued before wp_enqueue_scripts fail to get sources identified. Identify sources for inline scripts/styles.  Ensure core script/style dependencies get enqueueing theme/plugin as source. https://github.com/ampproject/amp-wp/issues/4133, https://github.com/ampproject/amp-wp/issues/4134, https://github.com/ampproject/amp-wp/pull/4135
+* Fix parsing of malformed `meta[charset]` tag. https://github.com/ampproject/amp-wp/issues/4179, https://github.com/ampproject/amp-wp/pull/4181
+* Improve conversion of `resizable` iframes and those containing `placeholder` & `overflow`. https://github.com/ampproject/amp-wp/issues/4288, https://github.com/ampproject/amp-wp/pull/4292
 
 ### AMP Spec Updates
 
@@ -52,15 +65,15 @@ What follows are the key changes in this released, broken down into categories.
 
 ### CSS Handling
 
-* Add stylesheet information to validated URL screen, eliminating the HTML comment preceding the `style[amp-custom]` element. https://github.com/ampproject/amp-wp/issues/2169, https://github.com/ampproject/amp-wp/pull/4026
+* Add stylesheet information to validated URL screen, eliminating the CSS manifest HTML comment preceding the `style[amp-custom]` element. https://github.com/ampproject/amp-wp/issues/2169, https://github.com/ampproject/amp-wp/pull/4026, https://github.com/ampproject/amp-wp/pull/4275, https://github.com/ampproject/amp-wp/pull/4283
 * Show notice on frontend when there is excessive CSS. https://github.com/ampproject/amp-wp/issues/1801
-* Detect high cache miss rate for obtaining parsed CSS from variable stylesheets. https://github.com/ampproject/amp-wp/issues/2092
-* Not enough information given when fetch_external_stylesheet failure happened. https://github.com/ampproject/amp-wp/issues/2449
+* Detect high cache miss rate for obtaining parsed CSS from variable stylesheets; add ability to prevent storing parsed CSS in transients. https://github.com/ampproject/amp-wp/issues/2092, https://github.com/ampproject/amp-wp/pull/4177
+* Improve handling of fetching external stylesheets; not enough information given when `fetch_external_stylesheet` failure happened. https://github.com/ampproject/amp-wp/issues/2449, https://github.com/ampproject/amp-wp/pull/4257
 * Prioritize inline CSS for theme stylesheets. https://github.com/ampproject/amp-wp/pull/3877
 * Preserve styles applied via `[style]` attribute selectors. https://github.com/ampproject/amp-wp/pull/4105
 * Add patch from PHP-CSS-Parser to prevent malformed CSS properties leaking AMP validation error past the sanitizer. Fixes malformed CSS properties leak AMP validation error past the sanitizer. https://github.com/ampproject/amp-wp/issues/4113, https://github.com/ampproject/amp-wp/pull/4290
 * Automatically extract `@viewport` CSS at-rules to meta viewport tag. https://github.com/ampproject/amp-wp/issues/4118, https://github.com/ampproject/amp-wp/pull/4375
-
+* Semicolon at end of declaration block in media query produces invalid CSS; require unreleased version of PHP-CSS-Parser. https://github.com/ampproject/amp-wp/issues/4197, https://github.com/ampproject/amp-wp/pull/4300
 
 ### Embeds
 
@@ -78,12 +91,17 @@ What follows are the key changes in this released, broken down into categories.
 * Improve displaying validation errors' invalid markup in Gutenberg block warning notice. https://github.com/ampproject/amp-wp/issues/3664
 * Copy Change for "Remove Element" Button. https://github.com/ampproject/amp-wp/issues/3822
 
+### Stories Editor
+
+* Remove AMP Stories and eliminate the obsolete experiences UI. https://github.com/ampproject/amp-wp/issues/4203, https://github.com/ampproject/amp-wp/pull/4315
+
 ### Other
 
 * Support WordPress installs with non-UTF-8 charsets. https://github.com/ampproject/amp-wp/issues/855
 * Add AMP on protected posts. https://github.com/ampproject/amp-wp/issues/3428, https://github.com/ampproject/amp-wp/pull/3697
 * Integrate with Site Health. https://github.com/ampproject/amp-wp/pull/3886, https://github.com/ampproject/amp-wp/issues/2199
 * Comment form “Leave a Reply” heading misbehaves in Twenty Nineteen. https://github.com/ampproject/amp-wp/issues/2489
+* Eliminate post-processor cache. https://github.com/ampproject/amp-wp/issues/4178, https://github.com/ampproject/amp-wp/pull/4391
 
 ## Props
 
