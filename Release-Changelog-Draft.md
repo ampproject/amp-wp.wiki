@@ -8,14 +8,14 @@ What follows are the key changes in this release, broken down into categories.
 
 * Implement [server-side rendering](https://blog.amp.dev/2019/08/07/faster-amp-on-the-origin-amp-ssr/) (SSR) of AMP pages, enabling generation of Optimized (aka Transformed) AMP pages. This includes a PHP port of the [AMP Optimizer](https://github.com/ampproject/amp-toolbox/tree/master/packages/optimizer); [#958](https://github.com/ampproject/amp-wp/issues/958), [#4019](https://github.com/ampproject/amp-wp/pull/4019), [#4369](https://github.com/ampproject/amp-wp/issues/4369), [#4371](https://github.com/ampproject/amp-wp/pull/4371)
 * Remove duplicate script entries. [#3489](https://github.com/ampproject/amp-wp/issues/3489), [#3732](https://github.com/ampproject/amp-wp/pull/3732)
-* Remove scripts for components that were not detected in output buffer. [3705](https://github.com/ampproject/amp-wp/pull/3705)
-* Introduce `AmpProject` namespace. https://github.com/ampproject/amp-wp/issues/3810, https://github.com/ampproject/amp-wp/issues/4188, https://github.com/ampproject/amp-wp/pull/4364
+* Remove scripts for components that were not detected in output buffer. [#3705](https://github.com/ampproject/amp-wp/pull/3705)
+* Introduce `AmpProject` namespace. [#3810](https://github.com/ampproject/amp-wp/issues/3810), [#4188](https://github.com/ampproject/amp-wp/issues/4188), https://github.com/ampproject/amp-wp/pull/4364
 
 ### Parsing
 
-* Prevent removal of closing `table` and `td` tags in `script[template="amp-mustache"]`. Fixes Mustache templates for tables using `script[type=text/plain]` are corrupted. https://github.com/ampproject/amp-wp/issues/4254, https://github.com/ampproject/amp-wp/pull/4333
-* Support content after HTML end tag. Fixes failure to normalize documents with HTML comments after `</body>`. https://github.com/ampproject/amp-wp/issues/4282, https://github.com/ampproject/amp-wp/pull/4297
-* Validation broken in Genesis themes by `Document::normalize_document_structure()`. https://github.com/ampproject/amp-wp/issues/4104
+* Prevent removal of closing `table` and `td` tags in `script[template="amp-mustache"]`. Fixes Mustache templates for tables using `script[type=text/plain]` are corrupted. [#4254](https://github.com/ampproject/amp-wp/issues/4254), [#4333](https://github.com/ampproject/amp-wp/pull/4333)
+* Support content after HTML end tag. Fixes failure to normalize documents with HTML comments after `</body>`. [#4282](https://github.com/ampproject/amp-wp/issues/4282), [#4297](https://github.com/ampproject/amp-wp/pull/4297)
+* Validation broken in Genesis themes by `Document::normalize_document_structure()`. [#4104](https://github.com/ampproject/amp-wp/issues/4104)
 * Fix parsing of malformed `meta[charset]` tag. https://github.com/ampproject/amp-wp/issues/4179, https://github.com/ampproject/amp-wp/pull/4181
 * Support WordPress installs without UTF-8 charset (by converting to UTF-8). https://github.com/ampproject/amp-wp/issues/855, https://github.com/ampproject/amp-wp/pull/3758, https://github.com/ampproject/amp-wp/pull/4296
 
