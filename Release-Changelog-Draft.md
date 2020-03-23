@@ -11,31 +11,32 @@ What follows are the key changes in this released, broken down into categories.
 * Remove scripts for components that were not detected in output buffer. https://github.com/ampproject/amp-wp/pull/3705
 * Namespace structure. https://github.com/ampproject/amp-wp/issues/3810
 
-### Paired Browsing
+### Transitional Mode and Paired Browsing
 
-* Add paired browsing interface for Transitional mode to aid with checking parity. https://github.com/ampproject/amp-wp/issues/3365, https://github.com/ampproject/amp-wp/pull/3656
+* Add paired browsing interface for Transitional mode to aid with checking parity. https://github.com/ampproject/amp-wp/issues/3365, https://github.com/ampproject/amp-wp/pull/3656, Paired browsing JS fails to load in WordPress 4.9
 * Restrict paired browsing to when dev mode is enabled. https://github.com/ampproject/amp-wp/pull/3863
 * Fix enqueueing of paired browsing JS on WP 4.9. https://github.com/ampproject/amp-wp/pull/3963
 * Address notice and console error in Paired Browsing from async. https://github.com/ampproject/amp-wp/pull/4163
+* Allow opting-out of AMP-to-AMP links. https://github.com/ampproject/amp-wp/issues/3689, https://github.com/ampproject/amp-wp/pull/4146
 
 ### Reader Mode
 
 * Pass entire Reader mode templates through post-processor. https://github.com/ampproject/amp-wp/issues/2202, https://github.com/ampproject/amp-wp/pull/3781
 * CSS in Reader mode is not minified. https://github.com/ampproject/amp-wp/issues/688
 * build_post_featured_image() runs unnecessarily. https://github.com/ampproject/amp-wp/issues/732
-* Allow opting-out of AMP-to-AMP links, ensure 'Exit Reader Mode' link is non-AMP. https://github.com/ampproject/amp-wp/issues/3689, https://github.com/ampproject/amp-wp/pull/4146
 
 ### Validation and Sanitization
 
 * Improve validating sanitizer with context for why element/attribute is invalid. https://github.com/ampproject/amp-wp/issues/1420, https://github.com/ampproject/amp-wp/pull/3780
 * Add support for `mandatory_oneof` and `mandatory_anyof` attribute constraints. https://github.com/ampproject/amp-wp/issues/938
-* Fix validation requests to prevent the error: “URL validation failed to due to the absence of the expected JSON-containing `AMP_VALIDATION` comment after the body”. https://github.com/ampproject/amp-wp/issues/3887, https://github.com/ampproject/amp-wp/pull/3898
+* Serve back JSON exclusively in amp_validate requests. This fixes validation requests to prevent the error: “URL validation failed to due to the absence of the expected JSON-containing `AMP_VALIDATION` comment after the body”. https://github.com/ampproject/amp-wp/issues/3887, https://github.com/ampproject/amp-wp/pull/3898
 * For images, don't raise a validation error for `loading="lazy"` or `decoding="async"` by just omitting them. https://github.com/ampproject/amp-wp/pull/3940
 * Remove `loading=lazy` attribute from iframes when converting to `amp-iframe`. https://github.com/ampproject/amp-wp/pull/3941
 * Handle sanitization of `security`, `marginwidth` & `marginheight` attributes when converting `iframe` to `amp-iframe`. https://github.com/ampproject/amp-wp/pull/3954
 * Add AMP_DOM_Document & meta tag sanitizer. https://github.com/ampproject/amp-wp/pull/3758, https://github.com/ampproject/amp-wp/pull/4107
 * Validate height, width & layout attributes to prevent percentage units and bogus values being erroneously permitted for width/height attributes. https://github.com/ampproject/amp-wp/issues/2146, https://github.com/ampproject/amp-wp/pull/3728
 * The HTML4 `meta[http-equiv=Content-Type]` causes validation error to leak and should convert automatically to HTML5 `meta[charset]`. https://github.com/ampproject/amp-wp/issues/3469
+* Show plugin name when listing incompatible plugins. https://github.com/ampproject/amp-wp/pull/3881
 
 ### AMP Spec Updates
 
@@ -47,6 +48,7 @@ What follows are the key changes in this released, broken down into categories.
 * Show notice on frontend when there is excessive CSS. https://github.com/ampproject/amp-wp/issues/1801
 * Detect high cache miss rate for obtaining parsed CSS from variable stylesheets. https://github.com/ampproject/amp-wp/issues/2092
 * Not enough information given when fetch_external_stylesheet failure happened. https://github.com/ampproject/amp-wp/issues/2449
+* Prioritize inline CSS for theme stylesheets. https://github.com/ampproject/amp-wp/pull/3877
 
 ### Embeds
 
