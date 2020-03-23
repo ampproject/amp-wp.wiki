@@ -104,15 +104,15 @@ What follows are the key changes in this release, broken down into categories.
 
 ### Stories Editor
 
-* Remove AMP Stories and eliminate the obsolete experiences UI. https://github.com/ampproject/amp-wp/issues/4203, [#4315](https://github.com/ampproject/amp-wp/pull/4315)
+* Remove AMP Stories and eliminate the obsolete experiences UI. [#4203](https://github.com/ampproject/amp-wp/issues/4203), [#4315](https://github.com/ampproject/amp-wp/pull/4315)
 
 ### Other
 
-* Add AMP support for protected posts. https://github.com/ampproject/amp-wp/issues/3428, https://github.com/ampproject/amp-wp/pull/3697
-* Integrate with Site Health. https://github.com/ampproject/amp-wp/pull/3886, https://github.com/ampproject/amp-wp/issues/2199
-* Prevent failed attempts to override the `reply-title` heading in comment form. https://github.com/ampproject/amp-wp/issues/2489, https://github.com/ampproject/amp-wp/pull/4388
-* Eliminate post-processor cache. https://github.com/ampproject/amp-wp/issues/4178, https://github.com/ampproject/amp-wp/pull/4391
-* Add PHP static analysis via PHPStan. https://github.com/ampproject/amp-wp/issues/4342, https://github.com/ampproject/amp-wp/pull/4373, https://github.com/ampproject/amp-wp/pull/4378
+* Add AMP support for protected posts. [#3428](https://github.com/ampproject/amp-wp/issues/3428), [#3697](https://github.com/ampproject/amp-wp/pull/3697)
+* Integrate with Site Health. [#3886](https://github.com/ampproject/amp-wp/pull/3886), [#2199](https://github.com/ampproject/amp-wp/issues/2199)
+* Prevent failed attempts to override the `reply-title` heading in comment form. [#2489](https://github.com/ampproject/amp-wp/issues/2489), [#4388](https://github.com/ampproject/amp-wp/pull/4388)
+* Eliminate post-processor cache. [#4178](https://github.com/ampproject/amp-wp/issues/4178), [#4391](https://github.com/ampproject/amp-wp/pull/4391)
+* Add PHP static analysis via PHPStan. [#4342](https://github.com/ampproject/amp-wp/issues/4342), [#4373](https://github.com/ampproject/amp-wp/pull/4373), [#4378](https://github.com/ampproject/amp-wp/pull/4378)
 
 ## Props
 
