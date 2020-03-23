@@ -13,13 +13,11 @@ What follows are the key changes in this released, broken down into categories.
 
 ### Transitional Mode and Paired Browsing
 
-* Add paired browsing interface for Transitional mode to aid with checking parity. https://github.com/ampproject/amp-wp/issues/3365, https://github.com/ampproject/amp-wp/pull/3656, Paired browsing JS fails to load in WordPress 4.9
+* Add paired browsing interface for Transitional mode to aid with checking parity. https://github.com/ampproject/amp-wp/issues/3365, https://github.com/ampproject/amp-wp/pull/3656, https://github.com/ampproject/amp-wp/issues/4127, https://github.com/ampproject/amp-wp/pull/4163
 * Restrict paired browsing to when dev mode is enabled. https://github.com/ampproject/amp-wp/pull/3863
 * Fix enqueueing of paired browsing JS on WP 4.9. https://github.com/ampproject/amp-wp/pull/3963
-* Address notice and console error in Paired Browsing from async. https://github.com/ampproject/amp-wp/pull/4163
 * Allow opting-out of AMP-to-AMP links. https://github.com/ampproject/amp-wp/issues/3689, https://github.com/ampproject/amp-wp/pull/4146
 * Paired browsing JS fails to load in WordPress 4.9. https://github.com/ampproject/amp-wp/issues/3932
-
 
 ### Reader Mode
 
@@ -37,9 +35,16 @@ What follows are the key changes in this released, broken down into categories.
 * Handle sanitization of `security`, `marginwidth` & `marginheight` attributes when converting `iframe` to `amp-iframe`. https://github.com/ampproject/amp-wp/issues/3950, https://github.com/ampproject/amp-wp/pull/3954
 * Add AMP_DOM_Document & meta tag sanitizer. https://github.com/ampproject/amp-wp/pull/3758, https://github.com/ampproject/amp-wp/pull/4107
 * Validate height, width & layout attributes to prevent percentage units and bogus values being erroneously permitted for width/height attributes. https://github.com/ampproject/amp-wp/issues/2146, https://github.com/ampproject/amp-wp/pull/3728
-* Non-AMP element with height=100% results in invalid layout=fill added. https://github.com/ampproject/amp-wp/issues/4036
+* Fix invalid layout on non-AMP elements, where `height=100%` results in invalid `layout=fill` added.  https://github.com/ampproject/amp-wp/pull/4111, https://github.com/ampproject/amp-wp/pull/4111
 * The HTML4 `meta[http-equiv=Content-Type]` causes validation error to leak and should convert automatically to HTML5 `meta[charset]`. https://github.com/ampproject/amp-wp/issues/3469
 * Show plugin name when listing incompatible plugins. https://github.com/ampproject/amp-wp/pull/3881
+* Investigate validation errors that are not sanitized in WordPress.org themes. https://github.com/ampproject/amp-wp/issues/4060
+* Add validation of individual properties in meta content attributes. https://github.com/ampproject/amp-wp/issues/4070
+* Validation broken in Genesis themes by `Document::normalize_document_structure()`. https://github.com/ampproject/amp-wp/issues/4104
+* Prevent validation errors for URLs with leading or trailing spaces. https://github.com/ampproject/amp-wp/issues/4117, https://github.com/ampproject/amp-wp/pull/4166
+* Automatically convert `head[profile]` to `head > link[rel=profile]`. https://github.com/ampproject/amp-wp/issues/4131, https://github.com/ampproject/amp-wp/pull/4193
+* Conditionally remove `html[xmlns]`, convert `html[xml:lang]` to `html[lang]`. https://github.com/ampproject/amp-wp/issues/4132, https://github.com/ampproject/amp-wp/pull/4194
+* Add source information for script/style dependencies and inline scripts/styles. Fixes scripts and styles enqueued before wp_enqueue_scripts fail to get sources identified. Identify sources for inline scripts/styles.  Ensure core script/style dependencies get enqueueing theme/plugin as source. https://github.com/ampproject/amp-wp/issues/4133, https://github.com/ampproject/amp-wp/issues/4134, https://github.com/ampproject/amp-wp/pull/4135
 
 ### AMP Spec Updates
 
@@ -52,6 +57,10 @@ What follows are the key changes in this released, broken down into categories.
 * Detect high cache miss rate for obtaining parsed CSS from variable stylesheets. https://github.com/ampproject/amp-wp/issues/2092
 * Not enough information given when fetch_external_stylesheet failure happened. https://github.com/ampproject/amp-wp/issues/2449
 * Prioritize inline CSS for theme stylesheets. https://github.com/ampproject/amp-wp/pull/3877
+* Preserve styles applied via `[style]` attribute selectors. https://github.com/ampproject/amp-wp/pull/4105
+* Add patch from PHP-CSS-Parser to prevent malformed CSS properties leaking AMP validation error past the sanitizer. Fixes malformed CSS properties leak AMP validation error past the sanitizer. https://github.com/ampproject/amp-wp/issues/4113, https://github.com/ampproject/amp-wp/pull/4290
+* Automatically extract `@viewport` CSS at-rules to meta viewport tag. https://github.com/ampproject/amp-wp/issues/4118, https://github.com/ampproject/amp-wp/pull/4375
+
 
 ### Embeds
 
