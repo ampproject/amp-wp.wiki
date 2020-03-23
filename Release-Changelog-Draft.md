@@ -86,25 +86,25 @@ What follows are the key changes in this release, broken down into categories.
 
 ### Embeds
 
-* Provide a placeholder element for Twitter embeds. https://github.com/ampproject/amp-wp/pull/1753
-* Improve handling of YouTube embeds. https://github.com/ampproject/amp-wp/issues/3313, https://github.com/ampproject/amp-wp/pull/3358
-* Enable captions on Gallery shortcodes. https://github.com/ampproject/amp-wp/issues/3658, https://github.com/ampproject/amp-wp/pull/3659, https://github.com/ampproject/amp-wp/pull/4009
-* For a Gallery block with a lightbox, allow viewing multiple images in the lightbox. https://github.com/ampproject/amp-wp/pull/3823
-* Twitter embed in Classic Block is duplicated; prevent `wpautop()` from modifying Twitter embed. https://github.com/ampproject/amp-wp/issues/3865, https://github.com/ampproject/amp-wp/pull/3874
-* Remove handling of Jetpack shortcodes. https://github.com/ampproject/amp-wp/issues/3309, https://github.com/ampproject/amp-wp/pull/3678
-* For a Gallery block with a lightbox, allow viewing multiple images in the lightbox. https://github.com/ampproject/amp-wp/issues/2849, https://github.com/ampproject/amp-wp/pull/3823
-* Add initial support for embedding TikTok videos. https://github.com/ampproject/amp-wp/issues/4326, https://github.com/ampproject/amp-wp/pull/4357
-* Fix `amp-facebook` being wrapped in a `<p>` tag when it should be in post root like `amp-twitter`. https://github.com/ampproject/amp-wp/pull/4384, 
+* Provide a placeholder element for Twitter embeds. [#1753](https://github.com/ampproject/amp-wp/pull/1753)
+* Improve handling of YouTube embeds. [#3313](https://github.com/ampproject/amp-wp/issues/3313), [#3358](https://github.com/ampproject/amp-wp/pull/3358)
+* Enable captions on Gallery shortcodes. [#3658](https://github.com/ampproject/amp-wp/issues/3658), [#3659](https://github.com/ampproject/amp-wp/pull/3659), [#4009](https://github.com/ampproject/amp-wp/pull/4009)
+* For a Gallery block with a lightbox, allow viewing multiple images in the lightbox. [#3823](https://github.com/ampproject/amp-wp/pull/3823)
+* Twitter embed in Classic Block is duplicated; prevent `wpautop()` from modifying Twitter embed. [#3865](https://github.com/ampproject/amp-wp/issues/3865), [#3874](https://github.com/ampproject/amp-wp/pull/3874)
+* Remove handling of Jetpack shortcodes. [#3309](https://github.com/ampproject/amp-wp/issues/3309), [#3678](https://github.com/ampproject/amp-wp/pull/3678)
+* For a Gallery block with a lightbox, allow viewing multiple images in the lightbox. [#2849](https://github.com/ampproject/amp-wp/issues/2849), [#3823](https://github.com/ampproject/amp-wp/pull/3823)
+* Add initial support for embedding TikTok videos. [#4326](https://github.com/ampproject/amp-wp/issues/4326), [#4357](https://github.com/ampproject/amp-wp/pull/4357)
+* Fix `amp-facebook` being wrapped in a `<p>` tag when it should be in post root like `amp-twitter`. [#4384](https://github.com/ampproject/amp-wp/pull/4384), 
 
 ### Editor
 
-* Add an 'AMP Preview' button to the block editor. https://github.com/ampproject/amp-wp/issues/2934, https://github.com/ampproject/amp-wp/pull/3323, https://github.com/ampproject/amp-wp/pull/3392, https://github.com/ampproject/amp-wp/issues/4368, https://github.com/ampproject/amp-wp/pull/4397
-* Improve displaying validation errors' invalid markup in Gutenberg block warning notice. https://github.com/ampproject/amp-wp/issues/3664, https://github.com/ampproject/amp-wp/pull/4401
-* Copy Change for "Remove Element" Button. https://github.com/ampproject/amp-wp/issues/3822, https://github.com/ampproject/amp-wp/pull/4398
+* Add an 'AMP Preview' button to the block editor. [#2934](https://github.com/ampproject/amp-wp/issues/2934), [#3323](https://github.com/ampproject/amp-wp/pull/3323), [#3392](https://github.com/ampproject/amp-wp/pull/3392), [#4368](https://github.com/ampproject/amp-wp/issues/4368), [#4397](https://github.com/ampproject/amp-wp/pull/4397)
+* Improve displaying validation errors' invalid markup in Gutenberg block warning notice. [#3664](https://github.com/ampproject/amp-wp/issues/3664), [#4401](https://github.com/ampproject/amp-wp/pull/4401)
+* Copy Change for "Remove Element" Button. [#3822](https://github.com/ampproject/amp-wp/issues/3822), [#4398](https://github.com/ampproject/amp-wp/pull/4398)
 
 ### Stories Editor
 
-* Remove AMP Stories and eliminate the obsolete experiences UI. https://github.com/ampproject/amp-wp/issues/4203, https://github.com/ampproject/amp-wp/pull/4315
+* Remove AMP Stories and eliminate the obsolete experiences UI. https://github.com/ampproject/amp-wp/issues/4203, [#4315](https://github.com/ampproject/amp-wp/pull/4315)
 
 ### Other
 
