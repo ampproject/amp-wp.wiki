@@ -9,6 +9,7 @@ What follows are the key changes in this released, broken down into categories.
 * Enable generation of Optimized (aka Transformed) AMP pages. https://github.com/ampproject/amp-wp/issues/958
 * Remove duplicate script entries. https://github.com/ampproject/amp-wp/pull/3732
 * Remove scripts for components that were not detected in output buffer. https://github.com/ampproject/amp-wp/pull/3705
+* Namespace structure. https://github.com/ampproject/amp-wp/issues/3810
 
 ### Paired Browsing
 
@@ -29,6 +30,7 @@ What follows are the key changes in this released, broken down into categories.
 * For images, don't raise a validation error for `loading="lazy"` or `decoding="async"` by just omitting them. https://github.com/ampproject/amp-wp/pull/3940
 * Remove `loading=lazy` attribute from iframes when converting to `amp-iframe`. https://github.com/ampproject/amp-wp/pull/3941
 * Handle sanitization of `security`, `marginwidth` & `marginheight` attributes when converting `iframe` to `amp-iframe`. https://github.com/ampproject/amp-wp/pull/3954
+* Add AMP_DOM_Document & meta tag sanitizer. https://github.com/ampproject/amp-wp/pull/3758
 
 ### Embeds
 
