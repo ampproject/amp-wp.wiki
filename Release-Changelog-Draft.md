@@ -2,7 +2,7 @@ This is the first release candidate pre-release for the v1.5. For the full list 
 
 ## Changelog
 
-What follows are the key changes in this released, broken down into categories.
+What follows are the key changes in this release, broken down into categories.
 
 ### Optimizer
 
