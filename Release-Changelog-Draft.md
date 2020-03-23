@@ -29,14 +29,14 @@ What follows are the key changes in this release, broken down into categories.
 
 ### Reader Mode
 
-* Pass entire Reader mode templates through post-processor. https://github.com/ampproject/amp-wp/issues/2202, https://github.com/ampproject/amp-wp/pull/3781
-* CSS in Reader mode is not minified. https://github.com/ampproject/amp-wp/issues/688
-* build_post_featured_image() runs unnecessarily. https://github.com/ampproject/amp-wp/issues/732
-* Redirect to non-AMP version when making non-singular AMP request. https://github.com/ampproject/amp-wp/pull/4184
-* Avoid entering The Loop when rendering Reader template. https://github.com/ampproject/amp-wp/pull/4185
-* Add core block stylesheets to Reader mode template. https://github.com/ampproject/amp-wp/issues/4204, https://github.com/ampproject/amp-wp/pull/4299
-* Split Reader mode style template part stylesheet from action-supplied styles. https://github.com/ampproject/amp-wp/pull/4205
-* Ensure AMP is not available for disabled posts in Reader mode. https://github.com/ampproject/amp-wp/pull/4209
+* Pass entire Reader mode templates through post-processor. [#2202](https://github.com/ampproject/amp-wp/issues/2202), [#3781](https://github.com/ampproject/amp-wp/pull/3781)
+* CSS in Reader mode is not minified. [#688](https://github.com/ampproject/amp-wp/issues/688)
+* build_post_featured_image() runs unnecessarily. [#732](https://github.com/ampproject/amp-wp/issues/732)
+* Redirect to non-AMP version when making non-singular AMP request. [#4184](https://github.com/ampproject/amp-wp/pull/4184)
+* Avoid entering The Loop when rendering Reader template. [#4185](https://github.com/ampproject/amp-wp/pull/4185)
+* Add core block stylesheets to Reader mode template. [#4204](https://github.com/ampproject/amp-wp/issues/4204), [#4199](https://github.com/ampproject/amp-wp/pull/4299)
+* Split Reader mode style template part stylesheet from action-supplied styles. [#4205](https://github.com/ampproject/amp-wp/pull/4205)
+* Ensure AMP is not available for disabled posts in Reader mode. [#4209](https://github.com/ampproject/amp-wp/pull/4209)
 
 ### Sanitization and Validation
 
