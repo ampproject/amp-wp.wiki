@@ -17,6 +17,7 @@ What follows are the key changes in this released, broken down into categories.
 * Support content after HTML end tag. Fixes failure to normalize documents with HTML comments after `</body>`. https://github.com/ampproject/amp-wp/issues/4282, https://github.com/ampproject/amp-wp/pull/4297
 * Validation broken in Genesis themes by `Document::normalize_document_structure()`. https://github.com/ampproject/amp-wp/issues/4104
 * Fix parsing of malformed `meta[charset]` tag. https://github.com/ampproject/amp-wp/issues/4179, https://github.com/ampproject/amp-wp/pull/4181
+* Support WordPress installs without UTF-8 charset (by converting to UTF-8). https://github.com/ampproject/amp-wp/issues/855, https://github.com/ampproject/amp-wp/pull/3758, https://github.com/ampproject/amp-wp/pull/4296
 
 ### Transitional Mode and Paired Browsing
 
@@ -108,10 +109,9 @@ What follows are the key changes in this released, broken down into categories.
 
 ### Other
 
-* Support WordPress installs with non-UTF-8 charsets. https://github.com/ampproject/amp-wp/issues/855, https://github.com/ampproject/amp-wp/pull/3758, https://github.com/ampproject/amp-wp/pull/4296
-* Add AMP on protected posts. https://github.com/ampproject/amp-wp/issues/3428, https://github.com/ampproject/amp-wp/pull/3697
+* Add AMP support for protected posts. https://github.com/ampproject/amp-wp/issues/3428, https://github.com/ampproject/amp-wp/pull/3697
 * Integrate with Site Health. https://github.com/ampproject/amp-wp/pull/3886, https://github.com/ampproject/amp-wp/issues/2199
-* Prevent failed attempts to override the reply-title heading in comment form. https://github.com/ampproject/amp-wp/issues/2489, https://github.com/ampproject/amp-wp/pull/4388
+* Prevent failed attempts to override the `reply-title` heading in comment form. https://github.com/ampproject/amp-wp/issues/2489, https://github.com/ampproject/amp-wp/pull/4388
 * Eliminate post-processor cache. https://github.com/ampproject/amp-wp/issues/4178, https://github.com/ampproject/amp-wp/pull/4391
 * Add PHP static analysis via PHPStan. https://github.com/ampproject/amp-wp/issues/4342, https://github.com/ampproject/amp-wp/pull/4373, https://github.com/ampproject/amp-wp/pull/4378
 
