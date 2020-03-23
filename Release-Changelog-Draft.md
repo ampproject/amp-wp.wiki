@@ -16,13 +16,13 @@ What follows are the key changes in this release, broken down into categories.
 * Prevent removal of closing `table` and `td` tags in `script[template="amp-mustache"]`. Fixes Mustache templates for tables using `script[type=text/plain]` are corrupted. [#4254](https://github.com/ampproject/amp-wp/issues/4254), [#4333](https://github.com/ampproject/amp-wp/pull/4333)
 * Support content after HTML end tag. Fixes failure to normalize documents with HTML comments after `</body>`. [#4282](https://github.com/ampproject/amp-wp/issues/4282), [#4297](https://github.com/ampproject/amp-wp/pull/4297)
 * Validation broken in Genesis themes by `Document::normalize_document_structure()`. [#4104](https://github.com/ampproject/amp-wp/issues/4104)
-* Fix parsing of malformed `meta[charset]` tag. https://github.com/ampproject/amp-wp/issues/4179, https://github.com/ampproject/amp-wp/pull/4181
-* Support WordPress installs without UTF-8 charset (by converting to UTF-8). https://github.com/ampproject/amp-wp/issues/855, https://github.com/ampproject/amp-wp/pull/3758, https://github.com/ampproject/amp-wp/pull/4296
+* Fix parsing of malformed `meta[charset]` tag. [#4179](https://github.com/ampproject/amp-wp/issues/4179), [#4181](https://github.com/ampproject/amp-wp/pull/4181)
+* Support WordPress installs without UTF-8 charset (by converting to UTF-8). [#855](https://github.com/ampproject/amp-wp/issues/855), [#3758](https://github.com/ampproject/amp-wp/pull/3758), [#4296](https://github.com/ampproject/amp-wp/pull/4296)
 
 ### Transitional Mode and Paired Browsing
 
-* Add paired browsing interface for Transitional mode to aid with checking parity. https://github.com/ampproject/amp-wp/issues/3365, https://github.com/ampproject/amp-wp/pull/3656, https://github.com/ampproject/amp-wp/issues/4127, https://github.com/ampproject/amp-wp/pull/4163
-* Restrict paired browsing to when dev mode is enabled. https://github.com/ampproject/amp-wp/pull/3863
+* Add paired browsing interface for Transitional mode to aid with checking parity. [3365](https://github.com/ampproject/amp-wp/issues/3365), [#3656](https://github.com/ampproject/amp-wp/pull/3656), [#4127](https://github.com/ampproject/amp-wp/issues/4127), [#4163](https://github.com/ampproject/amp-wp/pull/4163)
+* Restrict paired browsing to when dev mode is enabled. [#3863](https://github.com/ampproject/amp-wp/pull/3863)
 * Paired browsing JS fails to load in WordPress 4.9. https://github.com/ampproject/amp-wp/issues/3932, https://github.com/ampproject/amp-wp/pull/3963
 * Allow opting-out of AMP-to-AMP links. https://github.com/ampproject/amp-wp/issues/3689, https://github.com/ampproject/amp-wp/pull/4146
 * Prevent validation errors on valid `mailto:` links; restrict AMP-to-AMP linking to HTTP(S) protocol links. https://github.com/ampproject/amp-wp/issues/4182, https://github.com/ampproject/amp-wp/pull/4251
