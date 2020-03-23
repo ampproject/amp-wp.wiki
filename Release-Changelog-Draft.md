@@ -39,7 +39,7 @@ What follows are the key changes in this released, broken down into categories.
 * The HTML4 `meta[http-equiv=Content-Type]` causes validation error to leak and should convert automatically to HTML5 `meta[charset]`. https://github.com/ampproject/amp-wp/issues/3469
 * Show plugin name when listing incompatible plugins. https://github.com/ampproject/amp-wp/pull/3881
 * Investigate validation errors that are not sanitized in WordPress.org themes. https://github.com/ampproject/amp-wp/issues/4060
-* Add validation of individual properties in meta content attributes. https://github.com/ampproject/amp-wp/issues/4070
+* Add validation of individual properties in meta content attributes. https://github.com/ampproject/amp-wp/issues/4070, https://github.com/ampproject/amp-wp/pull/4137
 * Validation broken in Genesis themes by `Document::normalize_document_structure()`. https://github.com/ampproject/amp-wp/issues/4104
 * Prevent validation errors for URLs with leading or trailing spaces. https://github.com/ampproject/amp-wp/issues/4117, https://github.com/ampproject/amp-wp/pull/4166
 * Automatically convert `head[profile]` to `head > link[rel=profile]`. https://github.com/ampproject/amp-wp/issues/4131, https://github.com/ampproject/amp-wp/pull/4193
