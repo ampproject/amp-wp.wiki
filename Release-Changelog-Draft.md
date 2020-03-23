@@ -23,10 +23,9 @@ What follows are the key changes in this released, broken down into categories.
 
 * Add paired browsing interface for Transitional mode to aid with checking parity. https://github.com/ampproject/amp-wp/issues/3365, https://github.com/ampproject/amp-wp/pull/3656, https://github.com/ampproject/amp-wp/issues/4127, https://github.com/ampproject/amp-wp/pull/4163
 * Restrict paired browsing to when dev mode is enabled. https://github.com/ampproject/amp-wp/pull/3863
-* Fix enqueueing of paired browsing JS on WP 4.9. https://github.com/ampproject/amp-wp/pull/3963
+* Paired browsing JS fails to load in WordPress 4.9. https://github.com/ampproject/amp-wp/issues/3932, https://github.com/ampproject/amp-wp/pull/3963
 * Allow opting-out of AMP-to-AMP links. https://github.com/ampproject/amp-wp/issues/3689, https://github.com/ampproject/amp-wp/pull/4146
 * Prevent validation errors on valid `mailto:` links; restrict AMP-to-AMP linking to HTTP(S) protocol links. https://github.com/ampproject/amp-wp/issues/4182, https://github.com/ampproject/amp-wp/pull/4251
-* Paired browsing JS fails to load in WordPress 4.9. https://github.com/ampproject/amp-wp/issues/3932
 
 ### Reader Mode
 
