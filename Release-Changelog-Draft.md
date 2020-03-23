@@ -6,7 +6,7 @@ What follows are the key changes in this released, broken down into categories.
 
 ### Optimizer
 
-* Enable generation of Optimized (aka Transformed) AMP pages. https://github.com/ampproject/amp-wp/issues/958
+* Enable generation of Optimized (aka Transformed) AMP pages. https://github.com/ampproject/amp-wp/issues/958, https://github.com/ampproject/amp-wp/pull/4019
 * Remove duplicate script entries. https://github.com/ampproject/amp-wp/issues/3489, https://github.com/ampproject/amp-wp/pull/3732
 * Remove scripts for components that were not detected in output buffer. https://github.com/ampproject/amp-wp/pull/3705
 * Namespace structure. https://github.com/ampproject/amp-wp/issues/3810
@@ -18,6 +18,8 @@ What follows are the key changes in this released, broken down into categories.
 * Fix enqueueing of paired browsing JS on WP 4.9. https://github.com/ampproject/amp-wp/pull/3963
 * Address notice and console error in Paired Browsing from async. https://github.com/ampproject/amp-wp/pull/4163
 * Allow opting-out of AMP-to-AMP links. https://github.com/ampproject/amp-wp/issues/3689, https://github.com/ampproject/amp-wp/pull/4146
+* Paired browsing JS fails to load in WordPress 4.9. https://github.com/ampproject/amp-wp/issues/3932
+
 
 ### Reader Mode
 
@@ -29,12 +31,13 @@ What follows are the key changes in this released, broken down into categories.
 
 * Improve validating sanitizer with context for why element/attribute is invalid. https://github.com/ampproject/amp-wp/issues/1420, https://github.com/ampproject/amp-wp/pull/3780
 * Add support for `mandatory_oneof` and `mandatory_anyof` attribute constraints. https://github.com/ampproject/amp-wp/issues/938
-* Serve back JSON exclusively in amp_validate requests. This fixes validation requests to prevent the error: “URL validation failed to due to the absence of the expected JSON-containing `AMP_VALIDATION` comment after the body”. https://github.com/ampproject/amp-wp/issues/3887, https://github.com/ampproject/amp-wp/pull/3898
-* For images, don't raise a validation error for `loading="lazy"` or `decoding="async"` by just omitting them. https://github.com/ampproject/amp-wp/pull/3940
-* Remove `loading=lazy` attribute from iframes when converting to `amp-iframe`. https://github.com/ampproject/amp-wp/pull/3941
-* Handle sanitization of `security`, `marginwidth` & `marginheight` attributes when converting `iframe` to `amp-iframe`. https://github.com/ampproject/amp-wp/pull/3954
+* Serve back JSON exclusively in amp_validate requests. This fixes validation requests to prevent the error: “URL validation failed to due to the absence of the expected JSON-containing `AMP_VALIDATION` comment after the body”. https://github.com/ampproject/amp-wp/issues/3887, https://github.com/ampproject/amp-wp/pull/3898, https://github.com/ampproject/amp-wp/pull/4045
+* Prevent `decoding=async` from being copied from `img` to `amp-img` since invalid (and built-in); raise validation error for `loading!=lazy`. https://github.com/ampproject/amp-wp/issues/3938, https://github.com/ampproject/amp-wp/pull/3940
+* Prevent `loading=lazy` from being copied from `iframe` to `amp-iframe` since invalid (and built-in). https://github.com/ampproject/amp-wp/issues/3939, https://github.com/ampproject/amp-wp/pull/3941
+* Handle sanitization of `security`, `marginwidth` & `marginheight` attributes when converting `iframe` to `amp-iframe`. https://github.com/ampproject/amp-wp/issues/3950, https://github.com/ampproject/amp-wp/pull/3954
 * Add AMP_DOM_Document & meta tag sanitizer. https://github.com/ampproject/amp-wp/pull/3758, https://github.com/ampproject/amp-wp/pull/4107
 * Validate height, width & layout attributes to prevent percentage units and bogus values being erroneously permitted for width/height attributes. https://github.com/ampproject/amp-wp/issues/2146, https://github.com/ampproject/amp-wp/pull/3728
+* Non-AMP element with height=100% results in invalid layout=fill added. https://github.com/ampproject/amp-wp/issues/4036
 * The HTML4 `meta[http-equiv=Content-Type]` causes validation error to leak and should convert automatically to HTML5 `meta[charset]`. https://github.com/ampproject/amp-wp/issues/3469
 * Show plugin name when listing incompatible plugins. https://github.com/ampproject/amp-wp/pull/3881
 
@@ -44,7 +47,7 @@ What follows are the key changes in this released, broken down into categories.
 
 ### CSS Handling
 
-* Suggestion: display CSS sizes in Compatibility Tool (move manifest). https://github.com/ampproject/amp-wp/issues/2169
+* Add stylesheet information to validated URL screen, eliminating the HTML comment preceding the `style[amp-custom]` element. https://github.com/ampproject/amp-wp/issues/2169, https://github.com/ampproject/amp-wp/pull/4026
 * Show notice on frontend when there is excessive CSS. https://github.com/ampproject/amp-wp/issues/1801
 * Detect high cache miss rate for obtaining parsed CSS from variable stylesheets. https://github.com/ampproject/amp-wp/issues/2092
 * Not enough information given when fetch_external_stylesheet failure happened. https://github.com/ampproject/amp-wp/issues/2449
@@ -54,7 +57,7 @@ What follows are the key changes in this released, broken down into categories.
 
 * Provide a placeholder element for Twitter embeds. https://github.com/ampproject/amp-wp/pull/1753
 * Improve handling of YouTube embeds. https://github.com/ampproject/amp-wp/issues/3313, https://github.com/ampproject/amp-wp/pull/3358
-* Enable captions on Gallery shortcodes. https://github.com/ampproject/amp-wp/issues/3658, https://github.com/ampproject/amp-wp/pull/3659
+* Enable captions on Gallery shortcodes. https://github.com/ampproject/amp-wp/issues/3658, https://github.com/ampproject/amp-wp/pull/3659, https://github.com/ampproject/amp-wp/pull/4009
 * For a Gallery block with a lightbox, allow viewing multiple images in the lightbox. https://github.com/ampproject/amp-wp/pull/3823
 * Twitter embed in Classic Block is duplicated; prevent `wpautop()` from modifying Twitter embed. https://github.com/ampproject/amp-wp/issues/3865, https://github.com/ampproject/amp-wp/pull/3874
 * Remove handling of Jetpack shortcodes. https://github.com/ampproject/amp-wp/issues/3309, https://github.com/ampproject/amp-wp/pull/3678
