@@ -6,7 +6,7 @@ What follows are the key changes in this release, broken down into categories.
 
 ### Optimizer
 
-* Implement [server-side rendering](https://blog.amp.dev/2019/08/07/faster-amp-on-the-origin-amp-ssr/) (SSR) of AMP pages, enabling generation of Optimized (aka Transformed) AMP pages. This includes a PHP port of the [AMP Optimizer](https://github.com/ampproject/amp-toolbox/tree/master/packages/optimizer); https://github.com/ampproject/amp-wp/issues/958, https://github.com/ampproject/amp-wp/pull/4019, https://github.com/ampproject/amp-wp/issues/4369, https://github.com/ampproject/amp-wp/pull/4371
+* Implement [server-side rendering](https://blog.amp.dev/2019/08/07/faster-amp-on-the-origin-amp-ssr/) (SSR) of AMP pages, enabling generation of Optimized (aka Transformed) AMP pages. This includes a PHP port of the [AMP Optimizer](https://github.com/ampproject/amp-toolbox/tree/master/packages/optimizer). https://github.com/ampproject/amp-wp/issues/958, https://github.com/ampproject/amp-wp/pull/4019, https://github.com/ampproject/amp-wp/issues/4369, https://github.com/ampproject/amp-wp/pull/4371
 * Remove duplicate script entries. https://github.com/ampproject/amp-wp/issues/3489, https://github.com/ampproject/amp-wp/pull/3732
 * Remove scripts for components that were not detected in output buffer. https://github.com/ampproject/amp-wp/pull/3705
 * Introduce `AmpProject` namespace. https://github.com/ampproject/amp-wp/issues/3810, https://github.com/ampproject/amp-wp/issues/4188, https://github.com/ampproject/amp-wp/pull/4364
