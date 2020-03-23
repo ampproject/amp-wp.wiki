@@ -15,6 +15,8 @@ What follows are the key changes in this released, broken down into categories.
 
 * Prevent removal of closing `table` and `td` tags in `script[template="amp-mustache"]`. Fixes Mustache templates for tables using `script[type=text/plain]` are corrupted. https://github.com/ampproject/amp-wp/issues/4254, https://github.com/ampproject/amp-wp/pull/4333
 * Support content after HTML end tag. Fixes failure to normalize documents with HTML comments after `</body>`. https://github.com/ampproject/amp-wp/issues/4282, https://github.com/ampproject/amp-wp/pull/4297
+* Validation broken in Genesis themes by `Document::normalize_document_structure()`. https://github.com/ampproject/amp-wp/issues/4104
+* Fix parsing of malformed `meta[charset]` tag. https://github.com/ampproject/amp-wp/issues/4179, https://github.com/ampproject/amp-wp/pull/4181
 
 ### Transitional Mode and Paired Browsing
 
@@ -36,29 +38,30 @@ What follows are the key changes in this released, broken down into categories.
 * Split Reader mode style template part stylesheet from action-supplied styles. https://github.com/ampproject/amp-wp/pull/4205
 * Ensure AMP is not available for disabled posts in Reader mode. https://github.com/ampproject/amp-wp/pull/4209
 
-### Validation and Sanitization
+### Sanitization and Validation
 
 * Improve validating sanitizer with context for why element/attribute is invalid. https://github.com/ampproject/amp-wp/issues/1420, https://github.com/ampproject/amp-wp/pull/3780, https://github.com/ampproject/amp-wp/pull/4405
 * Add support for `mandatory_oneof` and `mandatory_anyof` attribute constraints. https://github.com/ampproject/amp-wp/issues/938, https://github.com/ampproject/amp-wp/pull/4285
-* Serve back JSON exclusively in amp_validate requests. This fixes validation requests to prevent the error: “URL validation failed to due to the absence of the expected JSON-containing `AMP_VALIDATION` comment after the body”. https://github.com/ampproject/amp-wp/issues/3887, https://github.com/ampproject/amp-wp/pull/3898, https://github.com/ampproject/amp-wp/pull/4045
-* Prevent `decoding=async` from being copied from `img` to `amp-img` since invalid (and built-in); raise validation error for `loading!=lazy`. https://github.com/ampproject/amp-wp/issues/3938, https://github.com/ampproject/amp-wp/pull/3940
-* Prevent `loading=lazy` from being copied from `iframe` to `amp-iframe` since invalid (and built-in). https://github.com/ampproject/amp-wp/issues/3939, https://github.com/ampproject/amp-wp/pull/3941
-* Handle sanitization of `security`, `marginwidth` & `marginheight` attributes when converting `iframe` to `amp-iframe`. https://github.com/ampproject/amp-wp/issues/3950, https://github.com/ampproject/amp-wp/pull/3954
-* Add AMP_DOM_Document & meta tag sanitizer. https://github.com/ampproject/amp-wp/pull/3758, https://github.com/ampproject/amp-wp/pull/4107
+* Serve back JSON exclusively in `amp_validate` requests. This fixes validation requests to prevent the error: “URL validation failed to due to the absence of the expected JSON-containing `AMP_VALIDATION` comment after the body”. https://github.com/ampproject/amp-wp/issues/3887, https://github.com/ampproject/amp-wp/pull/3898, https://github.com/ampproject/amp-wp/pull/4045
+* Add `AMP_DOM_Document` & meta tag sanitizer. https://github.com/ampproject/amp-wp/pull/3758, https://github.com/ampproject/amp-wp/pull/4107
 * Validate height, width & layout attributes to prevent percentage units and bogus values being erroneously permitted for width/height attributes. https://github.com/ampproject/amp-wp/issues/2146, https://github.com/ampproject/amp-wp/pull/3728
 * Fix invalid layout on non-AMP elements, where `height=100%` results in invalid `layout=fill` added.  https://github.com/ampproject/amp-wp/pull/4111, https://github.com/ampproject/amp-wp/pull/4111
 * The HTML4 `meta[http-equiv=Content-Type]` causes validation error to leak and should convert automatically to HTML5 `meta[charset]`. https://github.com/ampproject/amp-wp/issues/3469
 * Show plugin name when listing incompatible plugins. https://github.com/ampproject/amp-wp/pull/3881
 * Investigate validation errors that are not sanitized in WordPress.org themes. https://github.com/ampproject/amp-wp/issues/4060
 * Add validation of individual properties in meta content attributes. https://github.com/ampproject/amp-wp/issues/4070, https://github.com/ampproject/amp-wp/pull/4137
-* Validation broken in Genesis themes by `Document::normalize_document_structure()`. https://github.com/ampproject/amp-wp/issues/4104
 * Prevent validation errors for URLs with leading or trailing spaces. https://github.com/ampproject/amp-wp/issues/4117, https://github.com/ampproject/amp-wp/pull/4166
+* Add source information for script/style dependencies and inline scripts/styles. Fixes scripts and styles enqueued before wp_enqueue_scripts fail to get sources identified. Identify sources for inline scripts/styles.  Ensure core script/style dependencies get enqueueing theme/plugin as source. https://github.com/ampproject/amp-wp/issues/4133, https://github.com/ampproject/amp-wp/issues/4134, https://github.com/ampproject/amp-wp/pull/4135
+* Add validation of JSON to prevent AMP validation errors. https://github.com/ampproject/amp-wp/issues/4320, https://github.com/ampproject/amp-wp/pull/4340
+
+### Conversion
+
+* Prevent `decoding=async` from being copied from `img` to `amp-img` since invalid (and built-in); raise validation error for `loading!=lazy`. https://github.com/ampproject/amp-wp/issues/3938, https://github.com/ampproject/amp-wp/pull/3940
+* Prevent `loading=lazy` from being copied from `iframe` to `amp-iframe` since invalid (and built-in). https://github.com/ampproject/amp-wp/issues/3939, https://github.com/ampproject/amp-wp/pull/3941
+* Handle sanitization of `security`, `marginwidth` & `marginheight` attributes when converting `iframe` to `amp-iframe`. https://github.com/ampproject/amp-wp/issues/3950, https://github.com/ampproject/amp-wp/pull/3954
 * Automatically convert `head[profile]` to `head > link[rel=profile]`. https://github.com/ampproject/amp-wp/issues/4131, https://github.com/ampproject/amp-wp/pull/4193
 * Conditionally remove `html[xmlns]`, convert `html[xml:lang]` to `html[lang]`. https://github.com/ampproject/amp-wp/issues/4132, https://github.com/ampproject/amp-wp/pull/4194
-* Add source information for script/style dependencies and inline scripts/styles. Fixes scripts and styles enqueued before wp_enqueue_scripts fail to get sources identified. Identify sources for inline scripts/styles.  Ensure core script/style dependencies get enqueueing theme/plugin as source. https://github.com/ampproject/amp-wp/issues/4133, https://github.com/ampproject/amp-wp/issues/4134, https://github.com/ampproject/amp-wp/pull/4135
-* Fix parsing of malformed `meta[charset]` tag. https://github.com/ampproject/amp-wp/issues/4179, https://github.com/ampproject/amp-wp/pull/4181
 * Improve conversion of `resizable` iframes and those containing `placeholder` & `overflow`. https://github.com/ampproject/amp-wp/issues/4288, https://github.com/ampproject/amp-wp/pull/4292
-* Add sanitization of JSON to prevent AMP validation errors. https://github.com/ampproject/amp-wp/issues/4320, https://github.com/ampproject/amp-wp/pull/4340
 
 ### AMP Spec Updates
 
