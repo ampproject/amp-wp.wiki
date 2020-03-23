@@ -122,6 +122,6 @@ Thanks to the many contributors who made this release possible through work on d
 
 ## Installation
 
-You can also install the `amp.zip` build linked below by [uploading it in the WordPress admin](https://codex.wordpress.org/Plugins_Add_New_Screen#Upload_Plugins).
+You can also install the `amp.zip` build linked below by [uploading it in the WordPress admin](https://wordpress.org/support/article/plugins-add-new-screen/#upload-plugins).
 
 <!--To install as a Git submodule, consider [1.5.0-RC1-built](https://github.com/ampproject/amp-wp/releases/tag/1.5.0-RC1-built).-->
