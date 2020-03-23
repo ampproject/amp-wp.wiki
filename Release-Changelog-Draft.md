@@ -79,11 +79,6 @@ What follows are the key changes in this release, broken down into categories.
 * Conditionally remove `html[xmlns]`, convert `html[xml:lang]` to `html[lang]`. https://github.com/ampproject/amp-wp/issues/4132, https://github.com/ampproject/amp-wp/pull/4194
 * Improve conversion of `resizable` iframes and those containing `placeholder` & `overflow`. https://github.com/ampproject/amp-wp/issues/4288, https://github.com/ampproject/amp-wp/pull/4292
 
-### AMP Spec Updates
-
-* Update allowed tags/attributes from spec in amphtml 2003031842100. Newly supported components include `amp-inline-gallery`, `amp-mega-menu`, `amp-nested-menu` and more. https://github.com/ampproject/amp-wp/pull/4390
-* Stop pinning amp-carousel at v0.1 so that v0.2 can be used. https://github.com/ampproject/amp-wp/issues/3700, https://github.com/ampproject/amp-wp/pull/3115
-
 ### Embeds
 
 * Provide a placeholder element for Twitter embeds. https://github.com/ampproject/amp-wp/pull/1753
@@ -101,6 +96,11 @@ What follows are the key changes in this release, broken down into categories.
 * Add an 'AMP Preview' button to the block editor. https://github.com/ampproject/amp-wp/issues/2934, https://github.com/ampproject/amp-wp/pull/3323, https://github.com/ampproject/amp-wp/pull/3392, https://github.com/ampproject/amp-wp/issues/4368, https://github.com/ampproject/amp-wp/pull/4397
 * Improve displaying validation errors' invalid markup in Gutenberg block warning notice. https://github.com/ampproject/amp-wp/issues/3664, https://github.com/ampproject/amp-wp/pull/4401
 * Copy Change for "Remove Element" Button. https://github.com/ampproject/amp-wp/issues/3822, https://github.com/ampproject/amp-wp/pull/4398
+
+### AMP Spec Updates
+
+* Update allowed tags/attributes from spec in amphtml 2003031842100. Newly supported components include `amp-inline-gallery`, `amp-mega-menu`, `amp-nested-menu` and more. https://github.com/ampproject/amp-wp/pull/4390
+* Stop pinning amp-carousel at v0.1 so that v0.2 can be used. https://github.com/ampproject/amp-wp/issues/3700, https://github.com/ampproject/amp-wp/pull/3115
 
 ### Stories Editor
 
