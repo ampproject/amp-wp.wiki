@@ -113,6 +113,8 @@ What follows are the key changes in this release, broken down into categories.
 * Prevent failed attempts to override the `reply-title` heading in comment form. https://github.com/ampproject/amp-wp/issues/2489, https://github.com/ampproject/amp-wp/pull/4388
 * Eliminate post-processor cache. https://github.com/ampproject/amp-wp/issues/4178, https://github.com/ampproject/amp-wp/pull/4391
 * Add PHP static analysis via PHPStan. https://github.com/ampproject/amp-wp/issues/4342, https://github.com/ampproject/amp-wp/pull/4373, https://github.com/ampproject/amp-wp/pull/4378
+* Fix doubled image margins in Twenty Twenty. https://github.com/ampproject/amp-wp/issues/4419, https://github.com/ampproject/amp-wp/pull/4421
+* Fix sizing and positioning of custom logo in Twenty Twenty. https://github.com/ampproject/amp-wp/issues/4418, https://github.com/ampproject/amp-wp/pull/4422
 
 ## Props
 
