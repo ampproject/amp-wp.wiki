@@ -119,7 +119,7 @@ What follows are the key changes in this release, broken down into categories.
 
 Thanks to the many contributors who made this release possible through work on development, design, testing, project management, and more:
 
-...
+[Alain Schlesser](https://github.com/schlessera), [Alberto Medina](https://github.com/amedina), [Artem Russakovskii](https://github.com/archon810), [Hendrawan Kuncoro ](https://github.com/pentatonicfunk), [Hernán Villanueva](https://github.com/chvillanuevap), [Jer Clarke](https://github.com/jerclarke), [John Ritterbush](https://github.com/jritterbush), [Jonathan Barnett](https://github.com/indieisaconcept), [Kasper Myram](https://github.com/kmyram), [Lofesa](https://github.com/Lofesa), [Maciej Mackowiak](https://github.com/maciejmackowiak), [Pascal Birchler](https://github.com/swissspidy), [Paul Schreiber](https://github.com/paulschreiber), [Pierre Gordon](https://github.com/pierlon), [Ryan Kienstra](https://github.com/kienstra), [Ryan Smith](https://github.com/rsmith4321), [Thierry Muller](https://github.com/ThierryA), [Thomas McMahon](https://github.com/TwisterMc), [spasibych](https://github.com/spasibych), and [Weston Ruter](https://github.com/westonruter).
 
 ## Installation
 
