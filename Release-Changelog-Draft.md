@@ -1,4 +1,4 @@
-This is the first release candidate pre-release for the v1.5. For the full list of changes in this release, please see the [1.5 milestone](https://github.com/ampproject/amp-wp/milestone/24?closed=1), with over [76 closed issues](https://github.com/ampproject/amp-wp/issues?q=is%3Aissue+closed%3A%3C2020-03-24T06%3A00%3A00Z+is%3Aclosed+milestone%3Av1.5) and [97 merged pull requests](https://github.com/ampproject/amp-wp/issues?q=merged%3A%3C2020-03-24T06%3A00%3A00Z+is%3Amerged+milestone%3Av1.5+-author%3Arenovate-bot).
+This is the first release candidate pre-release for the v1.5. For the full list of changes in this release, please see the [1.5 milestone](https://github.com/ampproject/amp-wp/milestone/24?closed=1), with [77 closed issues](https://github.com/ampproject/amp-wp/issues?q=is%3Aissue+closed%3A%3C2020-03-24T06%3A00%3A00Z+is%3Aclosed+milestone%3Av1.5) and [99 merged pull requests](https://github.com/ampproject/amp-wp/issues?q=merged%3A%3C2020-03-24T06%3A00%3A00Z+is%3Amerged+milestone%3Av1.5+-author%3Arenovate-bot).
 
 ## Changelog
 
