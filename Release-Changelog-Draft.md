@@ -69,6 +69,7 @@ What follows are the key changes in this release, broken down into categories.
 * Prevent validation errors for URLs with leading or trailing spaces. https://github.com/ampproject/amp-wp/issues/4117, https://github.com/ampproject/amp-wp/pull/4166
 * Add source information for script/style dependencies and inline scripts/styles. Fixes scripts and styles enqueued before wp_enqueue_scripts fail to get sources identified. Identify sources for inline scripts/styles.  Ensure core script/style dependencies get enqueueing theme/plugin as source. https://github.com/ampproject/amp-wp/issues/4133, https://github.com/ampproject/amp-wp/issues/4134, https://github.com/ampproject/amp-wp/pull/4135
 * Add validation of JSON to prevent AMP validation errors. https://github.com/ampproject/amp-wp/issues/4320, https://github.com/ampproject/amp-wp/pull/4340
+* Remove source stack comments from `script` and `style` elements prior to sanitization to prevent CSS parse errors and validation errors from occurring. https://github.com/ampproject/amp-wp/issues/4420, https://github.com/ampproject/amp-wp/pull/4428
 
 ### Conversion
 
