@@ -289,6 +289,27 @@ npm run build
 
 This will create an `amp.zip` in the plugin directory which you can install. The contents of this ZIP are also located in the `build` directory which you can `rsync` somewhere as well if needed.
 
+## Creating a changelog
+
+Use these icons to categorize changelog line items, as done by AMP core:
+
+✨ New feature
+🐛 Bug fix
+🔥 P0 fix
+✅ Tests
+❄️ Flaky tests
+🚀 Performance improvements
+🖍 CSS / Styling
+♿ Accessibility
+🌐 Internationalization
+📖 Documentation
+🏗 Infrastructure / Tooling / Builds / CI
+⏪ Reverting a previous change
+♻️ Refactoring
+🚮 Deleting code
+
+For ZenHub, use [JS snippet](https://gist.github.com/westonruter/f611e17a8b6848b8abf08ca43c2d6fe8) to extract issues and PRs from a release report.
+
 ## Creating a prerelease
 
 1. Create changelog draft on [Wiki page](https://github.com/ampproject/amp-wp/wiki/Release-Changelog-Draft).
