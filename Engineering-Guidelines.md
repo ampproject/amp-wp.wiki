@@ -293,20 +293,20 @@ This will create an `amp.zip` in the plugin directory which you can install. The
 
 Use these icons to categorize changelog line items, as done by AMP core:
 
-✨ New feature
-🐛 Bug fix
-🔥 P0 fix
-✅ Tests
-❄️ Flaky tests
-🚀 Performance improvements
-🖍 CSS / Styling
-♿ Accessibility
-🌐 Internationalization
-📖 Documentation
-🏗 Infrastructure / Tooling / Builds / CI
-⏪ Reverting a previous change
-♻️ Refactoring
-🚮 Deleting code
+* ✨ New feature
+* 🐛 Bug fix
+* 🔥 P0 fix
+* ✅ Tests
+* ❄️ Flaky tests
+* 🚀 Performance improvements
+* 🖍 CSS / Styling
+* ♿ Accessibility
+* 🌐 Internationalization
+* 📖 Documentation
+* 🏗 Infrastructure / Tooling / Builds / CI
+* ⏪ Reverting a previous change
+* ♻️ Refactoring
+* 🚮 Deleting code
 
 For ZenHub, use [JS snippet](https://gist.github.com/westonruter/f611e17a8b6848b8abf08ca43c2d6fe8) to extract issues and PRs from a release report.
 
