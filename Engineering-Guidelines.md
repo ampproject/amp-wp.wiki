@@ -346,7 +346,7 @@ Contributors who want to make a new release, follow these steps:
 1. For major release, draft blog post about the new release.
 1. For minor releases, make sure all merged commits in `develop` have been also merged onto release branch.
 1. Check out the branch intended for release (`develop` for major, `x.y` for minor) and pull latest commits.
-1. Do `npm install && composer selfupdate && composer install -o`.
+1. Do `npm install && composer selfupdate && composer install`.
 1. Bump plugin versions in `amp.php` (×2: the metadata block in the header and also the `AMP__VERSION` constant). Verify via `npx grunt shell:verify_matching_versions`. Ensure patch version number is supplied for major releases, so `1.2-RC1` should bump to `1.2.0`.
 1. Ensure "Tested Up To" is updated to current WordPress version.
 1. Do `npm run build` and install the `amp.zip` onto a normal WordPress install running a stable release build; do smoke test to ensure it works.
@@ -354,7 +354,7 @@ Contributors who want to make a new release, follow these steps:
 1. [Draft new release](https://github.com/ampproject/amp-wp/releases/new) on GitHub targeting the required branch (`develop` for major, `x.y` for minor):
     1. Use the new plugin version as the tag (e.g. `1.2.0` or `1.2.1`)
     1. Attach the `amp.zip` build to the release.
-    1. Add changelog entry to the release, link to compare view comparing previous release, and link to milestone.
+    1. Add changelog entry to the release and link to compare view comparing previous release.
 1. Publish GitHub release.
 1. Run `npm run deploy` to commit the plugin to WordPress.org.
 1. Confirm the release is available on WordPress.org; try installing it on a WordPress install and confirm it works.
@@ -362,12 +362,12 @@ Contributors who want to make a new release, follow these steps:
     1. Do `git fetch origin --tags && ./bin/tag-built.sh`
     1. Add link from release notes.
 1. For new major releases, create a release branch from the tag. Patch versions are made from the release branch.
+1. Bump version in release branch. After major release (e.g. `1.2.0`), bump to `1.3.0-alpha` on `develop`; after minor release (e.g. `1.2.1`) bump version to `1.2.2-alpha` on the release branch.
 1. For minor releases, bump `Stable tag` in the `readme.txt`/`readme.md` in `develop`. Cherry-pick other changes as necessary.
 1. Merge release tag into `master`.
-1. Close the GitHub milestone (and project).
+1. Close the ZenHub release.
 1. Publish release blog post (if applicable), including link to GitHub release.
 1. Make announcements on Twitter and the #amp-wp channel on AMP Slack, linking to release post or GitHub release.
-1. Bump version in release branch. After major release (e.g. `1.2.0`), bump to `1.3.0-alpha` on `develop`; after minor release (e.g. `1.2.1`) bump version to `1.2.2-alpha` on the release branch.
 
 ### Changelog messages
 
