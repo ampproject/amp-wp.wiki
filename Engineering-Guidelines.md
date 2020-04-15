@@ -310,6 +310,12 @@ Use these icons to categorize changelog line items, as done by AMP core:
 
 For ZenHub, use [JS snippet](https://gist.github.com/westonruter/f611e17a8b6848b8abf08ca43c2d6fe8) to extract issues and PRs from a release report.
 
+Considering the output from the above has been written out to `raw-release.txt` and the changelog has been drafted in `changelog.md`, you can verify that all issues and PRs have been accounted for via:
+
+```bash
+command diff <( ack -o '#\d+' raw-release.txt | sort | uniq ) <( ack -o '#\d+' changelog.md | sort | uniq )
+```
+
 ## Creating a prerelease
 
 1. Create changelog draft on [Wiki page](https://github.com/ampproject/amp-wp/wiki/Release-Changelog-Draft).
@@ -362,10 +368,6 @@ Contributors who want to make a new release, follow these steps:
 1. Publish release blog post (if applicable), including link to GitHub release.
 1. Make announcements on Twitter and the #amp-wp channel on AMP Slack, linking to release post or GitHub release.
 1. Bump version in release branch. After major release (e.g. `1.2.0`), bump to `1.3.0-alpha` on `develop`; after minor release (e.g. `1.2.1`) bump version to `1.2.2-alpha` on the release branch.
-
-## Changelog
-
-Release changelogs are created by an automation script that accumulates changelog messages from issues associated with a given milestone.
 
 ### Changelog messages
 
