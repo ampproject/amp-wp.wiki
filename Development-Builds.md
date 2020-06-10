@@ -1,0 +1,1 @@
+The most recent development build of the AMP plugin's `develop` branch is available at: https://storage.googleapis.com/ampwp_github_artifacts/refs/heads/develop/dev/amp.zip 
