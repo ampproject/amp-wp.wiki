@@ -284,10 +284,16 @@ This script is intended for a Linux environment like [VVV](https://github.com/Va
 To create a build of the plugin for installing in WordPress as a ZIP package, run:
 
 ```bash
-npm run build
+npm run build:prod
 ```
 
 This will create an `amp.zip` in the plugin directory which you can install. The contents of this ZIP are also located in the `build` directory which you can `rsync` somewhere as well if needed.
+
+You can also build the plugin in development mode (for unminified scripts and styles):
+
+```bash
+npm run build:dev
+```
 
 ## Creating a changelog
 
