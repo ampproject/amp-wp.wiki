@@ -4,7 +4,7 @@ This is the first release candidate for v1.5.4. For the full list of changes in 
 
 ### Optimizer
 
-* Discontinue disabling Optimizer SSR when `WP_DEBUG` is enabled. https://github.com/ampproject/amp-wp/issues/4667, https://github.com/ampproject/amp-wp/issues/4667
+* Discontinue disabling Optimizer SSR when `WP_DEBUG` is enabled. https://github.com/ampproject/amp-wp/issues/4667, https://github.com/ampproject/amp-wp/pull/4669
 * Base64-encode the server-side rendered sizer SVG images to prevent corruption by caching/optimization plugins. https://github.com/ampproject/amp-wp/issues/4491, https://github.com/ampproject/amp-wp/pull/4862
 * Revert converting decimal image sizes to integers for sizer SVG generation since has landed in the AMP validator upstream. https://github.com/ampproject/amp-wp/issues/4863, https://github.com/ampproject/amp-wp/pull/4864
 * Tweak Optimizer interfaces for consistency. https://github.com/ampproject/amp-wp/issues/4612, https://github.com/ampproject/amp-wp/pull/4614
