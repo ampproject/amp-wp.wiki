@@ -351,13 +351,14 @@ Contributors who want to make a new release, follow these steps:
 1. Update readme including the description, contributors, and screenshots (as needed).
 1. For major release, draft blog post about the new release.
 1. For minor releases, make sure all merged commits in `develop` have been also merged onto release branch.  
-    1. To open all PRs that have been merged into the `1.5` branch since the `1.5.3` release: `for num in $(git log 1.5.3...origin/1.5 --oneline | ack '(?<=#)\d+' -o | sort | uniq); do open "https://github.com/ampproject/amp-wp/issues/$num"; done`
-    1. Make sure all milestoned issues and PRs match this set:
+    * To open all PRs that have been merged into the `1.5` branch since the `1.5.3` release: `for num in $(git log 1.5.3...origin/1.5 --oneline | ack '(?<=#)\d+' -o | sort | uniq); do open "https://github.com/ampproject/amp-wp/issues/$num"; done`
+    * Make sure all milestoned issues and PRs match this set:
     ```bash
     git log 1.5.3...origin/1.5 --oneline | ack '(?<=#)\d+' -o | sort | uniq > prs-from-branch.txt
     diff prs-from-gh.txt prs-from-branch.txt
     ```
-    1. Make sure there are no duplicate entries by selecting the changelog contents and doing: `pbpaste | ack '(?<=/)\d+' -o | sort | uniq -c`
+    * Make sure there are no duplicate entries by selecting the changelog contents and doing: `pbpaste | ack '(?<=/)\d+' -o | sort | uniq -c`.
+    * Make sure the issues in the changelog match the issues in the milestone.
 1. Check out the branch intended for release (`develop` for major, `x.y` for minor) and pull latest commits.
 1. Do `npm install && composer selfupdate && composer install`.
 1. Bump plugin versions in `amp.php` (×2: the metadata block in the header and also the `AMP__VERSION` constant). Verify via `npx grunt shell:verify_matching_versions`. Ensure patch version number is supplied for major releases, so `1.2-RC1` should bump to `1.2.0`.
