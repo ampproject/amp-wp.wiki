@@ -357,6 +357,7 @@ Contributors who want to make a new release, follow these steps:
     git log 1.5.3...origin/1.5 --oneline | ack '(?<=#)\d+' -o | sort | uniq > prs-from-branch.txt
     diff prs-from-gh.txt prs-from-branch.txt
     ```
+    1. Make sure there are no duplicate entries by selecting the changelog contents and doing: `pbpaste | ack '(?<=/)\d+' -o | sort | uniq -c`
 1. Check out the branch intended for release (`develop` for major, `x.y` for minor) and pull latest commits.
 1. Do `npm install && composer selfupdate && composer install`.
 1. Bump plugin versions in `amp.php` (×2: the metadata block in the header and also the `AMP__VERSION` constant). Verify via `npx grunt shell:verify_matching_versions`. Ensure patch version number is supplied for major releases, so `1.2-RC1` should bump to `1.2.0`.
