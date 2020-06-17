@@ -2,28 +2,10 @@ This is the first release candidate for v1.5.4. For the full list of changes in 
 
 ## Changelog
 
-### Editor
-
-* Fix rendering of AMP Preview button tooltip in editor. https://github.com/ampproject/amp-wp/issues/4590, https://github.com/ampproject/amp-wp/pull/4601
-* Fix post preview in Reader mode for already-published posts. https://github.com/ampproject/amp-wp/issues/4656, https://github.com/ampproject/amp-wp/pull/4665
-
-### Optimizer
-
-* Base64-encode the server-side rendered sizer SVG images to prevent corruption by caching/optimization plugins. https://github.com/ampproject/amp-wp/issues/4491, https://github.com/ampproject/amp-wp/pull/4862
-
-### Site Health
-
-* Suppress Site Health ICU test if site or home URL is not an IDN since not relevant. https://github.com/ampproject/amp-wp/issues/4616, https://github.com/ampproject/amp-wp/pull/4698
-* Prevent printing Site Health styles for re-enabling transient caching on every admin page. https://github.com/ampproject/amp-wp/issues/4643, https://github.com/ampproject/amp-wp/pull/4861
-
-### Schema.org Metadata
-
-* Make `CollectionPage` the default Schema.org JSON+LD metadata `@type` for archive queries. https://github.com/ampproject/amp-wp/issues/4666, https://github.com/ampproject/amp-wp/pull/4680
-* Prevent output of Schema.org metadata JSON script if empty array. https://github.com/ampproject/amp-wp/issues/4783, https://github.com/ampproject/amp-wp/pull/4860
-
 ### Optimizer
 
 * Discontinue disabling Optimizer SSR when `WP_DEBUG` is enabled. https://github.com/ampproject/amp-wp/issues/4667, https://github.com/ampproject/amp-wp/issues/4667
+* Base64-encode the server-side rendered sizer SVG images to prevent corruption by caching/optimization plugins. https://github.com/ampproject/amp-wp/issues/4491, https://github.com/ampproject/amp-wp/pull/4862
 * Revert converting decimal image sizes to integers for sizer SVG generation since has landed in the AMP validator upstream. https://github.com/ampproject/amp-wp/issues/4863, https://github.com/ampproject/amp-wp/pull/4864
 * Tweak Optimizer interfaces for consistency. https://github.com/ampproject/amp-wp/issues/4612, https://github.com/ampproject/amp-wp/pull/4614
 * Add paragraph about server-side rendering to README. https://github.com/ampproject/amp-wp/pull/4841
@@ -34,6 +16,21 @@ This is the first release candidate for v1.5.4. For the full list of changes in 
 * Omit non-standard `type` attribute during `amp-iframe` normalization when `text/html` to prevent Amazon Kindle block from producing validation error. https://github.com/ampproject/amp-wp/issues/4758, https://github.com/ampproject/amp-wp/pull/4759
 * Remove the `wp-has-aspect-ratio` class from block embeds to fix extra space on top in Gutenberg 8.2+. https://github.com/ampproject/amp-wp/issues/4810, https://github.com/ampproject/amp-wp/pull/4813
 * Use responsive layout for blocks with `alignwide` class so that wide width alignment of iframe-containing blocks is respected. https://github.com/ampproject/amp-wp/issues/4692, https://github.com/ampproject/amp-wp/pull/4693
+
+### Editor
+
+* Fix rendering of AMP Preview button tooltip in editor. https://github.com/ampproject/amp-wp/issues/4590, https://github.com/ampproject/amp-wp/pull/4601
+* Fix post preview in Reader mode for already-published posts. https://github.com/ampproject/amp-wp/issues/4656, https://github.com/ampproject/amp-wp/pull/4665
+
+### Site Health
+
+* Suppress Site Health ICU test if site or home URL is not an IDN since not relevant. https://github.com/ampproject/amp-wp/issues/4616, https://github.com/ampproject/amp-wp/pull/4698
+* Prevent printing Site Health styles for re-enabling transient caching on every admin page. https://github.com/ampproject/amp-wp/issues/4643, https://github.com/ampproject/amp-wp/pull/4861
+
+### Schema.org Metadata
+
+* Make `CollectionPage` the default Schema.org JSON+LD metadata `@type` for archive queries. https://github.com/ampproject/amp-wp/issues/4666, https://github.com/ampproject/amp-wp/pull/4680
+* Prevent output of Schema.org metadata JSON script if empty array. https://github.com/ampproject/amp-wp/issues/4783, https://github.com/ampproject/amp-wp/pull/4860
 
 ### Validation
 
