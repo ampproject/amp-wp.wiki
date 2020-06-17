@@ -46,7 +46,7 @@ This is the first release candidate for v1.5.4. For the full list of changes in 
 
 ### Infrastructure and Testing
 
-* Add GitHub actions to automatically create ZIP build artifacts for pushes to branches and PRs. https://github.com/ampproject/amp-wp/issues/4766, https://github.com/ampproject/amp-wp/issues/4830, https://github.com/ampproject/amp-wp/pull/4832, https://github.com/ampproject/amp-wp/pull/4835, https://github.com/ampproject/amp-wp/pull/4839, https://github.com/ampproject/amp-wp/pull/4836, https://github.com/ampproject/amp-wp/pull/4834
+* Add GitHub actions to automatically create ZIP build artifacts for pushes to branches and PRs. https://github.com/ampproject/amp-wp/issues/4766, https://github.com/ampproject/amp-wp/issues/4830, https://github.com/ampproject/amp-wp/pull/4832, https://github.com/ampproject/amp-wp/pull/4835, https://github.com/ampproject/amp-wp/pull/4839, https://github.com/ampproject/amp-wp/pull/4836, https://github.com/ampproject/amp-wp/pull/4834, https://github.com/ampproject/amp-wp/pull/4769
 * Raise PHPStan level for the `amp/common` package to 4, and overall improve PHPStan static analysis. https://github.com/ampproject/amp-wp/issues/4379, https://github.com/ampproject/amp-wp/pull/4686, https://github.com/ampproject/amp-wp/issues/4865, https://github.com/ampproject/amp-wp/pull/4867
 * Improve testing infrastructure. https://github.com/ampproject/amp-wp/issues/4824, https://github.com/ampproject/amp-wp/pull/4825, https://github.com/ampproject/amp-wp/issues/4654, https://github.com/ampproject/amp-wp/pull/4662, https://github.com/ampproject/amp-wp/issues/4641, https://github.com/ampproject/amp-wp/pull/4642, https://github.com/ampproject/amp-wp/pull/4868
 
