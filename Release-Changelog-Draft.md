@@ -37,9 +37,15 @@ This is the first release candidate for v1.5.4. For the full list of changes in 
 
 ### Validation
 
-* Pin `amp-experiment` to v0.1 since v1.0 is itself still experimental. https://github.com/ampproject/amp-wp/issues/4628, https://github.com/ampproject/amp-wp/pull/4690
 * Strip leading BOM and whitespace and trailing HTML comment before parsing validation response JSON. https://github.com/ampproject/amp-wp/issues/4678, https://github.com/ampproject/amp-wp/pull/4679, https://github.com/ampproject/amp-wp/pull/4683
+
+### CSS
+
 * Fix merging of viewport CSS at-rules nested in other rules, fixing an invalid property validation error for the `meta` viewport tag. https://github.com/ampproject/amp-wp/issues/4722, https://github.com/ampproject/amp-wp/pull/4866
+
+### AMP Spec
+
+* Pin `amp-experiment` to v0.1 since v1.0 is itself still experimental. https://github.com/ampproject/amp-wp/issues/4628, https://github.com/ampproject/amp-wp/pull/4690
 
 ### Infrastructure and Testing
 
