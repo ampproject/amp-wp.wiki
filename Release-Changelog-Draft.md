@@ -2,7 +2,17 @@ This is the first release candidate for v1.5.4. For the full list of changes in 
 
 ## Changelog
 
-* ...
+* Strip leading BOM and whitespace and trailing HTML comment before parsing validation response JSON. https://github.com/ampproject/amp-wp/issues/4678, https://github.com/ampproject/amp-wp/pull/4679, https://github.com/ampproject/amp-wp/pull/4683
+* Use responsive layout for blocks with `alignwide` class so that wide width alignment of iframe-containing blocks is respected. https://github.com/ampproject/amp-wp/issues/4692, https://github.com/ampproject/amp-wp/pull/4693
+* Fix merging of viewport CSS at-rules nested in other rules, fixing an invalid property validation error for the `meta` viewport tag. https://github.com/ampproject/amp-wp/issues/4722, https://github.com/ampproject/amp-wp/pull/4866
+* Extend WordPress.tv embed handler to also handle VideoPress so as to avoid validation error when embedding. https://github.com/ampproject/amp-wp/issues/4754, https://github.com/ampproject/amp-wp/pull/4755
+* Omit non-standard `type` attribute during `amp-iframe` normalization when `text/html` to prevent Amazon Kindle block from producing validation error. https://github.com/ampproject/amp-wp/issues/4758, https://github.com/ampproject/amp-wp/pull/4759
+* Prevent output of Schema.org metadata JSON script if empty array. https://github.com/ampproject/amp-wp/issues/4783, https://github.com/ampproject/amp-wp/pull/4860
+* Remove the `wp-has-aspect-ratio` class from block embeds to fix extra space on top in Gutenberg 8.2+. https://github.com/ampproject/amp-wp/issues/4810, https://github.com/ampproject/amp-wp/pull/4813
+* Add GitHub actions to automatically create ZIP build artifacts for pushes to branches and PRs. https://github.com/ampproject/amp-wp/issues/4766, https://github.com/ampproject/amp-wp/issues/4830, https://github.com/ampproject/amp-wp/pull/4832, https://github.com/ampproject/amp-wp/pull/4835, 
+* Revert converting decimal image sizes to integers for sizer SVG generation. https://github.com/ampproject/amp-wp/issues/4863, https://github.com/ampproject/amp-wp/pull/4864
+* Improve PHPStan static analysis. https://github.com/ampproject/amp-wp/issues/4865, https://github.com/ampproject/amp-wp/pull/4867
+* Lock Optimizer spec tests for release branches. https://github.com/ampproject/amp-wp/issues/4824, https://github.com/ampproject/amp-wp/pull/4825
 
 ## Props
 
