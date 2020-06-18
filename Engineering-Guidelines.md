@@ -326,9 +326,11 @@ command diff <( ack -o '#\d+' raw-release.txt | sort | uniq ) <( ack -o '#\d+' c
 
 1. Create changelog draft on [Wiki page](https://github.com/ampproject/amp-wp/wiki/Release-Changelog-Draft).
 1. Check out the branch intended for release (`develop` for major, `x.y` for minor) and pull latest commits.
-1. Bump plugin versions in `amp.php` (×2: the metadata block in the header and also the `AMP__VERSION` constant).
-1. Do `npm install && composer selfupdate && composer install -o`.
-1. Do `npm run build:prod` and install the `amp.zip` onto a normal WordPress install running a stable release build; do smoke test to ensure it works.
+1. Bump plugin versions in `amp.php` (2×: the metadata block in the header and also the `AMP__VERSION` constant). Commit and push.
+1. Wait for the GitHub actions to create new [build ZIPs for the branch](https://github.com/ampproject/amp-wp/wiki/Development-Builds). Alternatively, you may create the build ZIP yourself:
+    1. Do `npm install && composer selfupdate && composer install -o`.
+    1. Do `npm run build:prod`.
+1. Install the `amp.zip` onto a normal WordPress install running a stable release build; do smoke test to ensure it works.
 1. [Draft new release](https://github.com/ampproject/amp-wp/releases/new) on GitHub targeting the required branch (`develop` for major, `x.y` for minor).
     1. Use the new plugin version as the tag (e.g. `1.2-beta3` or `1.2.1-RC1`)
     1. Use new version as the title, followed by some highlight tagline of the release.
@@ -336,7 +338,7 @@ command diff <( ack -o '#\d+' raw-release.txt | sort | uniq ) <( ack -o '#\d+' c
     1. Add changelog entry to the release, link to compare view comparing previous release, and link to milestone.
     1. Make sure “Pre-release” is checked.
 1. Publish GitHub release.
-1. Create built release tag (from the just-created `build` directory):
+1. (Deprecated?) Create built release tag (from the just-created `build` directory):
     1. Do `git fetch origin --tags && ./bin/tag-built.sh`
     1. Add link from release notes.
 1. Make announcements on Twitter and the #amp-wp channel on AMP Slack, linking to release post or GitHub release.
