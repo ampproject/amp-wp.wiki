@@ -380,7 +380,6 @@ Contributors who want to make a new release, follow these steps:
 1. For new major releases, create a release branch from the tag. Patch versions are made from the release branch.
 1. Bump version in release branch. After major release (e.g. `1.2.0`), bump to `1.3.0-alpha` on `develop`; after minor release (e.g. `1.2.1`) bump version to `1.2.2-alpha` on the release branch.
 1. For minor releases, bump `Stable tag` in the `readme.txt`/`readme.md` in `develop`. Cherry-pick other changes as necessary.
-1. Merge release tag into `master`.
 1. Close the ZenHub release.
 1. Publish release blog post (if applicable), including link to GitHub release.
 1. Make announcements on Twitter and the #amp-wp channel on AMP Slack, linking to release post or GitHub release.
