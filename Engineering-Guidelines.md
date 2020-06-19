@@ -27,6 +27,13 @@ git clone git@github.com:ampproject/amp-wp.git amp
 cd amp
 ```
 
+If you'd like to checkout the most recent stable release tag instead of `develop`, you can do this:
+
+```diff
+git fetch --tags
+git checkout $(git tag --sort=-v:refname | grep -v '-' | head -n 1)
+```
+
 After that, run a script to set up the local environment. It will automatically verify whether Docker, Composer and Node.js are configured properly and start the local WordPress instance. You may need to run this script multiple times if prompted.
 
 ```bash
