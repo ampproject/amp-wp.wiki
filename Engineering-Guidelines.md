@@ -29,7 +29,7 @@ cd amp
 
 If you'd like to checkout the most recent stable release tag instead of `develop`, you can do this:
 
-```diff
+```bash
 git fetch --tags
 git checkout $(git tag --sort=-v:refname | grep -v '-' | head -n 1)
 ```
