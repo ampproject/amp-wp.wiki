@@ -321,14 +321,6 @@ Use these icons to categorize changelog line items, as done by AMP core:
 * ♻️ Refactoring
 * 🚮 Deleting code
 
-For ZenHub, use [JS snippet](https://gist.github.com/westonruter/f611e17a8b6848b8abf08ca43c2d6fe8) to extract issues and PRs from a release report.
-
-Considering the output from the above has been written out to `raw-release.txt` and the changelog has been drafted in `changelog.md`, you can verify that all issues and PRs have been accounted for via:
-
-```bash
-command diff <( ack -o '#\d+' raw-release.txt | sort | uniq ) <( ack -o '#\d+' changelog.md | sort | uniq )
-```
-
 ## Creating a prerelease
 
 1. Create changelog draft on [Wiki page](https://github.com/ampproject/amp-wp/wiki/Release-Changelog-Draft).
