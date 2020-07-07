@@ -362,7 +362,7 @@ Contributors who want to make a new release, follow these steps:
     * Make sure there are no duplicate entries by selecting the changelog contents and doing: `pbpaste | ack '(?<=/)\d+' -o | sort | uniq -c`.
     * Make sure the issues in the changelog match the issues in the milestone.
 1. Check out the branch intended for release (`develop` for major, `x.y` for minor) and pull latest commits.
-1. Do `npm install && composer selfupdate && composer install`.
+1. Do `npm install && composer selfupdate && composer install --no-interaction`.
 1. Bump plugin versions in `amp.php` (×2: the metadata block in the header and also the `AMP__VERSION` constant). Verify via `npx grunt shell:verify_matching_versions`. Ensure patch version number is supplied for major releases, so `1.2-RC1` should bump to `1.2.0`. Commit and push.
 1. Ensure "Tested Up To" is updated to current WordPress version.
 1. Do `npm run build:prod` and install the `amp.zip` onto a normal WordPress install running a stable release build; do smoke test to ensure it works.
