@@ -12,15 +12,15 @@ If at any time you switch your active theme to be the same as the them you had s
 
 When serving an AMP page with a Reader theme, all of the standard WordPress theme hooks are used to extend the templates. So if you want to add something to the footer, use the `wp_footer` action instead of `amp_post_template_footer`. Actions prefixed with `amp_post_template_*` are limited to the legacy Reader theme templates. If you want to know which version to use, you can check if `current_theme_supports('amp')` which will return true if serving an AMP page without the legacy theme.  
 
-#### Customizer
+#### AMP Customizer
 
 When a Reader theme is selected, there will then be two versions of the Customizer available: the default Customizer for the active theme, and an Customizer for the AMP Reader theme. The AMP Customizer can be accessed via the Customize link in the admin bar on an AMP page or via the admin menu or the AMP settings screen. The fact the Customizer is currently editing the AMP version of the site is clearly displayed, along with a link to switch to the non-AMP main Customizer. The AMP Customizer opens with the “Tablet” device being selected for preview by default; this viewport corresponds to the screen size of modern smartphones and it doesn't make sense to default to preview the Desktop viewport size since the vast majority of visitors to AMP pages will be on mobile devices when Reader mode (or Transitional mode) is enabled.     
  
  In the AMP Customizer, you can assign the same nav menus used in your active theme to nav menu locations used in the Reader theme. As of https://github.com/ampproject/amp-wp/issues/5039 there will also be the ability to copy the theme modifications from the active theme over to the Reader theme so you can preview and tweak how the logo, background color, header, and other settings look in the Reader theme prior to publishing. Any Customizer control for general site options (like the Site Title) include a notification indicating they also apply to the non-AMP version of the site. The Additional CSS section of the Customizer allows you to tweak the styles of the Reader theme separately from the Additional CSS modifying the styles of the active theme. Note that widgets are not supported on AMP pages with a Reader them, so the Widgets panel of the AMP Customizer is removed. The Homepage Settings section is also removed since it exclusively contains global site options that are not specific to the Reader theme. The Themes panel is also removed in the AMP Customizer; switching Reader themes currently must be done from the AMP settings screen.
  
 When the Legacy Reader theme is selected, there is only a single version Customizer is available; the AMP panel in the Customizer remains for making changes to the appearance of the legacy post templates.  
- 
- TODO: Screenshots   
+
+TODO: Screenshots   
 
 #### Loading
 
@@ -48,7 +48,17 @@ add_filter( 'amp_reader_themes', function ( $reader_themes ) {
 
 ----
 
-For more, see https://github.com/ampproject/amp-wp/issues/2044, https://github.com/ampproject/amp-wp/issues/4560, https://github.com/ampproject/amp-wp/issues/4476, https://github.com/ampproject/amp-wp/issues/4708m https://github.com/ampproject/amp-wp/issues/4478, https://github.com/ampproject/amp-wp/issues/4708, https://github.com/ampproject/amp-wp/issues/4475, https://github.com/ampproject/amp-wp/issues/4475, https://github.com/ampproject/amp-wp/pull/4984.
+For more, see https://github.com/ampproject/amp-wp/issues/2044, https://github.com/ampproject/amp-wp/issues/4560, https://github.com/ampproject/amp-wp/issues/4476, https://github.com/ampproject/amp-wp/issues/4708m https://github.com/ampproject/amp-wp/issues/4478, https://github.com/ampproject/amp-wp/issues/4708, https://github.com/ampproject/amp-wp/issues/4475, https://github.com/ampproject/amp-wp/issues/4475, https://github.com/ampproject/amp-wp/pull/4984, https://github.com/ampproject/amp-wp/issues/4784, https://github.com/ampproject/amp-wp/pull/5037.
+
+### Onboarding Wizard
+
+Upon activating the AMP plugin, a banner is displayed on the plugins screen prompting the user to go through an onboarding wizard that guides the user through how to configure the plugin. Users are asked whether they have technical experience, and then what template mode is likely best for the user considering their experience and the active theme. When selecting Reader mode, a collection of themes are then presented for serving AMP pages (by default all the core themes). The selected theme will be installed if it is not already installed; if it cannot be installed, the theme will not be selectable and a message will indicate it must be installed separately. A summary screen then confirms to the user how the plugin is configured, and if in Transitional or Reader mode, they can decide whether or not they want to redirect mobile visitors to the AMP version if available. Lastly, on the final screen the AMP version of the site is presented in an `iframe` with links for them to browse around the site or enter the Customizer to make changes to the design. https://github.com/ampproject/amp-wp/issues/1288, https://github.com/ampproject/amp-wp/issues/4699, https://github.com/ampproject/amp-wp/issues/4700, https://github.com/ampproject/amp-wp/pull/4765, https://github.com/ampproject/amp-wp/issues/4702, https://github.com/ampproject/amp-wp/pull/4800, https://github.com/ampproject/amp-wp/issues/4703, https://github.com/ampproject/amp-wp/pull/4909, https://github.com/ampproject/amp-wp/issues/4709, https://github.com/ampproject/amp-wp/issues/4710, https://github.com/ampproject/amp-wp/issues/4990, https://github.com/ampproject/amp-wp/issues/4705, https://github.com/ampproject/amp-wp/pull/4833, https://github.com/ampproject/amp-wp/issues/4706, https://github.com/ampproject/amp-wp/pull/4900, https://github.com/ampproject/amp-wp/issues/4707, https://github.com/ampproject/amp-wp/pull/4954, https://github.com/ampproject/amp-wp/issues/4718, https://github.com/ampproject/amp-wp/pull/4741, https://github.com/ampproject/amp-wp/issues/4801, https://github.com/ampproject/amp-wp/pull/4945, https://github.com/ampproject/amp-wp/issues/4811, https://github.com/ampproject/amp-wp/pull/4837, 
+
+### Settings Screen
+
+In conjunction with the work on the onboarding wizard, the AMP Settings screen has been completely rewritten to reuse the same React components which are also used in the wizard. This greatly improves the presentation of the settings and the user experience for making changes.  
+
+https://github.com/ampproject/amp-wp/issues/4704, https://github.com/ampproject/amp-wp/pull/4998,
 
 ### Mobile Redirection
 
@@ -111,6 +121,7 @@ See https://github.com/ampproject/amp-wp/issues/2673, https://github.com/ampproj
 * Validation status icons now use Dashicons rather than emoji and colorized versions of the AMP logo; the use of the logo was especially problematic for accessibility purposes and because the green version can be confused with the Jetpack logo. https://github.com/ampproject/amp-wp/issues/3726, https://github.com/ampproject/amp-wp/pull/4382, https://github.com/ampproject/amp-wp/pull/4942
 * Theme and plugin versions are now included in determine whether a validated URL is stale.  https://github.com/ampproject/amp-wp/issues/3474, https://github.com/ampproject/amp-wp/pull/5031, https://github.com/ampproject/amp-wp/pull/4657
 * Expose fatal errors that occur while validating a URL. https://github.com/ampproject/amp-wp/issues/4580, https://github.com/ampproject/amp-wp/pull/4542
+* Suppress validation errors that may occur from fatal errors being displayed. https://github.com/ampproject/amp-wp/issues/4747, https://github.com/ampproject/amp-wp/pull/4746
 * Prevent automatically redirecting AMP pages with kept invalid markup to the non-AMP version when the authenticated user has Developer Tools enabled. https://github.com/ampproject/amp-wp/issues/4626, https://github.com/ampproject/amp-wp/pull/4796
 * Prevent other plugins from erroneously adding row actions and metaboxes to validation screens. https://github.com/ampproject/amp-wp/issues/4448, https://github.com/ampproject/amp-wp/pull/4534 
 
@@ -139,14 +150,6 @@ TODO: SCREENSHOT
 
 See https://github.com/ampproject/amp-wp/issues/4477, https://github.com/ampproject/amp-wp/issues/3474, https://github.com/ampproject/amp-wp/pull/4657
 
-### Onboarding Wizard
-
-* Upon activating the AMP plugin, a banner is displayed on the plugins screen prompting the user to go through an onboarding wizard that guides the user through how to configure the plugin. Users are asked whether they have technical experience, and then what template mode is likely best for the user considering their experience and the active theme. When selecting Reader mode, a collection of themes are then presented for serving AMP pages. A summary screen then confirms to the user how the plugin is configured, and if in Transitional or Reader mode, they can decide whether or not they want to redirect mobile visitors to the AMP version if available. Lastly, on the final screen the AMP version of the site is presented in an iframe with links for them to browser around the site or enter the Customizer to make changes to the design. https://github.com/ampproject/amp-wp/issues/1288
-
-### Settings Screen
-
-*
-
 ### Template Availability 
 
 * Discontinue referring to the `amp` theme support `supported_templates` arg (and `amp_supportable_templates` filter) to force AMP to be enabled for `all` templates or for select templates. This flag is largely obsolete, as its only purpose now is to figure the initial behavior of the plugin once activated in that it can specify that all templates should have AMP enabled or rather a certain subset of templates should be supported. Once activated, the user can now override the enabled templates based on the site's needs. https://github.com/ampproject/amp-wp/issues/2724, https://github.com/ampproject/amp-wp/pull/5010
@@ -160,14 +163,17 @@ See https://github.com/ampproject/amp-wp/issues/4477, https://github.com/ampproj
 
 * Implement transformer in Optimizer to ensure that `media`, `sizes`, and `heights` attributes do not block server-side rendering (SSR). https://github.com/ampproject/amp-wp/issues/4213, https://github.com/ampproject/amp-wp/issues/4214, https://github.com/ampproject/amp-wp/issues/4439, https://github.com/ampproject/amp-wp/pull/4482
 * Add documentation for Optimizer. https://github.com/ampproject/amp-wp/issues/4216, https://github.com/ampproject/amp-wp/pull/4613
+* Fix failing Optimizer spec tests with ID generation. https://github.com/ampproject/amp-wp/issues/4798, https://github.com/ampproject/amp-wp/pull/4799
 
 ### Embeds
 
+* Use `amp-embedly-card` instead of `amp-iframe` for TikTok. https://github.com/ampproject/amp-wp/issues/4633, https://github.com/ampproject/amp-wp/pull/4682
 * Defer sanitizing core widgets until post-processing to ensure compatibility with `the_widget()`. This eliminates AMP-specific subclasses of a select number of core widgets. https://github.com/ampproject/amp-wp/issues/4492, https://github.com/ampproject/amp-wp/pull/4515
 
 ### Editor
 
 * Removed the notice about AMP not being available when editing a post if the user does not have the capability to enable AMP for the post. When shown to admins, notice is shown as info rather than warning. https://github.com/ampproject/amp-wp/issues/1864, https://github.com/ampproject/amp-wp/issues/4593, https://github.com/ampproject/amp-wp/pull/5010
+* Fix “Enable AMP” toggle doesn't work when custom fields advanced panel is enabled. https://github.com/ampproject/amp-wp/issues/4659, https://github.com/ampproject/amp-wp/pull/4689
 
 ### Site Health
 
@@ -186,15 +192,24 @@ See https://github.com/ampproject/amp-wp/issues/4477, https://github.com/ampproj
 ### CSS
 
 * Fix parsing of class names like `w-1/3` as used in selectors like `.w-1\/3`, such as those used in TailwindCSS. https://github.com/ampproject/amp-wp/issues/4609, https://github.com/ampproject/amp-wp/pull/4610
+* Prevent sanitization of Customizer preview styles, eliminating the use of `allow_dirty_styles` and `allow_dirty_scripts` in favor of marking Customizer assets with `data-ampdevmode`. https://github.com/ampproject/amp-wp/pull/4977, https://github.com/ampproject/amp-wp/issues/4804
 
 ### AMP Spec
 
 * Update allowed tags/attributes from spec in amphtml 2004142326360. https://github.com/ampproject/amp-wp/pull/4548
 
+### Misc Bugfixes
+
+
 ### Infrastructure and Testing
 
 * Renamed `phpcs.xml` to `.phpcs.xml.dist` and `phpunit.xml` to `phpunit.xml.dist`. https://github.com/ampproject/amp-wp/issues/1324, https://github.com/ampproject/amp-wp/pull/4844
 * Update PHPStan levels. https://github.com/ampproject/amp-wp/issues/4377, https://github.com/ampproject/amp-wp/pull/4732, https://github.com/ampproject/amp-wp/issues/4380, https://github.com/ampproject/amp-wp/pull/4685
+* Update PHPStan. https://github.com/ampproject/amp-wp/issues/4745, https://github.com/ampproject/amp-wp/pull/4738
+
+### Dependencies
+
+* Keep JS and PHP dependencies up-to-date via Renovate. https://github.com/ampproject/amp-wp/issues/4658, https://github.com/ampproject/amp-wp/pull/4660
 
 ### Architecture
 
