@@ -4,7 +4,33 @@ This is the first beta release for v1.6, a major release. For the full list of c
 
 ### Reader Themes
 
-Reader mode now allows for any AMP-compatible theme to be used to serve AMP pages, rather than just the legacy post templates. This allows for long-requested features including nav menus, logos, and template design variations. It also makes it possible to serve all URLs of a Reader-mode site in AMP, as opposed to just singular posts. The old Reader mode AMP post templates are still available as a "Legacy" theme which is not going away, but it remains limited to serving AMP for singular posts. By default any of the core themes may be selected for Reader mode (except for the non-responsive Twenty Ten). The plugin will likely add more [AMP-compatible ecosystem themes](https://amp-wp.org/ecosystem/themes/) to the default list in the future, but if you'd like to include a custom theme to the list there is a filter to do so, for example:
+Reader mode now allows for any AMP-compatible theme to be used to serve AMP pages, rather than just the legacy post templates. This allows for long-requested features including nav menus, logos, commenting, and template design variations. It also makes it possible to serve all URLs of a Reader-mode site in AMP, as opposed to just singular posts. The old Reader mode AMP post templates are still available as a "Legacy" theme which is not going away, but it remains limited to serving AMP for singular posts. 
+
+To recap the modes: in Standard mode, there is one theme and one version of the site; Standard mode is AMP-first, where there are no AMP-specific URLs as AMP is canonical. In Transitional mode, there is still one theme but there are two versions of the site, where each canonical non-AMP URL may have a separate paired AMP version. Reader mode takes this a step further: the site has two themes, and the active theme is used for canonical non-AMP URLs and the Reader theme is used for AMP URLs. The Standard mode is still the recommended mode since it means desktop and mobile visitors both get the speed benefits of AMP and there is less to maintain with only one version/theme on the site. Reader mode is a good choice when the active theme is not AMP-compatible and thus not suitable for Standard or Transitional.
+
+If at any time you switch your active theme to be the same as the them you had selected for Reader mode, then you will automatically be switched from Reader mode to Transitional mode since the site now will behave as if Transitional mode was selected (since Reader mode involves two separate themes being used). The paired browsing feature of the plugin remains limited to sites in Transitional mode, as it doesn't make much sense to see the AMP and non-AMP versions side-by-side if two different themes are being used.   
+
+When serving an AMP page with a Reader theme, all of the standard WordPress theme hooks are used to extend the templates. So if you want to add something to the footer, use the `wp_footer` action instead of `amp_post_template_footer`. Actions prefixed with `amp_post_template_*` are limited to the legacy Reader theme templates. If you want to know which version to use, you can check if `current_theme_supports('amp')` which will return true if serving an AMP page without the legacy theme.  
+
+#### Customizer
+
+When a Reader theme is selected, there will then be two versions of the Customizer available: the default Customizer for the active theme, and an Customizer for the AMP Reader theme. The AMP Customizer can be accessed via the Customize link in the admin bar on an AMP page or via the admin menu or the AMP settings screen. The fact the Customizer is currently editing the AMP version of the site is clearly displayed, along with a link to switch to the non-AMP main Customizer. The AMP Customizer opens with the “Tablet” device being selected for preview by default; this viewport corresponds to the screen size of modern smartphones and it doesn't make sense to default to preview the Desktop viewport size since the vast majority of visitors to AMP pages will be on mobile devices when Reader mode (or Transitional mode) is enabled.     
+ 
+ In the AMP Customizer, you can assign the same nav menus used in your active theme to nav menu locations used in the Reader theme. As of https://github.com/ampproject/amp-wp/issues/5039 there will also be the ability to copy the theme modifications from the active theme over to the Reader theme so you can preview and tweak how the logo, background color, header, and other settings look in the Reader theme prior to publishing. Any Customizer control for general site options (like the Site Title) include a notification indicating they also apply to the non-AMP version of the site. The Additional CSS section of the Customizer allows you to tweak the styles of the Reader theme separately from the Additional CSS modifying the styles of the active theme. Note that widgets are not supported on AMP pages with a Reader them, so the Widgets panel of the AMP Customizer is removed. The Homepage Settings section is also removed since it exclusively contains global site options that are not specific to the Reader theme. The Themes panel is also removed in the AMP Customizer; switching Reader themes currently must be done from the AMP settings screen.
+ 
+When the Legacy Reader theme is selected, there is only a single version Customizer is available; the AMP panel in the Customizer remains for making changes to the appearance of the legacy post templates.  
+ 
+ TODO: Screenshots   
+
+#### Loading
+
+When a Reader theme is selected, a request for an AMP page will cause the Reader theme to be loaded _instead_ of the active theme. This is using the same logic the Customizer uses to switch themes during preview. An important implication of this is that if you have custom post types, taxonomies, blocks, or shortcodes—these must be registered in plugins instead of your theme in order for them to be available on AMP pages. It is already a best practice to do such registration in plugins, but WordPress does not enforce it. The plugin will soon also provide a theme scanning capability which will detect whether the active theme is doing any such registrations in order to warn you before activating a Reader theme (see https://github.com/ampproject/amp-wp/issues/4795).
+
+Loading a Reader theme on an AMP request happens at the `plugins_loaded` action priority 9. It is loaded this early to ensure the Reader theme can be accessed in the Customizer and that all of the theme's functionality can be initialized properly. If you customize the query param used for AMP URLs to be different from the default of `amp` (the `amp_query_var` filter) then you must do this in a plugin _before_ this `plugins_loaded` action occurs. Otherwise, you will not be able to select a Reader theme other than Legacy. Reader themes require the use of a URL query param (e.g. `?amp=1`) as opposed to an endpoint (e.g. `/amp/`), though we intend to improve the customization of this in the future (see https://github.com/ampproject/amp-wp/issues/2204).
+
+#### Adding Reader Themes
+
+By default any of the core themes may be selected for Reader mode (except for the non-responsive Twenty Ten). The plugin will likely add more [AMP-compatible ecosystem themes](https://amp-wp.org/ecosystem/themes/) to the default list in the future, but if you'd like to include a custom theme to the list there is a filter to do so, for example:
 
 ```php
 add_filter( 'amp_reader_themes', function ( $reader_themes ) {
@@ -14,18 +40,46 @@ add_filter( 'amp_reader_themes', function ( $reader_themes ) {
 		'preview_url' => 'https://wp-themes.com/neve',
 		'screenshot_url' => 'https://i0.wp.com/themes.svn.wordpress.org/neve/2.7.5/screenshot.png?w=1144&strip=all',
 		'homepage' => 'https://themeisle.com/themes/neve/',
-		'description' => 'Neve is a super fast, easily customizable, multi-purpose theme.',
+		'description' => 'This is a non-core theme.',
 	];
 	return $reader_themes;
 } );
+```
 
-``` 
+----
 
-To recap the modes: In Standard mode, there is one theme and one version of the site; Standard mode is AMP-first, where there are no AMP-specific URLs as AMP is canonical. In Transitional mode, there is still one theme but there are two versions of the site, where each canonical non-AMP URL may have a separate paired AMP version. Reader mode takes this a step further: the site has two themes, and the active theme is used for canonical non-AMP URLs and the Reader theme is used for AMP URLs. The Standard mode is still the recommended mode since it means desktop and mobile visitors both get the speed benefits of AMP and there is less to maintain with only one version/theme on the site. Reader mode is a good choice when the active theme is not AMP-compatible and thus not suitable for Standard or Transitional. 
+For more, see https://github.com/ampproject/amp-wp/issues/2044, https://github.com/ampproject/amp-wp/issues/4560, https://github.com/ampproject/amp-wp/issues/4476, https://github.com/ampproject/amp-wp/issues/4708m https://github.com/ampproject/amp-wp/issues/4478, https://github.com/ampproject/amp-wp/issues/4708, https://github.com/ampproject/amp-wp/issues/4475, https://github.com/ampproject/amp-wp/issues/4475, https://github.com/ampproject/amp-wp/pull/4984.
 
 ### Mobile Redirection
 
 *
+
+* Removed the Exit Reader Mode link.
+
+### Developer Tools Toggle
+
+Developer Tools are now limited to being available to administrators by default. This means that when a user with an author role edits a post, they will no longer be presented with AMP validation error notices and there will not be additional latency while the loopback request is performed to obtain the validation results. They will also no longer see the "Validated URLs" or "Error Index" admin menu items. They will also no longer be told of the AMP validation status in the admin bar when viewing an AMP In contrast, Developer Tools are now _available_ in Reader mode whereas before they were disabled. The feedback we have received is that most users do not wish to see the validation error notices because they don't have the desire or capability to fix the issues. Administrators, in contrast, are able to deactivate plugins which are causing validation errors or upload new plugins which fix the AMP incompatibilities. Administrators who do not wish to see validation errors can also turn off Developer Tools in their user profile. (When Developer Tools are turned off, we will soon still perform validation in the background and alert administrators even who have Developer Tools turned off via Site Health, per https://github.com/ampproject/amp-wp/issues/1756.)
+
+Developer Tools are made available to users who have the new `amp_validate` meta capability which maps to `manage_options` by default. If a site needs to grant access to users with the editor role, for example, this can be done with a `map_meta_cap` filter like so:
+
+```php
+add_filter(
+	'map_meta_cap',
+	function ( $caps, $cap, $user_id ) {
+		if ( 'amp_validate' === $cap && user_can( $user_id, 'edit_others_posts' ) ) {
+			$position = array_search( $cap, $caps, true );
+			if ( false !== $position ) {
+				$caps[ $position ] = 'edit_others_posts';
+			}
+		}
+		return $caps;
+	},
+	10,
+	3
+);
+```   
+
+See https://github.com/ampproject/amp-wp/issues/2673, https://github.com/ampproject/amp-wp/issues/4480, https://github.com/ampproject/amp-wp/pull/4955
 
 ### Plugin Suppression
 
@@ -44,6 +98,7 @@ To recap the modes: In Standard mode, there is one theme and one version of the 
 * Discontinue referring to the `amp` theme support `supported_templates` arg (and `amp_supportable_templates` filter) to force AMP to be enabled for `all` templates or for select templates. This flag is largely obsolete, as its only purpose now is to figure the initial behavior of the plugin once activated in that it can specify that all templates should have AMP enabled or rather a certain subset of templates should be supported. Once activated, the user can now override the enabled templates based on the site's needs. https://github.com/ampproject/amp-wp/issues/2724, https://github.com/ampproject/amp-wp/pull/5010
 * Similarly to the supported templates and `amp` theme support, post types now no longer depend on `amp` post type support to be added to be served as AMP. The post type support's sole purpose is just to ensure AMP is enabled by default for a post type. After plugin activation, regardless of whether `amp` support has been registered for a post type programmatically, the user can decide which post types should be enabled for AMP. https://github.com/ampproject/amp-wp/pull/5010
 * When theme declares `amp` theme support, default to `paired` being `true` meaning that the theme works in Transitional mode or for templates to have AMP turned off. This is practically how almost any theme has to be written, and thus the `paired` flag is largely meaningless. Supplying `paired` as `false` is an indication the theme prefers Standard mode, but with Bento AMP this will become less relevant. https://github.com/ampproject/amp-wp/issues/2724, https://github.com/ampproject/amp-wp/pull/5010 
+* To go along with `is_amp_endpoint()` there is also an `is_amp_available()` function which can be used to determine whether there is an AMP version available for the current (non-AMP) page.
 
 ### Optimizer
 
@@ -77,9 +132,18 @@ To recap the modes: In Standard mode, there is one theme and one version of the 
 
 * 
 
+### Miscelaneous 
+
+
+
 ### Infrastructure and Testing
 
 * Renamed `phpcs.xml` to `.phpcs.xml.dist` and `phpunit.xml` to `phpunit.xml.dist`. https://github.com/ampproject/amp-wp/issues/1324, https://github.com/ampproject/amp-wp/pull/4844
+
+#### Removed
+
+* The `AMP_CUSTOMIZER_QUERY_VAR` constant.
+* The `active_callback` argument to `amp` theme support.
 
 ## Props
 
