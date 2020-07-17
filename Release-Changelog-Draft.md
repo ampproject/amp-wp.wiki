@@ -56,7 +56,9 @@ For more, see https://github.com/ampproject/amp-wp/issues/2044, https://github.c
 
 * Removed the Exit Reader Mode link.
 
-### Developer Tools Toggle
+### Developer Tools
+
+#### Toggle
 
 Developer Tools are now limited to being available to administrators by default. This means that when a user with an author role edits a post, they will no longer be presented with AMP validation error notices and there will not be additional latency while the loopback request is performed to obtain the validation results. They will also no longer see the "Validated URLs" or "Error Index" admin menu items. They will also no longer be told of the AMP validation status in the admin bar when viewing an AMP In contrast, Developer Tools are now _available_ in Reader mode whereas before they were disabled. The feedback we have received is that most users do not wish to see the validation error notices because they don't have the desire or capability to fix the issues. Administrators, in contrast, are able to deactivate plugins which are causing validation errors or upload new plugins which fix the AMP incompatibilities. Administrators who do not wish to see validation errors can also turn off Developer Tools in their user profile. (When Developer Tools are turned off, we will soon still perform validation in the background and alert administrators even who have Developer Tools turned off via Site Health, per https://github.com/ampproject/amp-wp/issues/1756.)
 
@@ -81,9 +83,37 @@ add_filter(
 
 See https://github.com/ampproject/amp-wp/issues/2673, https://github.com/ampproject/amp-wp/issues/4480, https://github.com/ampproject/amp-wp/pull/4955
 
+#### Validation Screens
+
+* Changing the status of a single validation error no longer causes all other validation errors to be marked as reviewed (i.e. removal of the orange unmoderated styling). A new “Reviewed” column is added to the validated URL screen next to the “Status” column so that the status (removed vs kept) can be manipulated independently from whether a validation error has been reviewed. https://github.com/ampproject/amp-wp/issues/3725, https://github.com/ampproject/amp-wp/pull/4382
+* Validation status icons now use Dashicons rather than emoji and colorized versions of the AMP logo; the use of the logo was especially problematic for accessibility purposes and because the green version can be confused with the Jetpack logo. https://github.com/ampproject/amp-wp/issues/3726, https://github.com/ampproject/amp-wp/pull/4382, https://github.com/ampproject/amp-wp/pull/4942
+* Theme and plugin versions are now included in determine whether a validated URL is stale.  https://github.com/ampproject/amp-wp/issues/3474, https://github.com/ampproject/amp-wp/pull/5031, https://github.com/ampproject/amp-wp/pull/4657 
+* Prevent other plugins from erroneously adding row actions and metaboxes to validation screens. https://github.com/ampproject/amp-wp/issues/4448, https://github.com/ampproject/amp-wp/pull/4534 
+
 ### Plugin Suppression
 
-* 
+When a plugin causes validation errors, previous possible resolutions were:
+
+1. Determine the invalid markup is OK to be removed and mark it as reviewed.
+1. Try to create a plugin shim that fixes the AMP incompatibility.
+1. Switch to a different plugin that is AMP-compatible.
+
+In some cases, however, none of these may be good options. A specific plugin may be adding essential functionality which needs to be fully functional on non-AMP pages. Simply marking validation errors for invalid markup as being OK to remove still means that markup is causing validation errors even though reviewed errors are no longer being flagged in the admin bar. Also, many plugins do not have graceful fallbacks for when JavaScript is turned off, so removing the invalid markup may result in a broken page. 
+
+To help with this scenario, the AMP plugin now includes "Plugin Suppression" functionality. When validation errors are caused by plugins, a new section will appear on the AMP settings screen for Plugin Suppression which will list out all of the plugins that are currently known to be causing validation errors. In the plugins table, each row includes the plugin name, author, and description with a summary of the validation errors the plugin is causing. Each row also includes a dropdown with allow you to mark the plugin either as “Active” or “Suppressed”. 
+
+When a plugin is suppressed, as soon as it is determined an AMP page is being served, plugins are suppressed by:
+
+* Unhooking filters and actions whose callbacks are defined in the plugin (including hooking into `wp_enqueue_scripts`). 
+* Overriding shortcodes with plugin-defined callbacks to just `__return_empty_string`.
+* Overriding widgets with plugin-defined callbacks to just `__return_null`. In addition to this, the display is also blocked with the `widget_display_callback` filter to ensure widgets rendered with `the_widget()` are accounted for.
+* Overriding dynamic blocks with plugin-defined callbacks to just `__return_empty_string` and to also nullify the frontend `style` and `script`.
+
+When a plugin is suppressed, the plugin table will indicate when the plugin was suppressed and who suppressed it. When the plugin has been updated since the time it was suppressed, this is also indicated, giving you a chance to see if the plugin changelog may have indicate the AMP incompatibility has been fixed or else that you can re-check the plugin for AMP incompatibilities.   
+
+TODO: SCREENSHOT 
+
+See https://github.com/ampproject/amp-wp/issues/4477, https://github.com/ampproject/amp-wp/issues/3474, https://github.com/ampproject/amp-wp/pull/4657
 
 ### Onboarding Wizard
 
@@ -102,7 +132,8 @@ See https://github.com/ampproject/amp-wp/issues/2673, https://github.com/ampproj
 
 ### Optimizer
 
-* 
+* Implement transformer in Optimizer to ensure that `media`, `sizes`, and `heights` attributes do not block server-side rendering (SSR). https://github.com/ampproject/amp-wp/issues/4213, https://github.com/ampproject/amp-wp/issues/4214, https://github.com/ampproject/amp-wp/issues/4439, https://github.com/ampproject/amp-wp/pull/4482
+* Add documentation for Optimizer. https://github.com/ampproject/amp-wp/issues/4216, https://github.com/ampproject/amp-wp/pull/4613
 
 ### Embeds
 
@@ -120,9 +151,11 @@ See https://github.com/ampproject/amp-wp/issues/2673, https://github.com/ampproj
 
 * 
 
-### Validation
+### Sanitization and Conversion
 
-* 
+* Discontinue removing `sizes` attribute when converting `img` to `amp-img`. https://github.com/ampproject/amp-wp/issues/4606, https://github.com/ampproject/amp-wp/pull/4548, https://github.com/ampproject/amp-wp/pull/4622
+* Ensure that multiple `denylist` patterns apply to CDATA. https://github.com/ampproject/amp-wp/issues/4319, https://github.com/ampproject/amp-wp/pull/4548
+* Catch validation errors for implicit layout missing width and height. https://github.com/ampproject/amp-wp/issues/4465, https://github.com/ampproject/amp-wp/pull/4541
 
 ### CSS
 
@@ -130,15 +163,16 @@ See https://github.com/ampproject/amp-wp/issues/2673, https://github.com/ampproj
 
 ### AMP Spec
 
-* 
-
-### Miscelaneous 
-
-
+* Update allowed tags/attributes from spec in amphtml 2004142326360. https://github.com/ampproject/amp-wp/pull/4548
 
 ### Infrastructure and Testing
 
 * Renamed `phpcs.xml` to `.phpcs.xml.dist` and `phpunit.xml` to `phpunit.xml.dist`. https://github.com/ampproject/amp-wp/issues/1324, https://github.com/ampproject/amp-wp/pull/4844
+* Update PHPStan levels. https://github.com/ampproject/amp-wp/issues/4377, https://github.com/ampproject/amp-wp/pull/4732, https://github.com/ampproject/amp-wp/issues/4380, https://github.com/ampproject/amp-wp/pull/4685 
+
+### Documentation
+
+* Move contributing docs to wiki. https://github.com/ampproject/amp-wp/issues/4473, https://github.com/ampproject/amp-wp/pull/4581
 
 #### Removed
 
