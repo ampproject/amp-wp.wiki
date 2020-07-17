@@ -52,9 +52,31 @@ For more, see https://github.com/ampproject/amp-wp/issues/2044, https://github.c
 
 ### Mobile Redirection
 
-*
+AMP is a web component framework for making user-first websites, regardless of the device type. Originally AMP stood for “Accelerated Mobile Pages” but no longer. Ideally a website can be built AMP-first in the plugin's Standard mode so that desktop and mobile visitors get the same performance and user experience benefits of AMP, while also reducing the developer burden to maintain two separate versions of a site, as AMP pages can be fully styled using responsive design techniques. Nevertheless, AMP remains a popular solution to create the mobile version of a site, harkening back to the days before responsive web design when “m-dot” sites with adaptive design were standard. This being the case, common plugin feedback was for there to be a way to redirect mobile visitors from the canonical version to the non-AMP version of a page automatically. This is now available as an optional feature in the AMP plugin.
 
-* Removed the Exit Reader Mode link.
+On the plugin settings screen, there is new toggle for mobile redirection. This is only available when a site is in Transitional or Reader modes (paired AMP modes) since in Standard mode there is no separate AMP version to redirect to. When on the AMP version, a new “Exit mobile version” link appears in the footer of the page. The link text of which can be filtered via `amp_mobile_version_switcher_link_text` and the default GitHub-inspired gray styling can be turned of via `add_filter( 'amp_mobile_version_switcher_styles_used', '__return_false' )`. The link takes the user to the same URL but with `?amp` replaced with `?noamp=mobile`. This query parameter prevents redirection back to the AMP version and it suspends automatic redirection for the remainder of the browsing session. To return to the AMP version, a similarly-styled link in footer of the non-AMP version of the page is added for mobile visitors. The old “Exit Reader Mode” link which previously appeared in the header of the legacy Reader mode templates has been eliminated in favor of this new footer link. 
+
+When mobile redirection is enabled, **AMP-to-AMP linking** is automatically enabled. This ensures that navigating around the AMP version of the site will not result in the user constantly having to wait for a redirect from the non-AMP to the AMP version. To facilitate indicating which links should be rewritten to point to the AMP versions, an `amp_to_amp_linking_element_excluded` filter is added which allows you to opt-out of AMP-to-AMP linking on a per-link basis (whereas previously an array of all such link URLs had to be supplied via the `amp_to_amp_excluded_urls` filter). Any links which are excluded from AMP-to-AMP linking will automatically include `?noamp=mobile` added to them to prevent any possible undesirable redirection to the AMP version. See https://github.com/ampproject/amp-wp/issues/4913.
+ 
+ In addition to AMP-to-AMP linking, the non-AMP version of the page now includes a `rel=alternate` link pointing to the AMP version in addition to the existing `rel=amphtml` link.
+
+#### Client-side vs Server-side Redirection
+
+By default the AMP plugin uses JavaScript added as early as possible at the `wp_head` action on a non-AMP page to detect whether the user is on a mobile device, and if so, stop loading the page and redirect to the non-AMP version. JavaScript is used by default because it is the most compatible with the various server stacks and caching layers that a WordPress site may be running on. Nevertheless, JavaScript redirection is slower than redirecting server-side with an HTTP response from PHP. If you can ensure your page caching will vary responses by the user agent in the same way as `wp_is_mobile()` does, then you may opt-in to server-side redirection by via the PHP code: `add_filter( 'amp_mobile_client_side_redirection', '__return_false' ).`. There is also an `amp_pre_is_mobile` filter which can be used to short-circuit the server-side mobile user agent detection if it has already been determined. When server-side redirection is enabled, the `Vary: User-Agent` response header is sent. 
+
+The user agent strings used in `wp_is_mobile()` were copied into the AMP plugin in order to be used in both client-side and server-side redirection. If you want to customize the user agents used to identify mobile visitor, you may use the `amp_mobile_user_agents` filter. For example:
+
+```php
+add_filter( 'amp_mobile_user_agents', function( $user_agents ) {
+	$user_agents[] = 'Eyeglasses';
+	$user_agents[] = '/wear|watch/i';
+	return $user_agents;
+} );
+```
+
+----
+
+See https://github.com/ampproject/amp-wp/issues/4479, https://github.com/ampproject/amp-wp/pull/4796, https://github.com/ampproject/amp-wp/issues/4913, 
 
 ### Developer Tools
 
@@ -87,7 +109,8 @@ See https://github.com/ampproject/amp-wp/issues/2673, https://github.com/ampproj
 
 * Changing the status of a single validation error no longer causes all other validation errors to be marked as reviewed (i.e. removal of the orange unmoderated styling). A new “Reviewed” column is added to the validated URL screen next to the “Status” column so that the status (removed vs kept) can be manipulated independently from whether a validation error has been reviewed. https://github.com/ampproject/amp-wp/issues/3725, https://github.com/ampproject/amp-wp/pull/4382
 * Validation status icons now use Dashicons rather than emoji and colorized versions of the AMP logo; the use of the logo was especially problematic for accessibility purposes and because the green version can be confused with the Jetpack logo. https://github.com/ampproject/amp-wp/issues/3726, https://github.com/ampproject/amp-wp/pull/4382, https://github.com/ampproject/amp-wp/pull/4942
-* Theme and plugin versions are now included in determine whether a validated URL is stale.  https://github.com/ampproject/amp-wp/issues/3474, https://github.com/ampproject/amp-wp/pull/5031, https://github.com/ampproject/amp-wp/pull/4657 
+* Theme and plugin versions are now included in determine whether a validated URL is stale.  https://github.com/ampproject/amp-wp/issues/3474, https://github.com/ampproject/amp-wp/pull/5031, https://github.com/ampproject/amp-wp/pull/4657
+* Prevent automatically redirecting AMP pages with kept invalid markup to the non-AMP version when the authenticated user has Developer Tools enabled. https://github.com/ampproject/amp-wp/issues/4626, https://github.com/ampproject/amp-wp/pull/4796
 * Prevent other plugins from erroneously adding row actions and metaboxes to validation screens. https://github.com/ampproject/amp-wp/issues/4448, https://github.com/ampproject/amp-wp/pull/4534 
 
 ### Plugin Suppression
@@ -128,7 +151,8 @@ See https://github.com/ampproject/amp-wp/issues/4477, https://github.com/ampproj
 * Discontinue referring to the `amp` theme support `supported_templates` arg (and `amp_supportable_templates` filter) to force AMP to be enabled for `all` templates or for select templates. This flag is largely obsolete, as its only purpose now is to figure the initial behavior of the plugin once activated in that it can specify that all templates should have AMP enabled or rather a certain subset of templates should be supported. Once activated, the user can now override the enabled templates based on the site's needs. https://github.com/ampproject/amp-wp/issues/2724, https://github.com/ampproject/amp-wp/pull/5010
 * Similarly to the supported templates and `amp` theme support, post types now no longer depend on `amp` post type support to be added to be served as AMP. The post type support's sole purpose is just to ensure AMP is enabled by default for a post type. After plugin activation, regardless of whether `amp` support has been registered for a post type programmatically, the user can decide which post types should be enabled for AMP. https://github.com/ampproject/amp-wp/pull/5010
 * When theme declares `amp` theme support, default to `paired` being `true` meaning that the theme works in Transitional mode or for templates to have AMP turned off. This is practically how almost any theme has to be written, and thus the `paired` flag is largely meaningless. Supplying `paired` as `false` is an indication the theme prefers Standard mode, but with Bento AMP this will become less relevant. https://github.com/ampproject/amp-wp/issues/2724, https://github.com/ampproject/amp-wp/pull/5010 
-* To go along with `is_amp_endpoint()` there is also an `is_amp_available()` function which can be used to determine whether there is an AMP version available for the current (non-AMP) page.
+* To go along with `is_amp_endpoint()` there is also an `is_amp_available()` function which can be used to determine whether there is an AMP version available for the current (non-AMP) page. https://github.com/ampproject/amp-wp/issues/4619, https://github.com/ampproject/amp-wp/pull/4796
+* When a site is in Standard mode and a user has Developer Tools enabled, a “View with AMP disabled” menu item is added to the AMP admin bar menu which allows administrators to see what the URL looks like with AMP disabled, which is useful for debugging and checking theme/plugin compatibility. https://github.com/ampproject/amp-wp/pull/4796 
 
 ### Optimizer
 
