@@ -4,6 +4,31 @@ This is the first beta release for v1.6, a major release. For the full list of c
 
 ### Reader Themes
 
+Reader mode now allows for any AMP-compatible theme to be used to serve AMP pages, rather than just the legacy post templates. This allows for long-requested features including nav menus, logos, and template design variations. It also makes it possible to serve all URLs of a Reader-mode site in AMP, as opposed to just singular posts. The old Reader mode AMP post templates are still available as a "Legacy" theme which is not going away, but it remains limited to serving AMP for singular posts. By default any of the core themes may be selected for Reader mode (except for the non-responsive Twenty Ten). The plugin will likely add more [AMP-compatible ecosystem themes](https://amp-wp.org/ecosystem/themes/) to the default list in the future, but if you'd like to include a custom theme to the list there is a filter to do so, for example:
+
+```php
+add_filter( 'amp_reader_themes', function ( $reader_themes ) {
+	$reader_themes[] = [
+		'name' => 'Neve',
+		'slug' => 'neve',
+		'preview_url' => 'https://wp-themes.com/neve',
+		'screenshot_url' => 'https://i0.wp.com/themes.svn.wordpress.org/neve/2.7.5/screenshot.png?w=1144&strip=all',
+		'homepage' => 'https://themeisle.com/themes/neve/',
+		'description' => 'Neve is a super fast, easily customizable, multi-purpose theme.',
+	];
+	return $reader_themes;
+} );
+
+``` 
+
+To recap the modes: In Standard mode, there is one theme and one version of the site; Standard mode is AMP-first, where there are no AMP-specific URLs as AMP is canonical. In Transitional mode, there is still one theme but there are two versions of the site, where each canonical non-AMP URL may have a separate paired AMP version. Reader mode takes this a step further: the site has two themes, and the active theme is used for canonical non-AMP URLs and the Reader theme is used for AMP URLs. The Standard mode is still the recommended mode since it means desktop and mobile visitors both get the speed benefits of AMP and there is less to maintain with only one version/theme on the site. Reader mode is a good choice when the active theme is not AMP-compatible and thus not suitable for Standard or Transitional. 
+
+### Mobile Redirection
+
+*
+
+### Plugin Suppression
+
 * 
 
 ### Onboarding Wizard
