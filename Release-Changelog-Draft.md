@@ -48,17 +48,17 @@ add_filter( 'amp_reader_themes', function ( $reader_themes ) {
 
 ----
 
-For more, see https://github.com/ampproject/amp-wp/issues/2044, https://github.com/ampproject/amp-wp/issues/4560, https://github.com/ampproject/amp-wp/issues/4476, https://github.com/ampproject/amp-wp/issues/4708m https://github.com/ampproject/amp-wp/issues/4478, https://github.com/ampproject/amp-wp/issues/4708, https://github.com/ampproject/amp-wp/issues/4475, https://github.com/ampproject/amp-wp/issues/4475, https://github.com/ampproject/amp-wp/pull/4984, https://github.com/ampproject/amp-wp/issues/4784, https://github.com/ampproject/amp-wp/pull/5037.
+For more, see https://github.com/ampproject/amp-wp/issues/2044, https://github.com/ampproject/amp-wp/issues/4560, https://github.com/ampproject/amp-wp/issues/4476, https://github.com/ampproject/amp-wp/issues/4708m https://github.com/ampproject/amp-wp/issues/4478, https://github.com/ampproject/amp-wp/issues/4708, https://github.com/ampproject/amp-wp/issues/4475, https://github.com/ampproject/amp-wp/issues/4475, https://github.com/ampproject/amp-wp/pull/4984, https://github.com/ampproject/amp-wp/issues/4784, https://github.com/ampproject/amp-wp/pull/5037, https://github.com/ampproject/amp-wp/pull/5019, https://github.com/ampproject/amp-wp/issues/5008, 
 
 ### Onboarding Wizard
 
-Upon activating the AMP plugin, a banner is displayed on the plugins screen prompting the user to go through an onboarding wizard that guides the user through how to configure the plugin. Users are asked whether they have technical experience, and then what template mode is likely best for the user considering their experience and the active theme. When selecting Reader mode, a collection of themes are then presented for serving AMP pages (by default all the core themes). The selected theme will be installed if it is not already installed; if it cannot be installed, the theme will not be selectable and a message will indicate it must be installed separately. A summary screen then confirms to the user how the plugin is configured, and if in Transitional or Reader mode, they can decide whether or not they want to redirect mobile visitors to the AMP version if available. Lastly, on the final screen the AMP version of the site is presented in an `iframe` with links for them to browse around the site or enter the Customizer to make changes to the design. https://github.com/ampproject/amp-wp/issues/1288, https://github.com/ampproject/amp-wp/issues/4699, https://github.com/ampproject/amp-wp/issues/4700, https://github.com/ampproject/amp-wp/pull/4765, https://github.com/ampproject/amp-wp/issues/4702, https://github.com/ampproject/amp-wp/pull/4800, https://github.com/ampproject/amp-wp/issues/4703, https://github.com/ampproject/amp-wp/pull/4909, https://github.com/ampproject/amp-wp/issues/4709, https://github.com/ampproject/amp-wp/issues/4710, https://github.com/ampproject/amp-wp/issues/4990, https://github.com/ampproject/amp-wp/issues/4705, https://github.com/ampproject/amp-wp/pull/4833, https://github.com/ampproject/amp-wp/issues/4706, https://github.com/ampproject/amp-wp/pull/4900, https://github.com/ampproject/amp-wp/issues/4707, https://github.com/ampproject/amp-wp/pull/4954, https://github.com/ampproject/amp-wp/issues/4718, https://github.com/ampproject/amp-wp/pull/4741, https://github.com/ampproject/amp-wp/issues/4801, https://github.com/ampproject/amp-wp/pull/4945, https://github.com/ampproject/amp-wp/issues/4811, https://github.com/ampproject/amp-wp/pull/4837, 
+Upon activating the AMP plugin, a banner is displayed on the plugins screen prompting the user to go through an onboarding wizard that guides the user through how to configure the plugin. After an initial welcome screen which explains what the plugin is, users are asked whether they have technical experience and then what template mode is likely best for the user considering their experience and the active theme. When selecting Reader mode, a collection of themes are then presented for serving AMP pages (by default all the core themes). The selected theme will be installed if it is not already installed; if it cannot be installed, the theme will not be selectable and a message will indicate it must be installed separately. A summary screen then confirms to the user how the plugin is configured, and if in Transitional or Reader mode, they can decide whether or not they want to redirect mobile visitors to the AMP version if available. Lastly, on the final screen the AMP version of the site is presented in an `iframe` with links for them to browse around the site or enter the Customizer to make changes to the design. https://github.com/ampproject/amp-wp/issues/1288, https://github.com/ampproject/amp-wp/issues/4699, https://github.com/ampproject/amp-wp/issues/4700, https://github.com/ampproject/amp-wp/pull/4765, https://github.com/ampproject/amp-wp/issues/4702, https://github.com/ampproject/amp-wp/pull/4800, https://github.com/ampproject/amp-wp/issues/4703, https://github.com/ampproject/amp-wp/pull/4909, https://github.com/ampproject/amp-wp/issues/4709, https://github.com/ampproject/amp-wp/issues/4710, https://github.com/ampproject/amp-wp/issues/4990, https://github.com/ampproject/amp-wp/issues/4705, https://github.com/ampproject/amp-wp/pull/4833, https://github.com/ampproject/amp-wp/issues/4706, https://github.com/ampproject/amp-wp/pull/4900, https://github.com/ampproject/amp-wp/issues/4707, https://github.com/ampproject/amp-wp/pull/4954, https://github.com/ampproject/amp-wp/issues/4718, https://github.com/ampproject/amp-wp/pull/4741, https://github.com/ampproject/amp-wp/issues/4801, https://github.com/ampproject/amp-wp/pull/4945, https://github.com/ampproject/amp-wp/issues/4811, https://github.com/ampproject/amp-wp/pull/4837, https://github.com/ampproject/amp-wp/issues/4812, https://github.com/ampproject/amp-wp/pull/4859, https://github.com/ampproject/amp-wp/issues/4827, https://github.com/ampproject/amp-wp/pull/4828, https://github.com/ampproject/amp-wp/issues/4922, https://github.com/ampproject/amp-wp/pull/4943, https://github.com/ampproject/amp-wp/issues/4961, https://github.com/ampproject/amp-wp/pull/4963, https://github.com/ampproject/amp-wp/issues/4962, https://github.com/ampproject/amp-wp/pull/4966, https://github.com/ampproject/amp-wp/issues/4971, https://github.com/ampproject/amp-wp/pull/4973, https://github.com/ampproject/amp-wp/issues/4972, https://github.com/ampproject/amp-wp/pull/4980, https://github.com/ampproject/amp-wp/issues/4974, https://github.com/ampproject/amp-wp/issues/4975
 
-### Settings Screen
+#### Settings Screen
 
 In conjunction with the work on the onboarding wizard, the AMP Settings screen has been completely rewritten to reuse the same React components which are also used in the wizard. This greatly improves the presentation of the settings and the user experience for making changes.  
 
-https://github.com/ampproject/amp-wp/issues/4704, https://github.com/ampproject/amp-wp/pull/4998,
+https://github.com/ampproject/amp-wp/issues/4704, https://github.com/ampproject/amp-wp/pull/4998, https://github.com/ampproject/amp-wp/issues/5015, https://github.com/ampproject/amp-wp/pull/5044, https://github.com/ampproject/amp-wp/issues/5046, 
 
 ### Mobile Redirection
 
@@ -117,8 +117,8 @@ See https://github.com/ampproject/amp-wp/issues/2673, https://github.com/ampproj
 
 #### Validation Screens
 
-* Changing the status of a single validation error no longer causes all other validation errors to be marked as reviewed (i.e. removal of the orange unmoderated styling). A new “Reviewed” column is added to the validated URL screen next to the “Status” column so that the status (removed vs kept) can be manipulated independently from whether a validation error has been reviewed. https://github.com/ampproject/amp-wp/issues/3725, https://github.com/ampproject/amp-wp/pull/4382
-* Validation status icons now use Dashicons rather than emoji and colorized versions of the AMP logo; the use of the logo was especially problematic for accessibility purposes and because the green version can be confused with the Jetpack logo. https://github.com/ampproject/amp-wp/issues/3726, https://github.com/ampproject/amp-wp/pull/4382, https://github.com/ampproject/amp-wp/pull/4942
+* Changing the status of a single validation error no longer causes all other validation errors to be marked as reviewed (i.e. removal of the orange unmoderated styling). A new “Reviewed” column is added to the validated URL screen next to the “Status” column so that the status (removed vs kept) can be manipulated independently from whether a validation error has been reviewed. https://github.com/ampproject/amp-wp/issues/3725, https://github.com/ampproject/amp-wp/pull/4382, https://github.com/ampproject/amp-wp/issues/4941, https://github.com/ampproject/amp-wp/pull/5000.
+* Validation status icons now use Dashicons rather than emoji and colorized versions of the AMP logo; the use of the logo was especially problematic for accessibility purposes and because the green version can be confused with the Jetpack logo. https://github.com/ampproject/amp-wp/issues/3726, https://github.com/ampproject/amp-wp/pull/4382, https://github.com/ampproject/amp-wp/issues/4940, https://github.com/ampproject/amp-wp/pull/4942.
 * Theme and plugin versions are now included in determine whether a validated URL is stale.  https://github.com/ampproject/amp-wp/issues/3474, https://github.com/ampproject/amp-wp/pull/5031, https://github.com/ampproject/amp-wp/pull/4657
 * Expose fatal errors that occur while validating a URL. https://github.com/ampproject/amp-wp/issues/4580, https://github.com/ampproject/amp-wp/pull/4542
 * Suppress validation errors that may occur from fatal errors being displayed. https://github.com/ampproject/amp-wp/issues/4747, https://github.com/ampproject/amp-wp/pull/4746
@@ -148,7 +148,7 @@ When a plugin is suppressed, the plugin table will indicate when the plugin was 
 
 TODO: SCREENSHOT 
 
-See https://github.com/ampproject/amp-wp/issues/4477, https://github.com/ampproject/amp-wp/issues/3474, https://github.com/ampproject/amp-wp/pull/4657
+See https://github.com/ampproject/amp-wp/issues/4477, https://github.com/ampproject/amp-wp/issues/3474, https://github.com/ampproject/amp-wp/pull/4657, https://github.com/ampproject/amp-wp/issues/5014, https://github.com/ampproject/amp-wp/pull/5040
 
 ### Template Availability 
 
@@ -192,7 +192,7 @@ See https://github.com/ampproject/amp-wp/issues/4477, https://github.com/ampproj
 ### CSS
 
 * Fix parsing of class names like `w-1/3` as used in selectors like `.w-1\/3`, such as those used in TailwindCSS. https://github.com/ampproject/amp-wp/issues/4609, https://github.com/ampproject/amp-wp/pull/4610
-* Prevent sanitization of Customizer preview styles, eliminating the use of `allow_dirty_styles` and `allow_dirty_scripts` in favor of marking Customizer assets with `data-ampdevmode`. https://github.com/ampproject/amp-wp/pull/4977, https://github.com/ampproject/amp-wp/issues/4804
+* Prevent sanitization of Customizer preview styles, eliminating the use of `allow_dirty_styles` and `allow_dirty_scripts` in favor of marking Customizer assets with `data-ampdevmode`. https://github.com/ampproject/amp-wp/pull/4977, https://github.com/ampproject/amp-wp/issues/4804, https://github.com/ampproject/amp-wp/issues/5006, https://github.com/ampproject/amp-wp/pull/5019
 
 ### AMP Spec
 
@@ -206,14 +206,20 @@ See https://github.com/ampproject/amp-wp/issues/4477, https://github.com/ampproj
 * Renamed `phpcs.xml` to `.phpcs.xml.dist` and `phpunit.xml` to `phpunit.xml.dist`. https://github.com/ampproject/amp-wp/issues/1324, https://github.com/ampproject/amp-wp/pull/4844
 * Update PHPStan levels. https://github.com/ampproject/amp-wp/issues/4377, https://github.com/ampproject/amp-wp/pull/4732, https://github.com/ampproject/amp-wp/issues/4380, https://github.com/ampproject/amp-wp/pull/4685
 * Update PHPStan. https://github.com/ampproject/amp-wp/issues/4745, https://github.com/ampproject/amp-wp/pull/4738
+* Prevent building zips for PR if it's from a forked repository. https://github.com/ampproject/amp-wp/issues/4872, https://github.com/ampproject/amp-wp/pull/4873
 
 ### Dependencies
 
-* Keep JS and PHP dependencies up-to-date via Renovate. https://github.com/ampproject/amp-wp/issues/4658, https://github.com/ampproject/amp-wp/pull/4660
+* Keep JS and PHP dependencies up-to-date via Renovate. https://github.com/ampproject/amp-wp/issues/4658, https://github.com/ampproject/amp-wp/pull/4660, https://github.com/ampproject/amp-wp/issues/4882, 
 
 ### Architecture
 
+* Integrate a dependency injector. https://github.com/ampproject/amp-wp/issues/4876, https://github.com/ampproject/amp-wp/pull/4877, https://github.com/ampproject/amp-wp/issues/4898, https://github.com/ampproject/amp-wp/pull/4916
 * Add `Option` class which contains constants for the AMP option keys. https://github.com/ampproject/amp-wp/issues/4526, https://github.com/ampproject/amp-wp/pull/4545 
+
+### Performance
+
+* Add `Server-Timing` metrics to backend code which will be sent with every response. In contrast to the previous implementation of `Server-Timing`, the new implementation only sends 5 entries with 1 digit of sub-millisecond precision, which will prevent the header from becoming too large. Full verbose `Server-Timing` output is available when the user is logged-in as an admin. https://github.com/ampproject/amp-wp/issues/4970, https://github.com/ampproject/amp-wp/pull/5005, https://github.com/ampproject/amp-wp/pull/5061  
 
 ### Documentation
 
@@ -221,6 +227,7 @@ See https://github.com/ampproject/amp-wp/issues/4477, https://github.com/ampproj
 
 #### Removed
 
+* Eliminate the use of 'master' branch name and whitelist/blacklist terminology. Remove long-deprecated `AMP_Blacklist_Sanitizer`. https://github.com/ampproject/amp-wp/issues/4886, https://github.com/ampproject/amp-wp/pull/4887, https://github.com/ampproject/amp-wp/pull/4888, https://github.com/ampproject/amp-wp/pull/4892, https://github.com/ampproject/amp-wp/issues/4906, https://github.com/ampproject/amp-wp/pull/4907, https://github.com/ampproject/amp-wp/issues/4914, https://github.com/ampproject/amp-wp/pull/4915,  
 * The `AMP_CUSTOMIZER_QUERY_VAR` constant.
 * The `active_callback` argument to `amp` theme support.
 
