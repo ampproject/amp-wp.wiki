@@ -54,7 +54,7 @@ For more, see https://github.com/ampproject/amp-wp/issues/2044, https://github.c
 
 AMP is a web component framework for making user-first websites, regardless of the device type. Originally AMP stood for “Accelerated Mobile Pages” but no longer. Ideally a website can be built AMP-first in the plugin's Standard mode so that desktop and mobile visitors get the same performance and user experience benefits of AMP, while also reducing the developer burden to maintain two separate versions of a site, as AMP pages can be fully styled using responsive design techniques. Nevertheless, AMP remains a popular solution to create the mobile version of a site, harkening back to the days before responsive web design when “m-dot” sites with adaptive design were standard. This being the case, common plugin feedback was for there to be a way to redirect mobile visitors from the canonical version to the non-AMP version of a page automatically. This is now available as an optional feature in the AMP plugin.
 
-On the plugin settings screen, there is new toggle for mobile redirection. This is only available when a site is in Transitional or Reader modes (paired AMP modes) since in Standard mode there is no separate AMP version to redirect to. When on the AMP version, a new “Exit mobile version” link appears in the footer of the page. The link text of which can be filtered via `amp_mobile_version_switcher_link_text` and the default GitHub-inspired gray styling can be turned of via `add_filter( 'amp_mobile_version_switcher_styles_used', '__return_false' )`. The link takes the user to the same URL but with `?amp` replaced with `?noamp=mobile`. This query parameter prevents redirection back to the AMP version and it suspends automatic redirection for the remainder of the browsing session. To return to the AMP version, a similarly-styled link in footer of the non-AMP version of the page is added for mobile visitors. The old “Exit Reader Mode” link which previously appeared in the header of the legacy Reader mode templates has been eliminated in favor of this new footer link. 
+On the plugin settings screen, there is new toggle for mobile redirection. This is only available when a site is in Transitional or Reader modes (paired AMP modes) since in Standard mode there is no separate AMP version to redirect to. When on the AMP version, a new “Exit mobile version” link appears in the footer of the page. The link text of which can be filtered via `amp_mobile_version_switcher_link_text` and the default GitHub-inspired gray styling can be turned of via `add_filter( 'amp_mobile_version_switcher_styles_used', '__return_false' )`. The link takes the user to the same URL but with `?amp` replaced with `?noamp=mobile`. This query parameter prevents redirection back to the AMP version and it suspends automatic redirection for the remainder of the browsing session. To return to the AMP version, a similarly-styled link in footer of the non-AMP version of the page is added for mobile visitors. The old “Exit Reader Mode” link which previously appeared in the header of the legacy Reader mode templates has been eliminated in favor of this new footer link (see https://github.com/ampproject/amp-wp/issues/4573). 
 
 When mobile redirection is enabled, **AMP-to-AMP linking** is automatically enabled. This ensures that navigating around the AMP version of the site will not result in the user constantly having to wait for a redirect from the non-AMP to the AMP version. To facilitate indicating which links should be rewritten to point to the AMP versions, an `amp_to_amp_linking_element_excluded` filter is added which allows you to opt-out of AMP-to-AMP linking on a per-link basis (whereas previously an array of all such link URLs had to be supplied via the `amp_to_amp_excluded_urls` filter). Any links which are excluded from AMP-to-AMP linking will automatically include `?noamp=mobile` added to them to prevent any possible undesirable redirection to the AMP version. See https://github.com/ampproject/amp-wp/issues/4913.
  
@@ -110,6 +110,7 @@ See https://github.com/ampproject/amp-wp/issues/2673, https://github.com/ampproj
 * Changing the status of a single validation error no longer causes all other validation errors to be marked as reviewed (i.e. removal of the orange unmoderated styling). A new “Reviewed” column is added to the validated URL screen next to the “Status” column so that the status (removed vs kept) can be manipulated independently from whether a validation error has been reviewed. https://github.com/ampproject/amp-wp/issues/3725, https://github.com/ampproject/amp-wp/pull/4382
 * Validation status icons now use Dashicons rather than emoji and colorized versions of the AMP logo; the use of the logo was especially problematic for accessibility purposes and because the green version can be confused with the Jetpack logo. https://github.com/ampproject/amp-wp/issues/3726, https://github.com/ampproject/amp-wp/pull/4382, https://github.com/ampproject/amp-wp/pull/4942
 * Theme and plugin versions are now included in determine whether a validated URL is stale.  https://github.com/ampproject/amp-wp/issues/3474, https://github.com/ampproject/amp-wp/pull/5031, https://github.com/ampproject/amp-wp/pull/4657
+* Expose fatal errors that occur while validating a URL. https://github.com/ampproject/amp-wp/issues/4580, https://github.com/ampproject/amp-wp/pull/4542
 * Prevent automatically redirecting AMP pages with kept invalid markup to the non-AMP version when the authenticated user has Developer Tools enabled. https://github.com/ampproject/amp-wp/issues/4626, https://github.com/ampproject/amp-wp/pull/4796
 * Prevent other plugins from erroneously adding row actions and metaboxes to validation screens. https://github.com/ampproject/amp-wp/issues/4448, https://github.com/ampproject/amp-wp/pull/4534 
 
@@ -151,6 +152,7 @@ See https://github.com/ampproject/amp-wp/issues/4477, https://github.com/ampproj
 * Discontinue referring to the `amp` theme support `supported_templates` arg (and `amp_supportable_templates` filter) to force AMP to be enabled for `all` templates or for select templates. This flag is largely obsolete, as its only purpose now is to figure the initial behavior of the plugin once activated in that it can specify that all templates should have AMP enabled or rather a certain subset of templates should be supported. Once activated, the user can now override the enabled templates based on the site's needs. https://github.com/ampproject/amp-wp/issues/2724, https://github.com/ampproject/amp-wp/pull/5010
 * Similarly to the supported templates and `amp` theme support, post types now no longer depend on `amp` post type support to be added to be served as AMP. The post type support's sole purpose is just to ensure AMP is enabled by default for a post type. After plugin activation, regardless of whether `amp` support has been registered for a post type programmatically, the user can decide which post types should be enabled for AMP. https://github.com/ampproject/amp-wp/pull/5010
 * When theme declares `amp` theme support, default to `paired` being `true` meaning that the theme works in Transitional mode or for templates to have AMP turned off. This is practically how almost any theme has to be written, and thus the `paired` flag is largely meaningless. Supplying `paired` as `false` is an indication the theme prefers Standard mode, but with Bento AMP this will become less relevant. https://github.com/ampproject/amp-wp/issues/2724, https://github.com/ampproject/amp-wp/pull/5010 
+* Refactor conditional checks in `is_amp_endpoint()` and improve guidance when `_doing_it_wrong()`. https://github.com/ampproject/amp-wp/issues/4525, https://github.com/ampproject/amp-wp/pull/4574
 * To go along with `is_amp_endpoint()` there is also an `is_amp_available()` function which can be used to determine whether there is an AMP version available for the current (non-AMP) page. https://github.com/ampproject/amp-wp/issues/4619, https://github.com/ampproject/amp-wp/pull/4796
 * When a site is in Standard mode and a user has Developer Tools enabled, a “View with AMP disabled” menu item is added to the AMP admin bar menu which allows administrators to see what the URL looks like with AMP disabled, which is useful for debugging and checking theme/plugin compatibility. https://github.com/ampproject/amp-wp/pull/4796 
 
@@ -161,7 +163,7 @@ See https://github.com/ampproject/amp-wp/issues/4477, https://github.com/ampproj
 
 ### Embeds
 
-* 
+* Defer sanitizing core widgets until post-processing to ensure compatibility with `the_widget()`. This eliminates AMP-specific subclasses of a select number of core widgets. https://github.com/ampproject/amp-wp/issues/4492, https://github.com/ampproject/amp-wp/pull/4515
 
 ### Editor
 
@@ -169,7 +171,7 @@ See https://github.com/ampproject/amp-wp/issues/4477, https://github.com/ampproj
 
 ### Site Health
 
-* 
+* Set status for HTTPS status Site Health test to critical if `is_ssl()` returns false. https://github.com/ampproject/amp-wp/issues/4608, https://github.com/ampproject/amp-wp/pull/4948
 
 ### Schema.org Metadata
 
@@ -183,7 +185,7 @@ See https://github.com/ampproject/amp-wp/issues/4477, https://github.com/ampproj
 
 ### CSS
 
-* 
+* Fix parsing of class names like `w-1/3` as used in selectors like `.w-1\/3`, such as those used in TailwindCSS. https://github.com/ampproject/amp-wp/issues/4609, https://github.com/ampproject/amp-wp/pull/4610
 
 ### AMP Spec
 
@@ -192,11 +194,15 @@ See https://github.com/ampproject/amp-wp/issues/4477, https://github.com/ampproj
 ### Infrastructure and Testing
 
 * Renamed `phpcs.xml` to `.phpcs.xml.dist` and `phpunit.xml` to `phpunit.xml.dist`. https://github.com/ampproject/amp-wp/issues/1324, https://github.com/ampproject/amp-wp/pull/4844
-* Update PHPStan levels. https://github.com/ampproject/amp-wp/issues/4377, https://github.com/ampproject/amp-wp/pull/4732, https://github.com/ampproject/amp-wp/issues/4380, https://github.com/ampproject/amp-wp/pull/4685 
+* Update PHPStan levels. https://github.com/ampproject/amp-wp/issues/4377, https://github.com/ampproject/amp-wp/pull/4732, https://github.com/ampproject/amp-wp/issues/4380, https://github.com/ampproject/amp-wp/pull/4685
+
+### Architecture
+
+* Add `Option` class which contains constants for the AMP option keys. https://github.com/ampproject/amp-wp/issues/4526, https://github.com/ampproject/amp-wp/pull/4545 
 
 ### Documentation
 
-* Move contributing docs to wiki. https://github.com/ampproject/amp-wp/issues/4473, https://github.com/ampproject/amp-wp/pull/4581
+* Move contributing docs to wiki. https://github.com/ampproject/amp-wp/issues/4473, https://github.com/ampproject/amp-wp/pull/4581, https://github.com/ampproject/amp-wp/issues/4575
 
 #### Removed
 
