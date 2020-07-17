@@ -12,7 +12,7 @@ If at any time the active theme is switched to be the same as the one selected f
 
 The paired browsing feature of the plugin remains limited to sites in Transitional mode, as it doesn't make much sense to see the AMP and non-AMP versions side-by-side if two different themes are being used.   
 
-When serving an AMP page with a Reader theme, all of the standard WordPress theme hooks are used to extend the templates. So if you want to add something to the footer, use the `wp_footer` action instead of `amp_post_template_footer`. Actions prefixed with `amp_post_template_*` are limited to the legacy Reader theme templates. If you want to know which version to use, you can check if `current_theme_supports('amp')` which will return true if serving an AMP page without the legacy theme.  
+When serving an AMP page with the theme selected in the new Reader mode (i.e. non Legacy), all of the standard WordPress theme hooks are used to extend the templates. To add something to the footer, use the `wp_footer` action instead of `amp_post_template_footer`. Actions prefixed with `amp_post_template_*` are limited to the legacy Reader theme templates. If you want to know which version to use, you can check if `current_theme_supports('amp')` which will return true if serving an AMP page without the legacy theme.  
 
 #### AMP Customizer
 
