@@ -7,7 +7,7 @@ The value proposition of the AMP plugin is  to enable AMP content generation in 
 1. **Automate as much as possible the process of generating AMP-valid markup**, letting users to work following as closely as possible their standard workflows on WordPress
 1. **Provide developer tools** to help users deal with AMP incompatibilities when they happen, including the aspects of  identifying errors, contextualize them, and reporting them accurately.
 1. **Support for AMP development** to make it easier for WordPress developers to build AMP compatible ecosystem components, and build websites and solutions with AMP-compatibility built in
-1 **Serving support for AMP pages on Origin** to make it easier for site owners to provide AMP UX to their users, including aspects such as mobile redirection, AMP-2-AMP linking, minimization of AMP validation issues to Search Console
+1. **Serving support for AMP pages on Origin** to make it easier for site owners to provide AMP UX to their users, including aspects such as mobile redirection, AMP-2-AMP linking, minimization of AMP validation issues to Search Console
 
 ## v2.0 Goals
 We are very excited about the upcoming v2.0 release of the Official AMP plugin for WordPress! Lots of work went into this release, and it is loaded with many improvements and new capabilities in the areas of usability, performance, and flexibility.  
