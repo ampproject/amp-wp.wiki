@@ -5,7 +5,7 @@ This is the first beta release for v2.0, a major release. For the full list of c
 The value proposition of the AMP plugin is  to enable AMP content generation in WordPress, in a way that is fully and seamlessly integrated with the standard content generation mechanisms of the WordPress platform. This value proposition is supported on the following main functional pillars of the AMP Plugin:
 
 1.  **Automate as much as possible the process of generating AMP-valid markup**, letting users to work following as closely as possible their standard workflows on WordPress
-1. **Provide developer tools **to help users deal with AMP incompatibilities when they happen, including the aspects of  identifying errors, contextualize them, and reporting them accurately.
+1. **Provide developer tools** to help users deal with AMP incompatibilities when they happen, including the aspects of  identifying errors, contextualize them, and reporting them accurately.
 1. **Support for AMP development** to make it easier for WordPress developers to build AMP compatible ecosystem components, and build websites and solutions with AMP-compatibility built in
 * **Serving support for AMP pages on Origin** to make it easier for site owners to provide AMP UX to their users, including aspects such as mobile redirection, AMP-2-AMP linking, minimization of AMP validation issues to Search Console
 ## v2.0 Goals
@@ -13,10 +13,11 @@ We are very excited about the upcoming v2.0 release of the Official AMP plugin f
 
 The changes in v2.0 advance the capabilities of the official AMP plugin and they fall into the following buckets:
 
-* **Onboarding flow**: to make it easier for users of Reader Mode to go from 0 to AMP smoothly. The onboarding flow will then expand to make it easier as well for users to integrate the Transitional or Standard modes into their content strategies.
-* **Enhanced workflows**: to make it easier for users, independently of their level of technical savviness,  to experience and cope with the at-the-moment-unavoidable AMP compatibility issues that arise if site components deviate from the AMP compatible path.
+* **Intuitive onboarding flow**, making it easier to install and activate the plugin, and understand the kind of AMP experiences that can be enabled (e.g. reader mode, AMP-first) informed by the goals the user may have for the site and their technical ability
+* **Effective workflows making it easy to stay AMP-compatible**: to make it easier for users, independently of their level of technical savviness, to cope with the at-the-moment-unavoidable AMP compatibility issues that may arise if site components deviate from the AMP compatible path.
 * **Full site coverage**: Until now, Reader mode has been a very simple option to generate AMP content in a WordPress site, but it has been restricted to just post and pages. In this release, Reader mode users can get the full capabilities of any AMP-first theme. 
 * **Support for all key features and basic brand alignment needs**: due to the simplicity of the Reader mode templates used till now, many key capabilities essential for sites to be successful are not present. v1.6 expands the power of Reader mode by enabling all essential features.
+* **Expanded Reader Mode:** enabling any publisher to leverage AMP content on WordPress maximizing visual/functional parity between AMP and non-AMP content in terms of proper branding, configurability, and a baseline feature richness on all areas of their site
 
 ## Changelog
 
