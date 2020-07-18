@@ -1,4 +1,4 @@
-This is the first beta release for v2.0, a major release. For the full list of changes in this release, please see the [1.6 milestone](https://github.com/ampproject/amp-wp/milestone/28?closed=1), with [93 closed issues](https://github.com/ampproject/amp-wp/issues?q=is%3Aissue+milestone%3Av1.6+closed%3A%3C2020-07-18T01%3A00%3A00Z) and [92 merged pull requests](https://github.com/ampproject/amp-wp/pulls?q=milestone%3Av1.6+is%3Amerged+-label%3Adependencies+merged%3A%3C2020-07-18T01%3A00%3A00Z) (so far). Please [report](https://github.com/ampproject/amp-wp/issues/new/choose) any [issues](https://github.com/ampproject/amp-wp/issues) you encounter while testing!
+This is the first beta release for v2.0, a major release. For the full list of changes in this release, please see the [2.0 milestone](https://github.com/ampproject/amp-wp/milestone/28?closed=1), with [93 closed issues](https://github.com/ampproject/amp-wp/issues?q=is%3Aissue+milestone%3Av2.0+closed%3A%3C2020-07-18T01%3A00%3A00Z) and [92 merged pull requests](https://github.com/ampproject/amp-wp/pulls?q=milestone%3Av2.0+is%3Amerged+-label%3Adependencies+merged%3A%3C2020-07-18T01%3A00%3A00Z) (so far). Please [report](https://github.com/ampproject/amp-wp/issues/new/choose) any [issues](https://github.com/ampproject/amp-wp/issues) you encounter while testing!
 
 ## Official AMP Plugin Value Proposition
 
@@ -280,4 +280,4 @@ Thanks to the many contributors who made this release possible through work on d
 
 You can also install the `amp.zip` build linked below by [uploading it in the WordPress admin](https://wordpress.org/support/article/plugins-add-new-screen/#upload-plugins).
 
-<!--To install as a Git submodule, consider [1.6.0-beta1-built](https://github.com/ampproject/amp-wp/releases/tag/1.6.0-beta1-built).-->
+<!--To install as a Git submodule, consider [2.0.0-beta1-built](https://github.com/ampproject/amp-wp/releases/tag/2.0.0-beta1-built).-->
