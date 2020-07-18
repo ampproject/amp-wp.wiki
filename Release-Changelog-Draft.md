@@ -125,6 +125,8 @@ For more, see https://github.com/ampproject/amp-wp/issues/2673, https://github.c
 
 #### Validation Screens
 
+The validation workflows and the presentation of validation information to users has been greatly improved in this release:
+
 * Changing the status of a single validation error no longer causes all other validation errors to be marked as reviewed (i.e. removal of the orange unmoderated styling). A new “Reviewed” column is added to the validated URL screen next to the “Status” column so that the status (removed vs kept) can be manipulated independently from whether a validation error has been reviewed. https://github.com/ampproject/amp-wp/issues/3725, https://github.com/ampproject/amp-wp/pull/4382, https://github.com/ampproject/amp-wp/issues/4941, https://github.com/ampproject/amp-wp/pull/5000.
 * Validation status icons now use Dashicons rather than emoji and colorized versions of the AMP logo; the use of the logo was especially problematic for accessibility purposes and because the green version can be confused with the Jetpack logo. https://github.com/ampproject/amp-wp/issues/3726, https://github.com/ampproject/amp-wp/pull/4382, https://github.com/ampproject/amp-wp/issues/4940, https://github.com/ampproject/amp-wp/pull/4942.
 * Theme and plugin versions are now included in determine whether a validated URL is stale.  https://github.com/ampproject/amp-wp/issues/3474, https://github.com/ampproject/amp-wp/pull/5031, https://github.com/ampproject/amp-wp/pull/4657
@@ -240,7 +242,7 @@ See https://github.com/ampproject/amp-wp/issues/4477, https://github.com/ampproj
 
 * Move contributing docs to wiki. https://github.com/ampproject/amp-wp/issues/4473, https://github.com/ampproject/amp-wp/pull/4581, https://github.com/ampproject/amp-wp/issues/4575, https://github.com/ampproject/amp-wp/pull/4592, https://github.com/ampproject/amp-wp/pull/4794
 
-#### Removed
+### Removed
 
 * Eliminate the use of 'master' branch name and whitelist/blacklist terminology. Remove long-deprecated `AMP_Blacklist_Sanitizer`. https://github.com/ampproject/amp-wp/issues/4886, https://github.com/ampproject/amp-wp/pull/4887, https://github.com/ampproject/amp-wp/pull/4888, https://github.com/ampproject/amp-wp/pull/4892, https://github.com/ampproject/amp-wp/issues/4906, https://github.com/ampproject/amp-wp/pull/4907, https://github.com/ampproject/amp-wp/issues/4914, https://github.com/ampproject/amp-wp/pull/4915,  
 * The `AMP_CUSTOMIZER_QUERY_VAR` constant.
