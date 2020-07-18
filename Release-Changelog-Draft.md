@@ -1,4 +1,4 @@
-This is the first beta release for v1.6, a major release. For the full list of changes in this release, please see the [1.6 milestone](https://github.com/ampproject/amp-wp/milestone/28?closed=1), with [93 closed issues](https://github.com/ampproject/amp-wp/issues?q=is%3Aissue+milestone%3Av1.6+closed%3A%3C2020-07-17T06%3A00%3A00Z) and [92 merged pull requests](https://github.com/ampproject/amp-wp/pulls?q=milestone%3Av1.6+is%3Amerged+-label%3Adependencies+merged%3A%3C2020-07-17T06%3A00%3A00Z) (so far). Please [report](https://github.com/ampproject/amp-wp/issues/new/choose) any [issues](https://github.com/ampproject/amp-wp/issues) you encounter while testing!
+This is the first beta release for v1.6, a major release. For the full list of changes in this release, please see the [1.6 milestone](https://github.com/ampproject/amp-wp/milestone/28?closed=1), with [93 closed issues](https://github.com/ampproject/amp-wp/issues?q=is%3Aissue+milestone%3Av1.6+closed%3A%3C2020-07-18T01%3A00%3A00Z) and [92 merged pull requests](https://github.com/ampproject/amp-wp/pulls?q=milestone%3Av1.6+is%3Amerged+-label%3Adependencies+merged%3A%3C2020-07-18T01%3A00%3A00Z) (so far). Please [report](https://github.com/ampproject/amp-wp/issues/new/choose) any [issues](https://github.com/ampproject/amp-wp/issues) you encounter while testing!
 
 ## Changelog
 
@@ -50,7 +50,7 @@ add_filter( 'amp_reader_themes', function ( $reader_themes ) {
 
 ----
 
-For more, see https://github.com/ampproject/amp-wp/issues/2044, https://github.com/ampproject/amp-wp/issues/4560, https://github.com/ampproject/amp-wp/issues/4476, https://github.com/ampproject/amp-wp/issues/4708m https://github.com/ampproject/amp-wp/issues/4478, https://github.com/ampproject/amp-wp/issues/4708, https://github.com/ampproject/amp-wp/issues/4475, https://github.com/ampproject/amp-wp/issues/4475, https://github.com/ampproject/amp-wp/pull/4984, https://github.com/ampproject/amp-wp/issues/4784, https://github.com/ampproject/amp-wp/pull/5037, https://github.com/ampproject/amp-wp/pull/5019, https://github.com/ampproject/amp-wp/issues/5008, 
+For more, see https://github.com/ampproject/amp-wp/issues/2044, https://github.com/ampproject/amp-wp/issues/4560, https://github.com/ampproject/amp-wp/issues/4476, https://github.com/ampproject/amp-wp/issues/4708m https://github.com/ampproject/amp-wp/issues/4478, https://github.com/ampproject/amp-wp/issues/4708, https://github.com/ampproject/amp-wp/issues/4475, https://github.com/ampproject/amp-wp/issues/4475, https://github.com/ampproject/amp-wp/pull/4984, https://github.com/ampproject/amp-wp/issues/4784, https://github.com/ampproject/amp-wp/pull/5037, https://github.com/ampproject/amp-wp/pull/5019, https://github.com/ampproject/amp-wp/issues/5008, https://github.com/ampproject/amp-wp/pull/4999, https://github.com/ampproject/amp-wp/pull/5028, https://github.com/ampproject/amp-wp/pull/5060
 
 ### Onboarding Wizard
 
@@ -58,9 +58,11 @@ Upon activating the AMP plugin, a banner is displayed on the plugins screen prom
 
 #### Settings Screen
 
-In conjunction with the work on the onboarding wizard, the AMP Settings screen has been completely rewritten to reuse the same React components which are also used in the wizard. This greatly improves the presentation of the settings and the user experience for making changes.  
+In conjunction with the work on the onboarding wizard, the AMP Settings screen has been completely rewritten to reuse the same React components which are also used in the wizard. This greatly improves the presentation of the settings and the user experience for making changes.
 
-https://github.com/ampproject/amp-wp/issues/4704, https://github.com/ampproject/amp-wp/pull/4998, https://github.com/ampproject/amp-wp/issues/5015, https://github.com/ampproject/amp-wp/pull/5044, https://github.com/ampproject/amp-wp/issues/5046, https://github.com/ampproject/amp-wp/issues/5018, https://github.com/ampproject/amp-wp/pull/5049, https://github.com/ampproject/amp-wp/issues/5043, https://github.com/ampproject/amp-wp/issues/5020, https://github.com/ampproject/amp-wp/pull/5042
+There is also now a Settings link in the AMP admin bar menu.
+
+https://github.com/ampproject/amp-wp/issues/4704, https://github.com/ampproject/amp-wp/pull/4998, https://github.com/ampproject/amp-wp/issues/5015, https://github.com/ampproject/amp-wp/pull/5044, https://github.com/ampproject/amp-wp/issues/5046, https://github.com/ampproject/amp-wp/issues/5018, https://github.com/ampproject/amp-wp/pull/5049, https://github.com/ampproject/amp-wp/issues/5043, https://github.com/ampproject/amp-wp/issues/5020, https://github.com/ampproject/amp-wp/pull/5042, https://github.com/ampproject/amp-wp/pull/4993, https://github.com/ampproject/amp-wp/pull/5058, https://github.com/ampproject/amp-wp/pull/5059
 
 ### Mobile Redirection
 
@@ -88,7 +90,7 @@ add_filter( 'amp_mobile_user_agents', function( $user_agents ) {
 
 ----
 
-See https://github.com/ampproject/amp-wp/issues/4479, https://github.com/ampproject/amp-wp/pull/4796, https://github.com/ampproject/amp-wp/issues/4913, 
+See https://github.com/ampproject/amp-wp/issues/4479, https://github.com/ampproject/amp-wp/pull/4796, https://github.com/ampproject/amp-wp/issues/4913, https://github.com/ampproject/amp-wp/pull/4987
 
 ### Developer Tools
 
@@ -115,7 +117,7 @@ add_filter(
 );
 ```   
 
-See https://github.com/ampproject/amp-wp/issues/2673, https://github.com/ampproject/amp-wp/issues/4480, https://github.com/ampproject/amp-wp/pull/4955
+See https://github.com/ampproject/amp-wp/issues/2673, https://github.com/ampproject/amp-wp/issues/4480, https://github.com/ampproject/amp-wp/pull/4955, https://github.com/ampproject/amp-wp/pull/4986
 
 #### Validation Screens
 
@@ -150,7 +152,7 @@ When a plugin is suppressed, the plugin table will indicate when the plugin was 
 
 TODO: SCREENSHOT 
 
-See https://github.com/ampproject/amp-wp/issues/4477, https://github.com/ampproject/amp-wp/issues/3474, https://github.com/ampproject/amp-wp/pull/4657, https://github.com/ampproject/amp-wp/issues/5014, https://github.com/ampproject/amp-wp/pull/5040
+See https://github.com/ampproject/amp-wp/issues/4477, https://github.com/ampproject/amp-wp/issues/3474, https://github.com/ampproject/amp-wp/pull/4657, https://github.com/ampproject/amp-wp/issues/5014, https://github.com/ampproject/amp-wp/pull/5040, https://github.com/ampproject/amp-wp/pull/4889, https://github.com/ampproject/amp-wp/pull/5009
 
 ### Template Availability 
 
@@ -165,7 +167,8 @@ See https://github.com/ampproject/amp-wp/issues/4477, https://github.com/ampproj
 ### Optimizer
 
 * Implement transformer in Optimizer to ensure that `media`, `sizes`, and `heights` attributes do not block server-side rendering (SSR). https://github.com/ampproject/amp-wp/issues/4213, https://github.com/ampproject/amp-wp/issues/4214, https://github.com/ampproject/amp-wp/issues/4439, https://github.com/ampproject/amp-wp/pull/4482
-* Add documentation for Optimizer. https://github.com/ampproject/amp-wp/issues/4216, https://github.com/ampproject/amp-wp/pull/4613
+* Add documentation for Optimizer. https://github.com/ampproject/amp-wp/issues/4216, https://github.com/ampproject/amp-wp/pull/4613, https://github.com/ampproject/amp-wp/pull/4840
+* Add locking of release branches to specific versions of Optimizer. https://github.com/ampproject/amp-wp/pull/4826
 * Fix failing Optimizer spec tests with ID generation. https://github.com/ampproject/amp-wp/issues/4798, https://github.com/ampproject/amp-wp/pull/4799
 
 ### Embeds
@@ -182,10 +185,6 @@ See https://github.com/ampproject/amp-wp/issues/4477, https://github.com/ampproj
 
 * Set status for HTTPS status Site Health test to critical if `is_ssl()` returns false. https://github.com/ampproject/amp-wp/issues/4608, https://github.com/ampproject/amp-wp/pull/4948
 
-### Schema.org Metadata
-
-* 
-
 ### Sanitization and Conversion
 
 * Discontinue removing `sizes` attribute when converting `img` to `amp-img`. https://github.com/ampproject/amp-wp/issues/4606, https://github.com/ampproject/amp-wp/pull/4548, https://github.com/ampproject/amp-wp/pull/4622
@@ -199,21 +198,30 @@ See https://github.com/ampproject/amp-wp/issues/4477, https://github.com/ampproj
 
 ### AMP Spec
 
-* Update allowed tags/attributes from spec in amphtml 2004142326360. https://github.com/ampproject/amp-wp/pull/4548
+* Update amphtml validator spec to 2004142326360. https://github.com/ampproject/amp-wp/pull/4548
+* Update amphtml validator spec to 2005050322002. https://github.com/ampproject/amp-wp/pull/4701
+* Update amphtml validator spec to 2005150002001. https://github.com/ampproject/amp-wp/pull/4817
+* Update amphtml validator spec to 2006112352000. https://github.com/ampproject/amp-wp/pull/4892
 
 ### Misc Bugfixes
 
+* Make `amp_get_current_url()` more robust. https://github.com/ampproject/amp-wp/pull/4807
+* Remove escaping of title in legacy post templates. https://github.com/ampproject/amp-wp/pull/5026
 
 ### Infrastructure and Testing
 
 * Renamed `phpcs.xml` to `.phpcs.xml.dist` and `phpunit.xml` to `phpunit.xml.dist`. https://github.com/ampproject/amp-wp/issues/1324, https://github.com/ampproject/amp-wp/pull/4844
 * Update PHPStan levels. https://github.com/ampproject/amp-wp/issues/4377, https://github.com/ampproject/amp-wp/pull/4732, https://github.com/ampproject/amp-wp/issues/4380, https://github.com/ampproject/amp-wp/pull/4685
-* Update PHPStan. https://github.com/ampproject/amp-wp/issues/4745, https://github.com/ampproject/amp-wp/pull/4738
+* Update PHPStan. https://github.com/ampproject/amp-wp/issues/4745, https://github.com/ampproject/amp-wp/pull/4738, https://github.com/ampproject/amp-wp/pull/5054, https://github.com/ampproject/amp-wp/pull/5057
 * Prevent building zips for PR if it's from a forked repository. https://github.com/ampproject/amp-wp/issues/4872, https://github.com/ampproject/amp-wp/pull/4873
+* Use latest Gutenberg plugin version for tests. https://github.com/ampproject/amp-wp/pull/4901
+* Use latest PWA plugin version for tests. https://github.com/ampproject/amp-wp/pull/4912
+* Fix phpunit tests in WP 5.5. https://github.com/ampproject/amp-wp/pull/5032
+* Add PHP 8 as a build job on Travis; bump some jobs up to PHP 7.4. https://github.com/ampproject/amp-wp/pull/4894
 
 ### Dependencies
 
-* Keep JS and PHP dependencies up-to-date via Renovate. https://github.com/ampproject/amp-wp/issues/4658, https://github.com/ampproject/amp-wp/pull/4660, https://github.com/ampproject/amp-wp/issues/4882, 
+* Keep JS and PHP dependencies up-to-date via Renovate. https://github.com/ampproject/amp-wp/issues/4658, https://github.com/ampproject/amp-wp/pull/4660, https://github.com/ampproject/amp-wp/issues/4882, https://github.com/ampproject/amp-wp/pull/5022, https://github.com/ampproject/amp-wp/pull/4908, https://github.com/ampproject/amp-wp/pull/4947
 
 ### Architecture
 
@@ -226,7 +234,7 @@ See https://github.com/ampproject/amp-wp/issues/4477, https://github.com/ampproj
 
 ### Documentation
 
-* Move contributing docs to wiki. https://github.com/ampproject/amp-wp/issues/4473, https://github.com/ampproject/amp-wp/pull/4581, https://github.com/ampproject/amp-wp/issues/4575
+* Move contributing docs to wiki. https://github.com/ampproject/amp-wp/issues/4473, https://github.com/ampproject/amp-wp/pull/4581, https://github.com/ampproject/amp-wp/issues/4575, https://github.com/ampproject/amp-wp/pull/4592, https://github.com/ampproject/amp-wp/pull/4794
 
 #### Removed
 
