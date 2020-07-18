@@ -122,7 +122,7 @@ See https://github.com/ampproject/amp-wp/issues/4479, https://github.com/ampproj
 
 Before v2.0, the AMP plugin Developer Tools were enabled for all users who have permission to edit posts. Having them enabled means that validation error notices would be shown in the editor and validation information would be shown in the admin bar. This exposition of validation status and errors is great for technically savvy users that can do something about the information presented. But, that information was disconcerting (and annoying) to users who had no possibility of doing anything about the issues, or that do not understand what they mean. We received many requests on our support forum to make the plugin more user friendly by having the flexibility of hiding developers tools. 
 
-#### Toggle
+#### Toggling Developer Tools
 
 Developer Tools are now limited to being available to administrators by default. This means that when a user with another role (e.g. author) edits a post, they will no longer be presented with AMP validation error notices; there will not be additional latency while the loopback request is performed to obtain the validation results; they will also no longer see the "Validated URLs" or "Error Index" admin menu items; and they will no longer be told of the AMP validation status in the admin bar when viewing an AMP. 
 
@@ -149,7 +149,7 @@ add_filter(
 
 For more, see https://github.com/ampproject/amp-wp/issues/2673, https://github.com/ampproject/amp-wp/issues/4480, https://github.com/ampproject/amp-wp/pull/4955, https://github.com/ampproject/amp-wp/pull/4986
 
-#### Validation Screens
+#### Developer Tools Validation Screens
 
 The validation workflows and the presentation of validation information to users has been greatly improved in this release:
 
