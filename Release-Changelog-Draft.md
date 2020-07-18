@@ -14,11 +14,11 @@ We are very excited about the upcoming v2.0 release of the Official AMP plugin f
 
 The changes in v2.0 advance the capabilities of the official AMP plugin and they fall into the following buckets:
 
-* **Intuitive onboarding flow**, making it easier to install and activate the plugin, and understand the kind of AMP experiences that can be enabled (e.g. reader mode, AMP-first) informed by the goals the user may have for the site and their technical ability
-* **Effective workflows making it easy to stay AMP-compatible**: to make it easier for users, independently of their level of technical savviness, to cope with the at-the-moment-unavoidable AMP compatibility issues that may arise if site components deviate from the AMP compatible path.
+* **Intuitive onboarding flow**, making it easier to install and activate the plugin, and understand the kind of AMP experiences that can be enabled (e.g. reader mode, AMP-first) informed by the goals the user may have for the site and their technical ability.
+* **Effective workflows making it easy to stay AMP-compatible**: To make it easier for users, independently of their level of technical savviness, to cope with the at-the-moment-unavoidable AMP compatibility issues that may arise if site components deviate from the AMP-compatible path.
 * **Full site coverage**: Until now, Reader mode has been a very simple option to generate AMP content in a WordPress site, but it has been restricted to just post and pages. In this release, Reader mode users can get the full capabilities of any AMP-first theme. 
 * **Support for all key features and basic brand alignment needs**: due to the simplicity of the Reader mode templates used till now, many key capabilities essential for sites to be successful are not present. v2.0 expands the power of Reader mode by enabling all essential features.
-* **Expanded Reader Mode:** enabling any publisher to leverage AMP content on WordPress maximizing visual/functional parity between AMP and non-AMP content in terms of proper branding, configurability, and a baseline feature richness on all areas of their site
+* **Expanded Reader Mode:** Enabling any publisher to leverage AMP content on WordPress maximizing visual/functional parity between AMP and non-AMP content in terms of proper branding, configurability, and a baseline feature richness on all areas of their site.
 
 ## Changelog
 
