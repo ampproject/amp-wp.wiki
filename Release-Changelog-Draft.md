@@ -1,9 +1,17 @@
 This is the first beta release for v2.0, a major release. For the full list of changes in this release, please see the [1.6 milestone](https://github.com/ampproject/amp-wp/milestone/28?closed=1), with [93 closed issues](https://github.com/ampproject/amp-wp/issues?q=is%3Aissue+milestone%3Av1.6+closed%3A%3C2020-07-18T01%3A00%3A00Z) and [92 merged pull requests](https://github.com/ampproject/amp-wp/pulls?q=milestone%3Av1.6+is%3Amerged+-label%3Adependencies+merged%3A%3C2020-07-18T01%3A00%3A00Z) (so far). Please [report](https://github.com/ampproject/amp-wp/issues/new/choose) any [issues](https://github.com/ampproject/amp-wp/issues) you encounter while testing!
 
+## Official AMP Plugin Value Proposition
+
+The value proposition of the AMP plugin is  to enable AMP content generation in WordPress, in a way that is fully and seamlessly integrated with the standard content generation mechanisms of the WordPress platform. This value proposition is supported on the following main functional pillars of the AMP Plugin:
+
+1.  **Automate as much as possible the process of generating AMP-valid markup**, letting users to work following as closely as possible their standard workflows on WordPress
+1. **Provide developer tools **to help users deal with AMP incompatibilities when they happen, including the aspects of  identifying errors, contextualize them, and reporting them accurately.
+1. **Support for AMP development** to make it easier for WordPress developers to build AMP compatible ecosystem components, and build websites and solutions with AMP-compatibility built in
+* **Serving support for AMP pages on Origin** to make it easier for site owners to provide AMP UX to their users, including aspects such as mobile redirection, AMP-2-AMP linking, minimization of AMP validation issues to Search Console
 ## v2.0 Goals
 We are very excited about the upcoming v2.0 release of the Official AMP plugin for WordPress! Lots of work went into this release, and it is loaded with many improvements and new capabilities in the areas of usability, performance, and flexibility.  
 
-The changes in v2.0 fall into the following buckets:
+The changes in v2.0 advance the capabilities of the official AMP plugin and they fall into the following buckets:
 
 * **Onboarding flow**: to make it easier for users of Reader Mode to go from 0 to AMP smoothly. The onboarding flow will then expand to make it easier as well for users to integrate the Transitional or Standard modes into their content strategies.
 * **Enhanced workflows**: to make it easier for users, independently of their level of technical savviness,  to experience and cope with the at-the-moment-unavoidable AMP compatibility issues that arise if site components deviate from the AMP compatible path.
