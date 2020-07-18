@@ -1,4 +1,14 @@
-This is the first beta release for v1.6, a major release. For the full list of changes in this release, please see the [1.6 milestone](https://github.com/ampproject/amp-wp/milestone/28?closed=1), with [93 closed issues](https://github.com/ampproject/amp-wp/issues?q=is%3Aissue+milestone%3Av1.6+closed%3A%3C2020-07-18T01%3A00%3A00Z) and [92 merged pull requests](https://github.com/ampproject/amp-wp/pulls?q=milestone%3Av1.6+is%3Amerged+-label%3Adependencies+merged%3A%3C2020-07-18T01%3A00%3A00Z) (so far). Please [report](https://github.com/ampproject/amp-wp/issues/new/choose) any [issues](https://github.com/ampproject/amp-wp/issues) you encounter while testing!
+This is the first beta release for v2.0, a major release. For the full list of changes in this release, please see the [1.6 milestone](https://github.com/ampproject/amp-wp/milestone/28?closed=1), with [93 closed issues](https://github.com/ampproject/amp-wp/issues?q=is%3Aissue+milestone%3Av1.6+closed%3A%3C2020-07-18T01%3A00%3A00Z) and [92 merged pull requests](https://github.com/ampproject/amp-wp/pulls?q=milestone%3Av1.6+is%3Amerged+-label%3Adependencies+merged%3A%3C2020-07-18T01%3A00%3A00Z) (so far). Please [report](https://github.com/ampproject/amp-wp/issues/new/choose) any [issues](https://github.com/ampproject/amp-wp/issues) you encounter while testing!
+
+## v2.0 Goals
+We are very excited about the upcoming v2.0 release of the Official AMP plugin for WordPress! Lots of work went into this release, and it is loaded with many improvements and new capabilities in the areas of usability, performance, and flexibility.  
+
+The changes in v2.0 fall into the following buckets:
+
+* **Onboarding flow**: to make it easier for users of Reader Mode to go from 0 to AMP smoothly. The onboarding flow will then expand to make it easier as well for users to integrate the Transitional or Standard modes into their content strategies.
+* **Enhanced workflows**: to make it easier for users, independently of their level of technical savviness,  to experience and cope with the at-the-moment-unavoidable AMP compatibility issues that arise if site components deviate from the AMP compatible path.
+* **Full site coverage**: Until now, Reader mode has been a very simple option to generate AMP content in a WordPress site, but it has been restricted to just post and pages. In this release, Reader mode users can get the full capabilities of any AMP-first theme. 
+* **Support for all key features and basic brand alignment needs**: due to the simplicity of the Reader mode templates used till now, many key capabilities essential for sites to be successful are not present. v1.6 expands the power of Reader mode by enabling all essential features.
 
 ## Changelog
 
