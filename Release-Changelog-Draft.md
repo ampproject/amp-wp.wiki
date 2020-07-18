@@ -98,7 +98,9 @@ See https://github.com/ampproject/amp-wp/issues/4479, https://github.com/ampproj
 
 #### Toggle
 
-Developer Tools are now limited to being available to administrators by default. This means that when a user with an author role edits a post, they will no longer be presented with AMP validation error notices and there will not be additional latency while the loopback request is performed to obtain the validation results. They will also no longer see the "Validated URLs" or "Error Index" admin menu items. They will also no longer be told of the AMP validation status in the admin bar when viewing an AMP In contrast, Developer Tools are now _available_ in Reader mode whereas before they were disabled. The feedback we have received is that most users do not wish to see the validation error notices because they don't have the desire or capability to fix the issues. Administrators, in contrast, are able to deactivate plugins which are causing validation errors or upload new plugins which fix the AMP incompatibilities. Administrators who do not wish to see validation errors can also turn off Developer Tools in their user profile. (When Developer Tools are turned off, we will soon still perform validation in the background and alert administrators even who have Developer Tools turned off via Site Health, per https://github.com/ampproject/amp-wp/issues/1756.)
+Developer Tools are now limited to being available to administrators by default. This means that when a user with another role (e.g. author) edits a post, they will no longer be presented with AMP validation error notices; there will not be additional latency while the loopback request is performed to obtain the validation results; they will also no longer see the "Validated URLs" or "Error Index" admin menu items; and they will no longer be told of the AMP validation status in the admin bar when viewing an AMP. 
+
+Developer Tools are now _available_ in Reader mode whereas before they were disabled. The feedback we have received is that most users do not wish to see the validation error notices because they don't have the desire or ability to fix the issues. Administrators, in contrast, are able to deactivate plugins which are causing validation errors, or upload new plugins which fix the AMP incompatibilities. Administrators who do not wish to see validation errors can also turn off Developer Tools in their user profile. Notice that when Developer Tools are turned off, the plugin will soon still perform validation in the background and alert administrators even who have Developer Tools turned off via Site Health; for more see https://github.com/ampproject/amp-wp/issues/1756.
 
 Developer Tools are made available to users who have the new `amp_validate` meta capability which maps to `manage_options` by default. If a site needs to grant access to users with the editor role, for example, this can be done with a `map_meta_cap` filter like so:
 
@@ -119,7 +121,7 @@ add_filter(
 );
 ```   
 
-See https://github.com/ampproject/amp-wp/issues/2673, https://github.com/ampproject/amp-wp/issues/4480, https://github.com/ampproject/amp-wp/pull/4955, https://github.com/ampproject/amp-wp/pull/4986
+For more, see https://github.com/ampproject/amp-wp/issues/2673, https://github.com/ampproject/amp-wp/issues/4480, https://github.com/ampproject/amp-wp/pull/4955, https://github.com/ampproject/amp-wp/pull/4986
 
 #### Validation Screens
 
