@@ -34,7 +34,7 @@ The paired browsing feature of the plugin remains limited to sites in Transition
 
 When serving an AMP page with the theme selected in the new Reader mode (i.e. non Legacy), all of the standard WordPress theme hooks are used to extend the templates. To add something to the footer, use the `wp_footer` action instead of `amp_post_template_footer`. Actions prefixed with `amp_post_template_*` are limited to the legacy Reader theme templates. To know which version should be used in a given site, the function `current_theme_supports('amp')` can be used, which will return true if an AMP page must be served without the legacy theme.  
 
-#### AMP Customizer
+#### AMP Customizer for Reader mode
 
 When a Reader theme is selected, there will then be two versions of the Customizer available: the default Customizer for the active theme, and a Customizer for the AMP Reader theme. Since in Standard and Transitional modes only one theme is used, only one version of the customizer will be used. The AMP Customizer can be accessed via the Customize link in the admin bar on an AMP page or via the admin menu or the AMP settings screen. The fact the Customizer is currently editing the AMP version of the site is clearly displayed, along with a link to switch to the non-AMP main Customizer. The AMP Customizer opens with the “Tablet” device being selected for preview by default; this viewport corresponds to the screen size of modern smartphones and it doesn't make sense to default to preview the Desktop viewport size since the vast majority of visitors to AMP pages will be on mobile devices when Reader mode (or Transitional mode) is enabled.     
  
@@ -44,7 +44,7 @@ When the Legacy Reader theme is selected, there is only a single version Customi
 
 TODO: Screenshots   
 
-#### Loading
+#### Initialization in Reader Mode
 
 When a Reader theme is selected, a request for an AMP page will cause the Reader theme to be loaded _instead_ of the active theme. This is using the same logic the Customizer uses to switch themes during preview. An important implication of this is that if you have custom post types, taxonomies, blocks, or shortcodes—these must be registered in plugins instead of your theme in order for them to be available on AMP pages. It is already a best practice to do such registration in plugins, but WordPress does not enforce it. The plugin will soon also provide a theme scanning capability which will detect whether the active theme is doing any such registrations in order to warn you before activating a Reader theme (see https://github.com/ampproject/amp-wp/issues/4795).
 
