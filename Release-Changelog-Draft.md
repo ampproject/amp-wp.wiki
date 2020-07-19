@@ -70,7 +70,7 @@ add_filter( 'amp_reader_themes', function ( $reader_themes ) {
 
 ----
 
-For more, see https://github.com/ampproject/amp-wp/issues/2044, https://github.com/ampproject/amp-wp/issues/4560, https://github.com/ampproject/amp-wp/issues/4476, https://github.com/ampproject/amp-wp/issues/4708m https://github.com/ampproject/amp-wp/issues/4478, https://github.com/ampproject/amp-wp/issues/4708, https://github.com/ampproject/amp-wp/issues/4475, https://github.com/ampproject/amp-wp/issues/4475, https://github.com/ampproject/amp-wp/pull/4984, https://github.com/ampproject/amp-wp/issues/4784, https://github.com/ampproject/amp-wp/pull/5037, https://github.com/ampproject/amp-wp/pull/5019, https://github.com/ampproject/amp-wp/issues/5008, https://github.com/ampproject/amp-wp/pull/4999, https://github.com/ampproject/amp-wp/pull/5028, https://github.com/ampproject/amp-wp/pull/5060
+Issues and pull requests related to Reader mode: https://github.com/ampproject/amp-wp/issues/2044, https://github.com/ampproject/amp-wp/issues/4560, https://github.com/ampproject/amp-wp/issues/4476, https://github.com/ampproject/amp-wp/issues/4708m https://github.com/ampproject/amp-wp/issues/4478, https://github.com/ampproject/amp-wp/issues/4708, https://github.com/ampproject/amp-wp/issues/4475, https://github.com/ampproject/amp-wp/issues/4475, https://github.com/ampproject/amp-wp/pull/4984, https://github.com/ampproject/amp-wp/issues/4784, https://github.com/ampproject/amp-wp/pull/5037, https://github.com/ampproject/amp-wp/pull/5019, https://github.com/ampproject/amp-wp/issues/5008, https://github.com/ampproject/amp-wp/pull/4999, https://github.com/ampproject/amp-wp/pull/5028, https://github.com/ampproject/amp-wp/pull/5060
 
 ### Onboarding Wizard
 
@@ -116,7 +116,7 @@ add_filter( 'amp_mobile_user_agents', function( $user_agents ) {
 
 ----
 
-See https://github.com/ampproject/amp-wp/issues/4479, https://github.com/ampproject/amp-wp/pull/4796, https://github.com/ampproject/amp-wp/issues/4913, https://github.com/ampproject/amp-wp/pull/4987
+Issues and pull requests related to Mobile Redirection: https://github.com/ampproject/amp-wp/issues/4479, https://github.com/ampproject/amp-wp/pull/4796, https://github.com/ampproject/amp-wp/issues/4913, https://github.com/ampproject/amp-wp/pull/4987
 
 ### Developer Tools
 
@@ -147,7 +147,7 @@ add_filter(
 );
 ```   
 
-For more, see https://github.com/ampproject/amp-wp/issues/2673, https://github.com/ampproject/amp-wp/issues/4480, https://github.com/ampproject/amp-wp/pull/4955, https://github.com/ampproject/amp-wp/pull/4986
+Issues and pull requests related to toggling Developer Tools: https://github.com/ampproject/amp-wp/issues/2673, https://github.com/ampproject/amp-wp/issues/4480, https://github.com/ampproject/amp-wp/pull/4955, https://github.com/ampproject/amp-wp/pull/4986
 
 #### Developer Tools Validation Screens
 
@@ -184,7 +184,7 @@ When a plugin is suppressed, the plugin table will indicate when the plugin was 
 
 TODO: SCREENSHOT 
 
-See https://github.com/ampproject/amp-wp/issues/4477, https://github.com/ampproject/amp-wp/issues/3474, https://github.com/ampproject/amp-wp/pull/4657, https://github.com/ampproject/amp-wp/issues/5014, https://github.com/ampproject/amp-wp/pull/5040, https://github.com/ampproject/amp-wp/pull/4889, https://github.com/ampproject/amp-wp/pull/5009
+Issues and pull requests related to Plugin Suppression: https://github.com/ampproject/amp-wp/issues/4477, https://github.com/ampproject/amp-wp/issues/3474, https://github.com/ampproject/amp-wp/pull/4657, https://github.com/ampproject/amp-wp/issues/5014, https://github.com/ampproject/amp-wp/pull/5040, https://github.com/ampproject/amp-wp/pull/4889, https://github.com/ampproject/amp-wp/pull/5009
 
 ### Template Availability 
 
@@ -271,7 +271,7 @@ See https://github.com/ampproject/amp-wp/issues/4477, https://github.com/ampproj
 
 ### Removed
 
-* Eliminate the use of 'master' branch name and whitelist/blacklist terminology. Remove long-deprecated `AMP_Blacklist_Sanitizer`. https://github.com/ampproject/amp-wp/issues/4886, https://github.com/ampproject/amp-wp/pull/4887, https://github.com/ampproject/amp-wp/pull/4888, https://github.com/ampproject/amp-wp/pull/4892, https://github.com/ampproject/amp-wp/issues/4906, https://github.com/ampproject/amp-wp/pull/4907, https://github.com/ampproject/amp-wp/issues/4914, https://github.com/ampproject/amp-wp/pull/4915,  
+* Eliminate the use of 'master' branch name and whitelist/blacklist terminology. Remove long-deprecated `AMP_Blacklist_Sanitizer`. https://github.com/ampproject/amp-wp/issues/4886, https://github.com/ampproject/amp-wp/pull/4887, https://github.com/ampproject/amp-wp/pull/4888, https://github.com/ampproject/amp-wp/pull/4892, https://github.com/ampproject/amp-wp/issues/4906, https://github.com/ampproject/amp-wp/pull/4907, https://github.com/ampproject/amp-wp/issues/4914, https://github.com/ampproject/amp-wp/pull/4915
 * The `AMP_CUSTOMIZER_QUERY_VAR` constant.
 * The `active_callback` argument to `amp` theme support.
 
