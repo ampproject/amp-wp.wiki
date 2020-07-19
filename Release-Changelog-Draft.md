@@ -89,7 +89,7 @@ The AMP Settings screen has been completely rewritten to reuse the same componen
 
 There is also now a Settings link in the AMP admin bar menu.
 
-Here's how the settings screen looks now, though a few more tweaks are planned for 2.0 final: 
+Here's how the settings screen looks now, though a few more tweaks are planned for 2.0 final:
 
 ![Settings Screen](https://raw.githubusercontent.com/wiki/ampproject/amp-wp/images/settings-screen.png)
 
@@ -104,6 +104,10 @@ On the plugin settings screen, there is a new toggle for enabling automatic mobi
 When mobile redirection is enabled, **AMP-to-AMP linking** is automatically enabled. This ensures that navigating around the AMP version of the site will not result in the user constantly having to wait for a redirect from the non-AMP to the AMP version. To facilitate indicating which links should be rewritten to point to the AMP versions, an `amp_to_amp_linking_element_excluded` filter is added which allows opting out of AMP-to-AMP linking on a per-link basis; previously an array of all such link URLs had to be supplied via the `amp_to_amp_excluded_urls` filter. Any links which are excluded from AMP-to-AMP linking will automatically include `?noamp=mobile` added to them to prevent any possible undesirable redirection to the AMP version. See https://github.com/ampproject/amp-wp/issues/4913.
  
 In addition to AMP-to-AMP linking, the non-AMP version of the page now includes a `rel=alternate` link pointing to the AMP version alongside the existing `rel=amphtml` link.
+
+Footer Link on AMP Pages | Footer Link on Non-AMP Pages
+-------------------------|------------------------------
+![Mobile version switcher link on AMP](https://raw.githubusercontent.com/wiki/ampproject/amp-wp/images/mobile-switcher-link-from-amp.png) | ![Mobile version switcher link on non-AMP](https://raw.githubusercontent.com/wiki/ampproject/amp-wp/images/mobile-switcher-link-from-non-amp.png)
 
 #### Client-side vs Server-side Redirection
 
