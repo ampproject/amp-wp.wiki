@@ -24,7 +24,7 @@ The changes in v2.0 advance the capabilities of the official AMP plugin and they
 ----
 
 * **Expanded Reader Mode** with full-site coverage rather than being limited to singular posts and pages, template and design variations from selecting alternate themes, and support for standard WordPress features like nav menus, custom logo, and commenting.
-* **Onboarding Wizard and revamped **Settings Screen** which make configuring the plugin easier to understand.
+* **Onboarding Wizard and revamped Settings Screen** which make configuring the plugin easier to understand.
 * **Plugin Suppression** to provide administrators with a new option for how to deal with plugins that cause validation errors but turning them off during AMP responses.
 * **Mobile Redirection** to facilitate sites in Transitional/Reader modes which want to use AMP as the mobile version of the site.
 * **Improved Developer Tools**, allowing validation to be turned off for users who don't want it and improving validation workflow for users who do.
