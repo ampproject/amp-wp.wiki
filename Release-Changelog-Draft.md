@@ -179,10 +179,6 @@ Reviewed Removed Markup | Unreviewed Removed Markup | Invalid Markup Kept
 * Prevent automatically redirecting AMP pages with kept invalid markup to the non-AMP version when the authenticated user has Developer Tools enabled. https://github.com/ampproject/amp-wp/issues/4626, https://github.com/ampproject/amp-wp/pull/4796
 * Prevent other plugins from erroneously adding row actions and metaboxes to validation screens. https://github.com/ampproject/amp-wp/issues/4448, https://github.com/ampproject/amp-wp/pull/4534 
 
-Caption | Screenshot
---------|-----------
-Validated URL | ![Validation errors on validated URL screen](https://raw.githubusercontent.com/wiki/ampproject/amp-wp/images/validated-url-screen.png)
-
 ### Plugin Suppression
 
 Before v2.0, when users had a plugin that is not AMP compatible, the AMP plugin would flag the validation errors encountered, and the user would have the ability to suppress the output of the invalid markup. This had to be done on an error-by-error basis, which can be very tedious. Furthermore, this action would only prevent the invalid markup to be generated but other valid markup would be left in place, potentially resulting in half-broken plugin functionality on AMP pages. The possible resolutions were:
@@ -204,7 +200,7 @@ When a plugin is suppressed, as soon as it is determined an AMP page is being se
 
 When a plugin is suppressed, the Plugin Suppression table will indicate when the plugin was suppressed and who suppressed it. When the plugin has been updated since the time it was suppressed, this is also indicated, giving you a chance to see if the plugin changelog may have indicate the AMP incompatibility has been fixed or else that you can re-check the plugin for AMP incompatibilities.   
 
-👉 TODO: SCREENSHOT 
+ ![Plugin suppression table](https://raw.githubusercontent.com/wiki/ampproject/amp-wp/images/plugin-suppresion.png)
 
 Issues and pull requests related to Plugin Suppression: https://github.com/ampproject/amp-wp/issues/4477, https://github.com/ampproject/amp-wp/issues/3474, https://github.com/ampproject/amp-wp/pull/4657, https://github.com/ampproject/amp-wp/issues/5014, https://github.com/ampproject/amp-wp/pull/5040, https://github.com/ampproject/amp-wp/pull/4889, https://github.com/ampproject/amp-wp/pull/5009
 
