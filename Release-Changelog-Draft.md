@@ -168,6 +168,11 @@ The validation workflows and the presentation of validation information to users
 
 * Changing the status of a single validation error no longer causes all other validation errors to be marked as reviewed (i.e. removal of the orange unmoderated styling). A new “Reviewed” column is added to the validated URL screen next to the “Status” column so that the status (removed vs kept) can be manipulated independently from whether a validation error has been reviewed. https://github.com/ampproject/amp-wp/issues/3725, https://github.com/ampproject/amp-wp/pull/4382, https://github.com/ampproject/amp-wp/issues/4941, https://github.com/ampproject/amp-wp/pull/5000 ![Validation errors on validated URL screen](https://raw.githubusercontent.com/wiki/ampproject/amp-wp/images/validated-url-screen.png)
 * Validation status icons now use Dashicons rather than emoji and colorized versions of the AMP logo; the use of the logo was especially problematic for accessibility purposes and because the green version can be confused with the Jetpack logo. https://github.com/ampproject/amp-wp/issues/3726, https://github.com/ampproject/amp-wp/pull/4382, https://github.com/ampproject/amp-wp/issues/4940, https://github.com/ampproject/amp-wp/pull/4942
+
+Reviewed Removed Markup | Unreviewed Removed Markup | Invalid Markup Kept
+------------------------|---------------------------|--------------------
+![Reviewed removed markup](https://raw.githubusercontent.com/wiki/ampproject/amp-wp/images/admin-bar-valid-status.png) | ![Unreviewed removed markup](https://raw.githubusercontent.com/wiki/ampproject/amp-wp/images/admin-bar-warning-status.png) | ![Kept invalid markup](https://raw.githubusercontent.com/wiki/ampproject/amp-wp/images/admin-bar-invalid-status.png)
+
 * Theme and plugin versions are now included in determining whether a validated URL is stale.  https://github.com/ampproject/amp-wp/issues/3474, https://github.com/ampproject/amp-wp/pull/5031, https://github.com/ampproject/amp-wp/pull/4657
 * Expose fatal errors that occur while validating a URL. https://github.com/ampproject/amp-wp/issues/4580, https://github.com/ampproject/amp-wp/pull/4542
 * Suppress validation errors that may occur from fatal errors being displayed. https://github.com/ampproject/amp-wp/issues/4747, https://github.com/ampproject/amp-wp/pull/4746
