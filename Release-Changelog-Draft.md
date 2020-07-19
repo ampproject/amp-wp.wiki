@@ -186,7 +186,7 @@ TODO: SCREENSHOT
 
 Issues and pull requests related to Plugin Suppression: https://github.com/ampproject/amp-wp/issues/4477, https://github.com/ampproject/amp-wp/issues/3474, https://github.com/ampproject/amp-wp/pull/4657, https://github.com/ampproject/amp-wp/issues/5014, https://github.com/ampproject/amp-wp/pull/5040, https://github.com/ampproject/amp-wp/pull/4889, https://github.com/ampproject/amp-wp/pull/5009
 
-### Template Availability 
+### Mode Selection and Template Availability 
 
 * Decouple supported post types from whether all templates are supported. All templates can now be enabled to serve AMP, but specific post types can be still excluded from AMP. Additionally, a `amp_supportable_post_types` filter is introduced which allows you to add/remove which post types are even offered for being enabled as AMP, other than this being a fixed set of all `public` post types. https://github.com/ampproject/amp-wp/issues/5050, https://github.com/ampproject/amp-wp/issues/5050
 * Eliminate the use of `amp` theme support to programmatically force whether Standard or Transitional mode is active. The database option now controls the mode, with any `amp` theme support just informing the default value mode when first activating the plugin. https://github.com/ampproject/amp-wp/pull/5010
@@ -214,10 +214,6 @@ Issues and pull requests related to Plugin Suppression: https://github.com/amppr
 * Removed the notice about AMP not being available when editing a post if the user does not have the capability to enable AMP for the post. When shown to admins, notice is shown as info rather than warning. https://github.com/ampproject/amp-wp/issues/1864, https://github.com/ampproject/amp-wp/issues/4593, https://github.com/ampproject/amp-wp/pull/5010
 * Fix “Enable AMP” toggle doesn't work when custom fields advanced panel is enabled. https://github.com/ampproject/amp-wp/issues/4659, https://github.com/ampproject/amp-wp/pull/4689
 
-### Site Health
-
-* Set status for HTTPS status Site Health test to critical if `is_ssl()` returns false. https://github.com/ampproject/amp-wp/issues/4608, https://github.com/ampproject/amp-wp/pull/4948
-
 ### Sanitization and Conversion
 
 * Discontinue removing `sizes` attribute when converting `img` to `amp-img`. https://github.com/ampproject/amp-wp/issues/4606, https://github.com/ampproject/amp-wp/pull/4548, https://github.com/ampproject/amp-wp/pull/4622
@@ -228,6 +224,10 @@ Issues and pull requests related to Plugin Suppression: https://github.com/amppr
 
 * Fix parsing of class names like `w-1/3` as used in selectors like `.w-1\/3`, such as those used in TailwindCSS. https://github.com/ampproject/amp-wp/issues/4609, https://github.com/ampproject/amp-wp/pull/4610
 * Prevent sanitization of Customizer preview styles, eliminating the use of `allow_dirty_styles` and `allow_dirty_scripts` in favor of marking Customizer assets with `data-ampdevmode`. https://github.com/ampproject/amp-wp/pull/4977, https://github.com/ampproject/amp-wp/issues/4804, https://github.com/ampproject/amp-wp/issues/5006, https://github.com/ampproject/amp-wp/pull/5019
+
+### Site Health
+
+* Set status for HTTPS status Site Health test to critical if `is_ssl()` returns false. https://github.com/ampproject/amp-wp/issues/4608, https://github.com/ampproject/amp-wp/pull/4948
 
 ### AMP Spec
 
