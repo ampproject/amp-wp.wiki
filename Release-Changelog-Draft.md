@@ -174,6 +174,10 @@ The validation workflows and the presentation of validation information to users
 * Prevent automatically redirecting AMP pages with kept invalid markup to the non-AMP version when the authenticated user has Developer Tools enabled. https://github.com/ampproject/amp-wp/issues/4626, https://github.com/ampproject/amp-wp/pull/4796
 * Prevent other plugins from erroneously adding row actions and metaboxes to validation screens. https://github.com/ampproject/amp-wp/issues/4448, https://github.com/ampproject/amp-wp/pull/4534 
 
+Caption | Screenshot
+--------|-----------
+Validated URL | ![Validation errors on validated URL screen](https://raw.githubusercontent.com/wiki/ampproject/amp-wp/images/validated-url-screen.png)
+
 ### Plugin Suppression
 
 Before v2.0, when users had a plugin that is not AMP compatible, the AMP plugin would flag the validation errors encountered, and the user would have the ability to suppress the output of the invalid markup. This had to be done on an error-by-error basis, which can be very tedious. Furthermore, this action would only prevent the invalid markup to be generated but other valid markup would be left in place, potentially resulting in half-broken plugin functionality on AMP pages. The possible resolutions were:
