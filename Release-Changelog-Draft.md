@@ -206,9 +206,12 @@ Issues and pull requests related to Plugin Suppression: https://github.com/amppr
 
 ### Template Mode Selection and Template Availability 
 
-
-
 * Decouple supported post types from whether all templates are supported. All templates can now be enabled to serve AMP, but specific post types can be still excluded from AMP. Additionally, a `amp_supportable_post_types` filter is introduced which allows you to add/remove which post types are even offered for being enabled as AMP, other than this being a fixed set of all `public` post types. https://github.com/ampproject/amp-wp/issues/5050, https://github.com/ampproject/amp-wp/issues/5050
+
+Serve all templates as AMP | Serve select templates as AMP
+---------------------------|------------------------------
+![Serve all templates as AMP](https://raw.githubusercontent.com/wiki/ampproject/amp-wp/images/supported-templates-serve-all-as-amp.png) | ![Serve select templates as AMP](https://raw.githubusercontent.com/wiki/ampproject/amp-wp/images/supported-templates-serve-select-templates.png)
+
 * Eliminate the use of `amp` theme support to programmatically force whether Standard or Transitional mode is active. The database option now controls the mode, with any `amp` theme support just informing the default value mode when first activating the plugin. If you are doing `remove_theme_support('amp')` this will no longer disable AMP for the response. https://github.com/ampproject/amp-wp/pull/5010
 * Discontinue referring to the `amp` theme support `supported_templates` argument (and `amp_supportable_templates` filter) to force AMP to be enabled for `all` templates or for select templates. This flag is largely obsolete, as its only purpose now is to configure the initial behavior of the plugin once activated in that it can specify that all templates should have AMP enabled or rather a certain subset of templates should be supported. Once activated, the user can now override the enabled templates based on the site's needs. https://github.com/ampproject/amp-wp/issues/2724, https://github.com/ampproject/amp-wp/pull/5010
 * Similarly to the supported templates and `amp` theme support, post types now no longer depend on `amp` post type support to be added to be served as AMP. The post type support's sole purpose is just to ensure AMP is enabled by default for a post type. After plugin activation, regardless of whether `amp` support has been registered for a post type programmatically, the user can decide which post types should be enabled for AMP. https://github.com/ampproject/amp-wp/pull/5010
