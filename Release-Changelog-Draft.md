@@ -89,6 +89,10 @@ The AMP Settings screen has been completely rewritten to reuse the same componen
 
 There is also now a Settings link in the AMP admin bar menu.
 
+Here's how the settings screen looks now, though a few more tweaks are planned for 2.0 final: 
+
+![Settings Screen](https://raw.githubusercontent.com/wiki/ampproject/amp-wp/images/settings-screen.png)
+
 Issues and pull requests related to the Settings Screen: https://github.com/ampproject/amp-wp/issues/4704, https://github.com/ampproject/amp-wp/pull/4998, https://github.com/ampproject/amp-wp/issues/5015, https://github.com/ampproject/amp-wp/pull/5044, https://github.com/ampproject/amp-wp/issues/5046, https://github.com/ampproject/amp-wp/issues/5018, https://github.com/ampproject/amp-wp/pull/5049, https://github.com/ampproject/amp-wp/issues/5043, https://github.com/ampproject/amp-wp/issues/5020, https://github.com/ampproject/amp-wp/pull/5042, https://github.com/ampproject/amp-wp/pull/4993, https://github.com/ampproject/amp-wp/pull/5058, https://github.com/ampproject/amp-wp/pull/5059
 
 ### Mobile Redirection
