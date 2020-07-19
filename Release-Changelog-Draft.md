@@ -200,7 +200,7 @@ When a plugin is suppressed, as soon as it is determined an AMP page is being se
 
 When a plugin is suppressed, the Plugin Suppression table will indicate when the plugin was suppressed and who suppressed it. When the plugin has been updated since the time it was suppressed, this is also indicated, giving you a chance to see if the plugin changelog may have indicate the AMP incompatibility has been fixed or else that you can re-check the plugin for AMP incompatibilities.   
 
- ![Plugin suppression table](https://raw.githubusercontent.com/wiki/ampproject/amp-wp/images/plugin-suppresion.png)
+ ![Plugin suppression table](https://raw.githubusercontent.com/wiki/ampproject/amp-wp/images/plugin-suppression.png)
 
 Issues and pull requests related to Plugin Suppression: https://github.com/ampproject/amp-wp/issues/4477, https://github.com/ampproject/amp-wp/issues/3474, https://github.com/ampproject/amp-wp/pull/4657, https://github.com/ampproject/amp-wp/issues/5014, https://github.com/ampproject/amp-wp/pull/5040, https://github.com/ampproject/amp-wp/pull/4889, https://github.com/ampproject/amp-wp/pull/5009
 
