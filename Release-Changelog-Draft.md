@@ -297,8 +297,8 @@ Serve all templates as AMP | Serve select templates as AMP
 ### Removed
 
 * Eliminate the use of 'master' branch name and whitelist/blacklist terminology. Remove long-deprecated `AMP_Blacklist_Sanitizer`. https://github.com/ampproject/amp-wp/issues/4886, https://github.com/ampproject/amp-wp/pull/4887, https://github.com/ampproject/amp-wp/pull/4888, https://github.com/ampproject/amp-wp/pull/4892, https://github.com/ampproject/amp-wp/issues/4906, https://github.com/ampproject/amp-wp/pull/4907, https://github.com/ampproject/amp-wp/issues/4914, https://github.com/ampproject/amp-wp/pull/4915
-* Removed the unused `AMP_CUSTOMIZER_QUERY_VAR` constant (as `amp_get_slug()` should be used instead).
-* Removed the long-deprecated `active_callback` argument to `amp` theme support.
+* Remove the unused `AMP_CUSTOMIZER_QUERY_VAR` constant (as `amp_get_slug()` should be used instead).
+* Remove the long-deprecated `active_callback` argument to `amp` theme support.
 
 ## Props
 
