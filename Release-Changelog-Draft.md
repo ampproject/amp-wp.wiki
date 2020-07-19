@@ -34,7 +34,9 @@ In the AMP Customizer, you can assign the same nav menus used in your active the
  
 When the “Legacy” Reader theme is selected, there is only a single version of the Customizer is available; the AMP panel in the Customizer here remains for making changes to the appearance of the legacy post templates.  
 
-👉 TODO: Screenshots   
+Non-AMP Customizer | AMP Customizer
+-------------------|----------------
+![Non-AMP Customizer](https://raw.githubusercontent.com/wiki/ampproject/amp-wp/images/non-amp-customizer.png) | ![AMP Customizer](https://raw.githubusercontent.com/wiki/ampproject/amp-wp/images/amp-customizer.png)
 
 #### Initialization in Reader Mode
 
