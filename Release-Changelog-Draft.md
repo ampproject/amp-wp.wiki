@@ -311,3 +311,21 @@ Thanks to the many contributors who made this release possible through work on d
 You can also install the `amp.zip` build linked below by [uploading it in the WordPress admin](https://wordpress.org/support/article/plugins-add-new-screen/#upload-plugins).
 
 <!--To install as a Git submodule, consider [2.0.0-beta1-built](https://github.com/ampproject/amp-wp/releases/tag/2.0.0-beta1-built).-->
+
+----
+
+# Drafted Announcement Tweets
+
+1. Contributors to the AMP plugin for WordPress are excited to announce the v2.0.0-beta1 prerelease! Please test and provide feedback. This major release greatly increases user friendliness with new capabilities and enhancements detailed in the release notes: https://github.com/ampproject/amp-wp/releases/tag/2.0.0-beta1
+
+2. Reader mode is now able to serve AMP across all templates of a site (not just singular posts/pages); select from various themes with long-requested features like nav menus, custom logos, commenting, etc.
+ 
+Default Reader themes | AMP Customizer
+------------------|---------------
+![Reader Theme Grid](https://raw.githubusercontent.com/wiki/ampproject/amp-wp/images/reader-theme-grid.png) | ![AMP Customizer](https://raw.githubusercontent.com/wiki/ampproject/amp-wp/images/amp-customizer.png)
+
+1. Expanded Reader Mode with full-site coverage (rather than being limited to singular posts and pages as in legacy Reader mode), template and design variations from selecting alternate themes to better match your site's brand, and support for standard WordPress features like nav menus, custom logo, and commenting.
+1. Onboarding Wizard and revamped Settings Screen which make configuring the plugin more intuitive, explaining the three template modes (Standard, Transitional, Reader), and indicating which may work best for the site and for the user's technical ability.
+1. Plugin Suppression to provide administrators with a new option for how to deal with plugins that cause validation errors but turning the selected plugins off during AMP responses.
+1. Mobile Redirection to facilitate sites in Transitional/Reader modes where AMP intended to be used as the mobile version of the site.
+1. Improved Developer Tools allowing validation to be turned off for users who don't want it and improving validation workflow for users who do.
