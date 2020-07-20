@@ -210,7 +210,7 @@ Issues and pull requests related to Plugin Suppression: https://github.com/amppr
 
 ### Template Mode Selection and Template Availability 
 
-* Decouple supported post types from whether all templates are supported. All templates can now be enabled to serve AMP, but specific post types can be still excluded from AMP. Additionally, a `amp_supportable_post_types` filter is introduced which allows you to add/remove which post types are even offered for being enabled as AMP, other than this being a fixed set of all `public` post types. https://github.com/ampproject/amp-wp/issues/5050, https://github.com/ampproject/amp-wp/issues/5050
+* Decouple supported post types from whether all templates are supported. All templates can now be enabled to serve AMP, but specific post types can be still excluded from AMP. Additionally, a `amp_supportable_post_types` filter is introduced which allows you to add/remove which post types are even offered for being enabled as AMP, other than this being a fixed set of all `public` post types. https://github.com/ampproject/amp-wp/issues/5050, https://github.com/ampproject/amp-wp/pull/5053
 
 Serve all templates as AMP | Serve select templates as AMP
 ---------------------------|------------------------------
