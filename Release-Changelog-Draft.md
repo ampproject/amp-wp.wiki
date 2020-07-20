@@ -318,31 +318,41 @@ You can also install the `amp.zip` build linked below by [uploading it in the Wo
 
 # Drafted Announcement Tweets
 
-1. Contributors to the AMP plugin for WordPress are excited to announce the v2.0.0-beta1 prerelease! Please test and provide feedback. This major release greatly increases user friendliness with new capabilities and enhancements detailed in the release notes: https://github.com/ampproject/amp-wp/releases/tag/2.0.0-beta1
+Contributors to the AMP plugin for WordPress are excited to announce the v2.0.0-beta1 prerelease! Please test and provide feedback. This major release greatly increases user friendliness with new capabilities and enhancements detailed in the release notes: https://github.com/ampproject/amp-wp/releases/tag/2.0.0-beta1
 
-2. Reader mode is now able to serve AMP across all templates of a site (not just singular posts/pages); various themes are available with long-requested features like nav menus, custom logos, design customizations, commenting, etc.
+----
+
+Reader mode is now able to serve AMP across all templates of a site (not just singular posts/pages); various themes are available with long-requested features like nav menus, custom logos, design customizations, commenting, etc.
  
 Default Reader themes | AMP Customizer
 ------------------|---------------
 ![Reader Theme Grid](https://raw.githubusercontent.com/wiki/ampproject/amp-wp/images/reader-theme-grid.png) | ![AMP Customizer](https://raw.githubusercontent.com/wiki/ampproject/amp-wp/images/amp-customizer.png)
 
-3. A new onboarding wizard guides users through configuring the plugin, helping pick the best template mode given the site's active theme and the user's technical experience, and ensuring the user understands the selected configuration.
+----
+
+A new onboarding wizard guides users through configuring the plugin, helping pick the best template mode given the site's active theme and the user's technical experience, and ensuring the user understands the selected configuration.
 
 Technical Question | Template Mode Selection | Summary | Done 
 -------------------|-------------------------|---------|-----
 | ![Onboarding Wizard Technical Question](https://raw.githubusercontent.com/wiki/ampproject/amp-wp/images/onboarding-wizard-technical-question.png) | ![Onboarding Wizard Template Mode Selection](https://raw.githubusercontent.com/wiki/ampproject/amp-wp/images/onboarding-wizard-template-mode-selection.png) | ![Onboarding Wizard Summary](https://raw.githubusercontent.com/wiki/ampproject/amp-wp/images/onboarding-wizard-summary.png) | Done | ![Onboarding Wizard Done](https://raw.githubusercontent.com/wiki/ampproject/amp-wp/images/onboarding-wizard-done.png)
 
-4. Mobile redirection functionality allows sites in Transitional/Reader modes to use AMP as the mobile version of the site. (Reminder that AMP no longer stands for "Accelerated Mobile Pages", but it still improves mobile UX the most.)
+----
+
+Mobile redirection functionality allows sites in Transitional/Reader modes to use AMP as the mobile version of the site. (Reminder that AMP no longer stands for "Accelerated Mobile Pages", but it still improves mobile UX the most.)
 
 Mobile Redirection Toggle | Mobile Version Switcher Link
 --------------------------|-----------------------------
 ![Mobile redirection toggle](https://raw.githubusercontent.com/wiki/ampproject/amp-wp/images/mobile-redirection-toggle.png) | ![Mobile version switcher link on AMP](https://raw.githubusercontent.com/wiki/ampproject/amp-wp/images/mobile-switcher-link-from-amp.png)
 
-5. Plugin suppression provides administrators with a new option for how to deal with plugins that cause validation errors but turning the selected plugins off during AMP responses.
+----
+
+Plugin suppression provides administrators with a new option for how to deal with plugins that cause validation errors but turning the selected plugins off during AMP responses.
 
 ![Plugin suppression table](https://raw.githubusercontent.com/wiki/ampproject/amp-wp/images/plugin-suppression.png)
 
-6. Improved Developer Tools allowing validation to be turned off for users who don't want it and improving validation workflow for users who do.
+----
+
+Improved Developer Tools allowing validation to be turned off for users who don't want it and improving validation workflow for users who do.
 
 Developer Tools Toggle | Dev Tools Turned Off | Dev Tools Turned On | Validated URL Screen
 -----------------------|----------------------|---------------------|---------------------
