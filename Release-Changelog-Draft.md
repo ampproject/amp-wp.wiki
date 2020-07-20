@@ -137,6 +137,8 @@ Before v2.0, the AMP plugin Developer Tools were enabled for all users who have 
 
 Developer Tools are now limited to being available to administrators by default. This means that when a user with another role (e.g. author) edits a post, they will no longer be presented with AMP validation error notices. Additionally, there will not be additional latency to wait for a loopback request to be performed to obtain the validation results. Users with Developer Tools disabled will no longer see the "Validated URLs" or "Error Index" admin menu items, and they will no longer be told of the AMP validation status in the admin bar when viewing an AMP. When a user goes through the onboarding wizard and they indicate they don't have technical experience, then Developer Tools will be turned off for them.
 
+![Developer Tools Toggle](https://raw.githubusercontent.com/wiki/ampproject/amp-wp/images/developer-tools-toggle.png)
+
 Developer Tools are now _available_ in Reader mode whereas before they were disabled. The feedback we have received is that most users do not wish to see the validation error notices because they don't have the desire or ability to fix the issues. Administrators, in contrast, are able to deactivate plugins which are causing validation errors, or upload new plugins which fix the AMP incompatibilities. Administrators who do not wish to see validation errors can also turn off Developer Tools in their user profile. Notice that when Developer Tools are turned off, the plugin will soon still perform validation in the background and alert administrators even who have Developer Tools turned off via Site Health; for more see https://github.com/ampproject/amp-wp/issues/1756.
 
 Admin bar with Dev Tools turned off | Admin bar with Dev Tools turned on
@@ -202,7 +204,7 @@ When a plugin is suppressed, as soon as it is determined an AMP page is being se
 
 When a plugin is suppressed, the Plugin Suppression table will indicate when the plugin was suppressed and who suppressed it. When the plugin has been updated since the time it was suppressed, this is also indicated, giving you a chance to see if the plugin changelog may have indicate the AMP incompatibility has been fixed or else that you can re-check the plugin for AMP incompatibilities.   
 
- ![Plugin suppression table](https://raw.githubusercontent.com/wiki/ampproject/amp-wp/images/plugin-suppression.png)
+![Plugin suppression table](https://raw.githubusercontent.com/wiki/ampproject/amp-wp/images/plugin-suppression.png)
 
 Issues and pull requests related to Plugin Suppression: https://github.com/ampproject/amp-wp/issues/4477, https://github.com/ampproject/amp-wp/issues/3474, https://github.com/ampproject/amp-wp/pull/4657, https://github.com/ampproject/amp-wp/issues/5014, https://github.com/ampproject/amp-wp/pull/5040, https://github.com/ampproject/amp-wp/pull/4889, https://github.com/ampproject/amp-wp/pull/5009
 
@@ -318,14 +320,30 @@ You can also install the `amp.zip` build linked below by [uploading it in the Wo
 
 1. Contributors to the AMP plugin for WordPress are excited to announce the v2.0.0-beta1 prerelease! Please test and provide feedback. This major release greatly increases user friendliness with new capabilities and enhancements detailed in the release notes: https://github.com/ampproject/amp-wp/releases/tag/2.0.0-beta1
 
-2. Reader mode is now able to serve AMP across all templates of a site (not just singular posts/pages); select from various themes with long-requested features like nav menus, custom logos, commenting, etc.
+2. Reader mode is now able to serve AMP across all templates of a site (not just singular posts/pages); various themes are available with long-requested features like nav menus, custom logos, design customizations, commenting, etc.
  
 Default Reader themes | AMP Customizer
 ------------------|---------------
 ![Reader Theme Grid](https://raw.githubusercontent.com/wiki/ampproject/amp-wp/images/reader-theme-grid.png) | ![AMP Customizer](https://raw.githubusercontent.com/wiki/ampproject/amp-wp/images/amp-customizer.png)
 
-1. Expanded Reader Mode with full-site coverage (rather than being limited to singular posts and pages as in legacy Reader mode), template and design variations from selecting alternate themes to better match your site's brand, and support for standard WordPress features like nav menus, custom logo, and commenting.
-1. Onboarding Wizard and revamped Settings Screen which make configuring the plugin more intuitive, explaining the three template modes (Standard, Transitional, Reader), and indicating which may work best for the site and for the user's technical ability.
-1. Plugin Suppression to provide administrators with a new option for how to deal with plugins that cause validation errors but turning the selected plugins off during AMP responses.
-1. Mobile Redirection to facilitate sites in Transitional/Reader modes where AMP intended to be used as the mobile version of the site.
-1. Improved Developer Tools allowing validation to be turned off for users who don't want it and improving validation workflow for users who do.
+3. A new onboarding wizard guides users through configuring the plugin, helping pick the best template mode given the site's active theme and the user's technical experience, and ensuring the user understands the selected configuration.
+
+Technical Question | Template Mode Selection | Summary | Done 
+-------------------|-------------------------|---------|-----
+| ![Onboarding Wizard Technical Question](https://raw.githubusercontent.com/wiki/ampproject/amp-wp/images/onboarding-wizard-technical-question.png) | ![Onboarding Wizard Template Mode Selection](https://raw.githubusercontent.com/wiki/ampproject/amp-wp/images/onboarding-wizard-template-mode-selection.png) | ![Onboarding Wizard Summary](https://raw.githubusercontent.com/wiki/ampproject/amp-wp/images/onboarding-wizard-summary.png) | Done | ![Onboarding Wizard Done](https://raw.githubusercontent.com/wiki/ampproject/amp-wp/images/onboarding-wizard-done.png)
+
+4. Mobile redirection functionality allows sites in Transitional/Reader modes to use AMP as the mobile version of the site. (Reminder that AMP no longer stands for "Accelerated Mobile Pages", but it still improves mobile UX the most.)
+
+Mobile Redirection Toggle | Mobile Version Switcher Link
+--------------------------|-----------------------------
+![Mobile redirection toggle](https://raw.githubusercontent.com/wiki/ampproject/amp-wp/images/mobile-redirection-toggle.png) | ![Mobile version switcher link on AMP](https://raw.githubusercontent.com/wiki/ampproject/amp-wp/images/mobile-switcher-link-from-amp.png)
+
+5. Plugin suppression provides administrators with a new option for how to deal with plugins that cause validation errors but turning the selected plugins off during AMP responses.
+
+![Plugin suppression table](https://raw.githubusercontent.com/wiki/ampproject/amp-wp/images/plugin-suppression.png)
+
+6. Improved Developer Tools allowing validation to be turned off for users who don't want it and improving validation workflow for users who do.
+
+Developer Tools Toggle | Dev Tools Turned Off | Dev Tools Turned On | Validated URL Screen
+-----------------------|----------------------|---------------------|---------------------
+![Developer Tools Toggle](https://raw.githubusercontent.com/wiki/ampproject/amp-wp/images/developer-tools-toggle.png) | ![AMP Admin Bar when Dev Tools turned off](https://raw.githubusercontent.com/wiki/ampproject/amp-wp/images/admin-bar-on-amp-page-with-dev-tools-turned-off.png) | ![AMP Admin Bar when Dev Tools turned on](https://raw.githubusercontent.com/wiki/ampproject/amp-wp/images/admin-bar-on-amp-page-with-dev-tools-turned-on.png) | ![Validation errors on validated URL screen](https://raw.githubusercontent.com/wiki/ampproject/amp-wp/images/validated-url-screen.png)
