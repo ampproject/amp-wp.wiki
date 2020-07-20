@@ -334,7 +334,7 @@ A new onboarding wizard guides users through configuring the plugin, helping pic
 
 Technical Question | Template Mode Selection | Summary | Done 
 -------------------|-------------------------|---------|-----
-| ![Onboarding Wizard Technical Question](https://raw.githubusercontent.com/wiki/ampproject/amp-wp/images/onboarding-wizard-technical-question.png) | ![Onboarding Wizard Template Mode Selection](https://raw.githubusercontent.com/wiki/ampproject/amp-wp/images/onboarding-wizard-template-mode-selection.png) | ![Onboarding Wizard Summary](https://raw.githubusercontent.com/wiki/ampproject/amp-wp/images/onboarding-wizard-summary.png) | Done | ![Onboarding Wizard Done](https://raw.githubusercontent.com/wiki/ampproject/amp-wp/images/onboarding-wizard-done.png)
+| ![Onboarding Wizard Technical Question](https://raw.githubusercontent.com/wiki/ampproject/amp-wp/images/onboarding-wizard-technical-question.png) | ![Onboarding Wizard Template Mode Selection](https://raw.githubusercontent.com/wiki/ampproject/amp-wp/images/onboarding-wizard-template-mode-selection.png) | ![Onboarding Wizard Summary](https://raw.githubusercontent.com/wiki/ampproject/amp-wp/images/onboarding-wizard-summary.png) | ![Onboarding Wizard Done](https://raw.githubusercontent.com/wiki/ampproject/amp-wp/images/onboarding-wizard-done.png)
 
 ----
 
