@@ -12,7 +12,7 @@ The key highlighted features in this release include:
 
 * Introduce ability to copy theme mods (i.e. settings), such as the logo, header, background, custom CSS, nav menu location assignments, and others, from the Active theme to the Reader theme in the AMP Customizer. The functionality allows importing a subset of the settings from the Active theme. The imported settings are applied in the Customizer preview to ensure the modifications are appropriate prior to publishing them. Whenever subsequent changes are made to these settings in the Active theme the import mechanism is enabled to allow the updated settings to be imported to the Reader theme. https://github.com/ampproject/amp-wp/issues/5039, https://github.com/ampproject/amp-wp/issues/5137, https://github.com/ampproject/amp-wp/pull/5041
 * Allow using child theme of selected Reader theme as the primary active theme. https://github.com/ampproject/amp-wp/issues/5077, https://github.com/ampproject/amp-wp/pull/5080
-* Ensure that “Leave a Comment” link in Legacy Reader mode will direct user to to non-AMP version if mobile redirection is enabled. https://github.com/ampproject/amp-wp/issues/4968, https://github.com/ampproject/amp-wp/pull/5088
+* Ensure that the “Leave a Comment” link in Legacy Reader mode will direct users to to non-AMP version if mobile redirection is enabled. https://github.com/ampproject/amp-wp/issues/4968, https://github.com/ampproject/amp-wp/pull/5088
 * Disable CSS tree shaking and CSS limit in Customizer preview. This applies to Standard mode and in the AMP Customizer for Reader mode. https://github.com/ampproject/amp-wp/issues/5104, https://github.com/ampproject/amp-wp/pull/5105
 * Keep non-AMP Customizer link referencing the currently-previewed URL. https://github.com/ampproject/amp-wp/pull/5107
 * Improve presentation of selected AMP Reader theme on the Themes screen, showing it as active alongside the Active theme. Prevent accidental deletion of the selected Reader theme. https://github.com/ampproject/amp-wp/pull/5076
@@ -32,7 +32,7 @@ The key highlighted features in this release include:
 
 ### Plugin Suppression
 
-* Allow any active plugin to be suppressed without necessitating a validation error from first being detected. This ensures Plugin Suppression section appears consistently on the settings screen, and users will be able to suppress plugins even when Developer Tools are turned off. Also improve the design of the plugins table. https://github.com/ampproject/amp-wp/issues/5126, https://github.com/ampproject/amp-wp/pull/5133
+* Allow any active plugin to be suppressed instead of only those which have introduced validation issues. This ensures that the Plugin Suppression section appears consistently on the settings screen, and users will be able to suppress plugins even when Developer Tools are turned off. Also improve the design of the plugins table. https://github.com/ampproject/amp-wp/issues/5126, https://github.com/ampproject/amp-wp/pull/5133
 
 ### Embeds
 
