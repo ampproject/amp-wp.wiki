@@ -1,6 +1,6 @@
 This is the second beta pre-release for v2.0. For an in-depth overview of the changes in v2.0 as a whole, please see the [v2.0.0-beta1 release notes](https://github.com/ampproject/amp-wp/releases/tag/2.0.0-beta1).
 
-Since the first beta, an additional [23 issues](https://github.com/ampproject/amp-wp/issues?q=is%3Aissue+milestone%3Av2.0+closed%3A2020-07-20T18%3A00%3A00Z..2020-08-01T01%3A00%3A00) have been closed and [27 pull requests](https://github.com/ampproject/amp-wp/pulls?q=milestone%3Av2.0+is%3Amerged+-label%3Adependencies+merged%3A2020-07-20T18%3A01%3A00Z..2020-08-01T01%3A00%3A00) have been merged.
+Since the first beta, an additional [23 issues](https://github.com/ampproject/amp-wp/issues?q=is%3Aissue+milestone%3Av2.0+closed%3A2020-07-20T18%3A00%3A00Z..2020-08-01T03%3A30%3A00) have been closed and [29 pull requests](https://github.com/ampproject/amp-wp/pulls?q=milestone%3Av2.0+is%3Amerged+-label%3Adependencies+merged%3A2020-07-20T18%3A01%3A00Z..2020-08-01T03%3A30%3A00) have been merged.
 
 Please [report](https://github.com/ampproject/amp-wp/issues/new/choose) any [issues](https://github.com/ampproject/amp-wp/issues) you encounter while testing! **The scheduled release date for v2.0 is August 18th.**
 
@@ -10,7 +10,7 @@ The key highlighted features in this release include:
 
 ### Reader Mode
 
-* Introduce ability to copy theme mods (i.e. settings), such as the logo, header, background, custom CSS, nav menu location assignments, and others, from the Active theme to the Reader theme in the AMP Customizer. The functionality allows importing a subset of the settings from the Active theme. The imported settings are applied in the Customizer preview to ensure the modifications are appropriate prior to publishing them. Whenever subsequent changes are made to these settings in the Active theme the import mechanism is enabled to allow the updated settings to be imported to the Reader theme. https://github.com/ampproject/amp-wp/issues/5039, https://github.com/ampproject/amp-wp/issues/5137, https://github.com/ampproject/amp-wp/pull/5041
+* Introduce ability to copy theme settings (including logo, header, background, custom CSS, nav menu location assignments) from the Active theme to the Reader theme in the AMP Customizer. The functionality allows importing a subset of the settings from the Active theme. The imported settings are applied in the Customizer preview to ensure the modifications are appropriate prior to publishing them. Whenever subsequent changes are made to these settings in the Active theme the import mechanism is enabled to allow the updated settings to be imported to the Reader theme. https://github.com/ampproject/amp-wp/issues/5039, https://github.com/ampproject/amp-wp/issues/5137, https://github.com/ampproject/amp-wp/pull/5041
 * Allow using child theme of selected Reader theme as the primary active theme. https://github.com/ampproject/amp-wp/issues/5077, https://github.com/ampproject/amp-wp/pull/5080
 * Ensure that the “Leave a Comment” link in Legacy Reader mode will direct users to to non-AMP version if mobile redirection is enabled. https://github.com/ampproject/amp-wp/issues/4968, https://github.com/ampproject/amp-wp/pull/5088
 * Disable CSS tree shaking and CSS limit in Customizer preview. This applies to Standard mode and in the AMP Customizer for Reader mode. https://github.com/ampproject/amp-wp/issues/5104, https://github.com/ampproject/amp-wp/pull/5105
@@ -29,6 +29,7 @@ The key highlighted features in this release include:
 * Add REST preloading for settings screen and wizard, reducing the load time for accessing these screens. https://github.com/ampproject/amp-wp/issues/5114, https://github.com/ampproject/amp-wp/pull/5118
 * Eliminate obsolete re-validation when switching template modes. https://github.com/ampproject/amp-wp/pull/5100
 * Compress reader mode theme screenshots. https://github.com/ampproject/amp-wp/pull/5071
+* Ensure settings screen and onboarding wizard can be updated on readonly filesystems. https://github.com/ampproject/amp-wp/pull/5142, https://github.com/ampproject/amp-wp/pull/5143
 
 ### Plugin Suppression
 
