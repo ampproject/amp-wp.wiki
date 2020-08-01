@@ -58,7 +58,7 @@ The key highlighted features in this release include:
 
 * Add PHP Compatibility testing to external libraries and use PSR-12 as baseline standard. https://github.com/ampproject/amp-wp/issues/4655, https://github.com/ampproject/amp-wp/issues/5084, https://github.com/ampproject/amp-wp/pull/5085
 
-## AMP Validator Spec Updates
+### AMP Validator Spec Updates
 
 * Update amphtml validator spec to commit 3aa007a (spec file rev 1060). https://github.com/ampproject/amp-wp/pull/5075
 
