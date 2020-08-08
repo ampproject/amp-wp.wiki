@@ -1,4 +1,4 @@
-This is the third beta pre-release for v2.0. For an in-depth overview of the changes in v2.0 as a whole, please see the [v2.0.0-beta1 release notes](https://github.com/ampproject/amp-wp/releases/tag/2.0.0-beta1) as well the notes for [v2.0.0-beta2](https://github.com/ampproject/amp-wp/releases/tag/2.0.0-beta2).
+This is the third beta pre-release for v2.0. For an in-depth overview of the changes in v2.0 as a whole, please see the [v2.0.0-beta1 release notes](https://github.com/ampproject/amp-wp/releases/tag/2.0.0-beta1) as well the [v2.0.0-beta2 changelog](https://github.com/ampproject/amp-wp/releases/tag/2.0.0-beta2).
 
 Since the second beta, an additional [13 issues](https://github.com/ampproject/amp-wp/issues?q=is%3Aissue+milestone%3Av2.0+closed%3A2020-08-01T03%3A30%3A00Z..2020-08-08T05%3A00%3A00Z) have been closed and [17 pull requests](https://github.com/ampproject/amp-wp/pulls?q=milestone%3Av2.0+is%3Amerged+-label%3Adependencies+merged%3A2020-08-01T03%3A30%3A00Z..2020-08-08T05%3A00%3A00Z) have been merged. For what is left to do in this release, see the [2.0 milestone](https://github.com/ampproject/amp-wp/milestone/28).
 
@@ -10,58 +10,54 @@ The key highlighted features in this release include:
 
 ### Reader Mode
 
-* Introduce ability to copy theme-specific settings (including logo, header, background image, colors, custom CSS, nav menu location assignments, etc.) from the Active theme to the Reader theme in the AMP Customizer. The functionality allows importing a subset of the settings from the Active theme. The imported settings are applied in the Customizer preview to ensure the modifications are appropriate prior to publishing them. Whenever subsequent changes are made to these settings in the Active theme the import mechanism is enabled to allow the updated settings to be imported to the Reader theme. https://github.com/ampproject/amp-wp/issues/5039, https://github.com/ampproject/amp-wp/issues/5137, https://github.com/ampproject/amp-wp/pull/5041
-* Allow using child theme of selected Reader theme as the primary active theme. https://github.com/ampproject/amp-wp/issues/5077, https://github.com/ampproject/amp-wp/pull/5080
-* Ensure that the “Leave a Comment” link in Legacy Reader mode will direct users to to non-AMP version if mobile redirection is enabled. https://github.com/ampproject/amp-wp/issues/4968, https://github.com/ampproject/amp-wp/pull/5088
-* Disable CSS tree shaking and CSS limit in Customizer preview. This applies to Standard mode and in the AMP Customizer for Reader mode. https://github.com/ampproject/amp-wp/issues/5104, https://github.com/ampproject/amp-wp/pull/5105
-* Keep non-AMP Customizer link referencing the currently-previewed URL. https://github.com/ampproject/amp-wp/pull/5107
-* Improve presentation of selected AMP Reader theme on the Themes screen, showing it as active alongside the Active theme. Prevent accidental deletion of the selected Reader theme. https://github.com/ampproject/amp-wp/pull/5076
+* Fall back to using Legacy theme if theme chosen for Reader mode was deleted. Show warning on AMP Settings screen and Themes screen. https://github.com/ampproject/amp-wp/issues/5136, https://github.com/ampproject/amp-wp/pull/5159
+* Ensure that a chosen Reader theme which was made available via the `amp_reader_themes` filter will continue to appear in the list of Reader themes (and be selected) even when this filter is removed. Add placeholder icons when no theme screenshots are available, and use the theme's own screenshot for Reader mode mobile preview if no other screenshot is available. https://github.com/ampproject/amp-wp/issues/5070, https://github.com/ampproject/amp-wp/pull/5159
+* Switch to AMP Legacy theme if the previously selected Reader theme is now the active theme for the site. https://github.com/ampproject/amp-wp/issues/5102, https://github.com/ampproject/amp-wp/pull/5170
 
 ### Settings Screen and Onboarding Wizard
 
-* Make template mode and reader theme sections more compact. Use drawers for template modes and Reader themes. Display Reader themes in carousel on settings screen. Eliminate top-level Advanced drawer in favor of an Advanced heading. https://github.com/ampproject/amp-wp/issues/5017, https://github.com/ampproject/amp-wp/pull/5067
-* Direct users who select a Reader theme in the onboarding wizard to finish their journey in the AMP Customizer so that the relevant settings can be imported from the active theme. https://github.com/ampproject/amp-wp/issues/5045, https://github.com/ampproject/amp-wp/pull/5092
-* Dynamically add the "Theme Selection" step in the onboarding wizard if Reader mode is selected. https://github.com/ampproject/amp-wp/issues/5086, https://github.com/ampproject/amp-wp/pull/5123
-* Update onboarding wizard stepper design elements. https://github.com/ampproject/amp-wp/issues/5127, https://github.com/ampproject/amp-wp/pull/5128
-* Improve copy on settings screen and onboarding wizard. https://github.com/ampproject/amp-wp/issues/4684, https://github.com/ampproject/amp-wp/issues/4871, https://github.com/ampproject/amp-wp/pull/5116, https://github.com/ampproject/amp-wp/issues/5124, https://github.com/ampproject/amp-wp/pull/5125
-* Tighten up the overall design of the onboarding wizard. https://github.com/ampproject/amp-wp/issues/5082, https://github.com/ampproject/amp-wp/pull/5092
-* Prevent non-installable Reader theme from incorrectly being listed as available. https://github.com/ampproject/amp-wp/issues/5048, https://github.com/ampproject/amp-wp/pull/5139
-* Add REST preloading for settings screen and wizard, reducing the load time for accessing these screens. https://github.com/ampproject/amp-wp/issues/5114, https://github.com/ampproject/amp-wp/pull/5118
-* Eliminate obsolete re-validation when switching template modes. https://github.com/ampproject/amp-wp/pull/5100
-* Compress reader mode theme screenshots. https://github.com/ampproject/amp-wp/pull/5071
-* Ensure settings screen and onboarding wizard can be updated on readonly filesystems. https://github.com/ampproject/amp-wp/pull/5142, https://github.com/ampproject/amp-wp/pull/5143
+* Fix possible JS error raised for `themes.find` not being a function. Improve handling of polyfilled assets (and improve handling of Reader themes data). https://github.com/ampproject/amp-wp/issues/5147, https://github.com/ampproject/amp-wp/pull/5164
+* Update copy of onboarding flow last step. https://github.com/ampproject/amp-wp/issues/5148, https://github.com/ampproject/amp-wp/pull/5149
 
-### Plugin Suppression
+### Styling
 
-* Allow any active plugin to be suppressed instead of only those which have introduced validation issues. This ensures that the Plugin Suppression section appears consistently on the settings screen, and users will be able to suppress plugins even when Developer Tools are turned off. Also improve the design of the plugins table. https://github.com/ampproject/amp-wp/issues/5126, https://github.com/ampproject/amp-wp/pull/5133
+* Improve styling of Plugin Suppression UI. https://github.com/ampproject/amp-wp/issues/5145, https://github.com/ampproject/amp-wp/pull/5158
 
 ### Embeds
 
-* Prevent `gallery` shortcodes form unexpectedly showing as carousels by default in Transitional/Standard mode (and when a Reader theme is selected). Allow gallery carousel to be turned off in legacy Reader mode, where it remains enabled by default. Prevent block validation errors from occurring when deactivating AMP plugin. Fix captions in carousel which contain markup. https://github.com/ampproject/amp-wp/issues/4774, https://github.com/ampproject/amp-wp/pull/4775
-* Remove obsolete Vine and Hulu embed handlers. https://github.com/ampproject/amp-wp/issues/4673, https://github.com/ampproject/amp-wp/issues/5072, https://github.com/ampproject/amp-wp/pull/5073
-* Add missing context element for XPath when processing video shortcodes in Text widgets. https://github.com/ampproject/amp-wp/issues/5066, https://github.com/ampproject/amp-wp/pull/5074
-* Fix TikTok test. https://github.com/ampproject/amp-wp/pull/5094
+* 
 
 ### CSS
 
-* Update PHP-CSS-Parser library to prevent `var()` functions inside of `rgba()` from being dropped. https://github.com/ampproject/amp-wp/issues/5023, https://github.com/ampproject/amp-wp/pull/5081
+* 
 
 ### Schema.org Metadata
 
-* Supply `ImageObject` type for `publisher.logo` in Schema.org metadata as opposed to a bare URL string. https://github.com/ampproject/amp-wp/pull/5121
+* 
 
 ### Parsing
 
-* Ensure emoji AMP attribute can be restored if non-space whitespace used between attributes. https://github.com/ampproject/amp-wp/pull/5098
-* Restore `noscript` head elements immediately after parsing rather than at serialization to ensure that they are sanitized. https://github.com/ampproject/amp-wp/pull/5097
+* 
 
 ### Testing
 
-* Add PHP Compatibility testing to external libraries and use PSR-12 as baseline standard. https://github.com/ampproject/amp-wp/issues/4655, https://github.com/ampproject/amp-wp/issues/5084, https://github.com/ampproject/amp-wp/pull/5085
+* 
 
-### AMP Validator Spec Updates
+### Initialization
 
-* Update amphtml validator spec to commit 3aa007a (spec file rev 1060). https://github.com/ampproject/amp-wp/pull/5075
+* Move `amp_is_enabled` filter to apply in `amp_bootstrap_plugin()` so that plugins can short-circuit all services from initializing. 👉 Please note that adding this filter now must be done before the `plugins_loaded` action! This is a backwards-incompatible change. Previously the filter was applied at `after_setup_theme`, and `_doing_it_wrong()` will now fire if a filter tries to disable AMP too late. https://github.com/ampproject/amp-wp/issues/5152, https://github.com/ampproject/amp-wp/pull/5153
+
+### Validation
+
+* Allow boolean attributes to repeat attribute name as attribute value (e.g. `disabled="disabled"`). https://github.com/ampproject/amp-wp/issues/5156, https://github.com/ampproject/amp-wp/pull/5157
+
+### Developer Tools
+
+* Delete parsed stylesheets from `amp_validated_url` posts once they become stale (older than 1 week). This reduces a lot of database storage. Restoring stylesheet information for a validated URL can be done by just re-checking the URL. https://github.com/ampproject/amp-wp/issues/5132, https://github.com/ampproject/amp-wp/pull/5150
+
+### Routing
+
+* Rename `is_amp_available()` to `amp_is_available()`. https://github.com/ampproject/amp-wp/issues/5165, https://github.com/ampproject/amp-wp/pull/5195
 
 ## Props
 
