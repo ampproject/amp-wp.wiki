@@ -16,6 +16,7 @@ The key highlighted features in this release include:
 
 ### Settings Screen and Onboarding Wizard
 
+* Move analytics settings from separate page into "Advanced" section of AMP settings page. https://github.com/ampproject/amp-wp/issues/5013, https://github.com/ampproject/amp-wp/pull/5155
 * Fix possible JS error raised for `themes.find` not being a function. Improve handling of polyfilled assets (and improve handling of Reader themes data). https://github.com/ampproject/amp-wp/issues/5147, https://github.com/ampproject/amp-wp/pull/5164
 * Update copy of onboarding flow last step. https://github.com/ampproject/amp-wp/issues/5148, https://github.com/ampproject/amp-wp/pull/5149
 
@@ -54,6 +55,7 @@ The key highlighted features in this release include:
 ### Developer Tools
 
 * Delete parsed stylesheets from `amp_validated_url` posts once they become stale (older than 1 week). This reduces a lot of database storage. Restoring stylesheet information for a validated URL can be done by just re-checking the URL. https://github.com/ampproject/amp-wp/issues/5132, https://github.com/ampproject/amp-wp/pull/5150
+* Indicate reviewed status when viewing an individual validation error. https://github.com/ampproject/amp-wp/issues/4805, https://github.com/ampproject/amp-wp/pull/5196
 
 ### Routing
 
