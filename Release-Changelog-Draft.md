@@ -1,8 +1,8 @@
 This is the second beta pre-release for v2.0. For an in-depth overview of the changes in v2.0 as a whole, please see the [v2.0.0-beta1 release notes](https://github.com/ampproject/amp-wp/releases/tag/2.0.0-beta1).
 
-Since the first beta, an additional [23 issues](https://github.com/ampproject/amp-wp/issues?q=is%3Aissue+milestone%3Av2.0+closed%3A2020-07-20T18%3A00%3A00Z..2020-08-01T03%3A30%3A00) have been closed and [29 pull requests](https://github.com/ampproject/amp-wp/pulls?q=milestone%3Av2.0+is%3Amerged+-label%3Adependencies+merged%3A2020-07-20T18%3A01%3A00Z..2020-08-01T03%3A30%3A00) have been merged.
+Since the first beta, an additional [23 issues](https://github.com/ampproject/amp-wp/issues?q=is%3Aissue+milestone%3Av2.0+closed%3A2020-07-20T18%3A00%3A00Z..2020-08-01T03%3A30%3A00) have been closed and [29 pull requests](https://github.com/ampproject/amp-wp/pulls?q=milestone%3Av2.0+is%3Amerged+-label%3Adependencies+merged%3A2020-07-20T18%3A01%3A00Z..2020-08-01T03%3A30%3A00) have been merged. For what is left to do in this release, see the [2.0 milestone](https://github.com/ampproject/amp-wp/milestone/28).
 
-Please [report](https://github.com/ampproject/amp-wp/issues/new/choose) any [issues](https://github.com/ampproject/amp-wp/issues) you encounter while testing! **The scheduled release date for v2.0 is August 18th.**
+Please [report](https://github.com/ampproject/amp-wp/issues/new/choose) any [issues](https://github.com/ampproject/amp-wp/issues) you encounter while testing! **The scheduled release date for v2.0.0 final is August 18th.**
 
 The key highlighted features in this release include:
 
@@ -73,4 +73,4 @@ Thanks to the many contributors who made this release possible through work on d
 
 You can also install the `amp.zip` build linked below by [uploading it in the WordPress admin](https://wordpress.org/support/article/plugins-add-new-screen/#upload-plugins).
 
-<!--To install as a Git submodule, consider [2.0.0-beta2-built](https://github.com/ampproject/amp-wp/releases/tag/2.0.0-beta2-built).-->
+To install as a Git submodule, consider [2.0.0-beta2-built](https://github.com/ampproject/amp-wp/releases/tag/2.0.0-beta2-built).
