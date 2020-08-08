@@ -48,12 +48,10 @@ The key highlighted features in this release include:
 
 Thanks to the many contributors who made this release possible through work on development, design, testing, project management, and more:
 
-[Alain Schlesser](https://github.com/schlessera) (schlessera), [Alberto Medina](https://github.com/amedina) (amedina), [John Watkins](https://github.com/johnwatkins0) (johnwatkins0), [Joshua Wold](https://github.com/jwold) (jwold), [Kasper Myram](https://github.com/kmyram) (kmyram), [Pierre Gordon](https://github.com/pierlon) (pierlon), [Sjoerd Boerrigter](https://github.com/sboerrigter) (sboerrigter), [Weston Ruter](https://github.com/westonruter) (westonruter)
-
-[Piotr Delawski](https://github.com/delawski) (delawski)
+[Alain Schlesser](https://github.com/schlessera) (schlessera), [Alberto Medina](https://github.com/amedina) (amedina), [John Watkins](https://github.com/johnwatkins0) (johnwatkins0), [Joshua Wold](https://github.com/jwold) (jwold), [Kasper Myram](https://github.com/kmyram) (kmyram), [Paola Stoyanova](https://github.com/PaolaStoyanova) (PaolaStoyanova), [Pierre Gordon](https://github.com/pierlon) (pierlon), [Piotr Delawski](https://github.com/delawski) (delawski), [Weston Ruter](https://github.com/westonruter) (westonruter)
 
 ## Installation
 
 You can also install the `amp.zip` build linked below by [uploading it in the WordPress admin](https://wordpress.org/support/article/plugins-add-new-screen/#upload-plugins).
 
-To install as a Git submodule, consider [2.0.0-beta2-built](https://github.com/ampproject/amp-wp/releases/tag/2.0.0-beta2-built).
+<!--To install as a Git submodule, consider [2.0.0-beta3-built](https://github.com/ampproject/amp-wp/releases/tag/2.0.0-beta3-built).-->
