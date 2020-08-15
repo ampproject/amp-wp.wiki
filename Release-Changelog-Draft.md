@@ -10,11 +10,16 @@ The key highlighted features in this release include:
 
 ## Changelog
 
+### Reader Mode
+
+* Facilitate themes marking themselves as AMP-compatible. In addition using the `amp_reader_themes` filter in a plugin to add themes to the list of Reader themes, installed themes can include themselves in the list by adding `AMP: true` to their `style.css`. Additionally, they can provide a `screenshot-mobile.png` (or `screenshot-mobile.jpg`) alongside the theme's normal `screenshot.png` for better presentation in the list of Reader themes. https://github.com/ampproject/amp-wp/issues/5222, https://github.com/ampproject/amp-wp/pull/5230
+* Make homepage, description, and name all optional fields for Reader themes. https://github.com/ampproject/amp-wp/pull/5212
+
 ### Settings Screen and Onboarding Wizard
 
 * Restore Analytics admin menu item to link to jump to expanded Analytics drawer on settings screen. https://github.com/ampproject/amp-wp/issues/5190, https://github.com/ampproject/amp-wp/pull/5216
 * Improve placement of buttons in onboarding wizard on mobile viewports. https://github.com/ampproject/amp-wp/issues/5193, https://github.com/ampproject/amp-wp/pull/5211
-* Make homepage, description, and name all optional fields for Reader themes. https://github.com/ampproject/amp-wp/pull/5212
+* Onboarding wizard: reduce size height of navigation bar at smaller widths. https://github.com/ampproject/amp-wp/issues/5234, https://github.com/ampproject/amp-wp/pull/5235
 
 ### Analytics
 
@@ -35,9 +40,10 @@ The key highlighted features in this release include:
 
 * Add `@internal` phpdoc tags to all classes, functions, and hooks not intended for developers to use. As part of this, `is_amp_endpoint()` has been renamed with an AMP-prefixed `amp_is_request()`, and `post_supports_amp()` as `amp_is_post_supported()`. The non-prefixed versions still exist, but they are soft-deprecated as aliases and won't be raising deprecation warnings. https://github.com/ampproject/amp-wp/issues/5119, https://github.com/ampproject/amp-wp/pull/5218, https://github.com/ampproject/amp-wp/pull/5231
 
-### Bugfixes
+### Misc
 
 * Amend `amp_get_current_url()` to return null if the home URL cannot be parsed. https://github.com/ampproject/amp-wp/issues/5051, https://github.com/ampproject/amp-wp/pull/5219
+* Apply `https_local_ssl_verify` filters for `sslverify` in validation loopback requests. https://github.com/ampproject/amp-wp/issues/2287, https://github.com/ampproject/amp-wp/pull/5237
 
 ## Props
 
