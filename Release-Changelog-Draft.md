@@ -14,6 +14,7 @@ The key highlighted features in this release include:
 
 * Facilitate themes marking themselves as AMP-compatible. In addition using the `amp_reader_themes` filter in a plugin to add themes to the list of Reader themes, installed themes can include themselves in the list by adding `AMP: true` to their `style.css`. Additionally, they can provide a `screenshot-mobile.png` (or `screenshot-mobile.jpg`) alongside the theme's normal `screenshot.png` for better presentation in the list of Reader themes. https://github.com/ampproject/amp-wp/issues/5222, https://github.com/ampproject/amp-wp/pull/5230
 * Make homepage, description, and name all optional fields for Reader themes. https://github.com/ampproject/amp-wp/pull/5212
+* The old legacy Reader mode templates from v0.3 are now marked as deprecated. So if you're using `amp_backcompat_use_v03_templates()`, then you should really be migrating to using the current legacy Reader templates, or better still switch to using Reader themes. https://github.com/ampproject/amp-wp/pull/5218
 
 ### Settings Screen and Onboarding Wizard
 
