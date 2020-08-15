@@ -39,7 +39,9 @@ The key highlighted features in this release include:
 
 ### Documentation
 
-* Add `@internal` phpdoc tags to all classes, functions, and hooks not intended for developers to use. As part of this, `is_amp_endpoint()` has been renamed with an AMP-prefixed `amp_is_request()`, and `post_supports_amp()` as `amp_is_post_supported()`. The non-prefixed versions still exist, but they are soft-deprecated as aliases and won't be raising deprecation warnings. https://github.com/ampproject/amp-wp/issues/5119, https://github.com/ampproject/amp-wp/pull/5218, https://github.com/ampproject/amp-wp/pull/5231
+* Add `@internal` phpdoc tags to all classes, functions, and hooks not intended for developers to use. https://github.com/ampproject/amp-wp/issues/5119, https://github.com/ampproject/amp-wp/pull/5218
+* The function `is_amp_endpoint()` has been renamed as AMP-prefixed `amp_is_request()` and `post_supports_amp()` has been renamed as `amp_is_post_supported()`. The old non-prefixed versions still exist, but they are soft-deprecated as aliases and won't be raising deprecation warnings. https://github.com/ampproject/amp-wp/pull/5218, https://github.com/ampproject/amp-wp/pull/5231
+* The misnamed `amp_frontend_show_canonical` filter is also now marked as deprecated. https://github.com/ampproject/amp-wp/pull/5218
 
 ### Misc
 
