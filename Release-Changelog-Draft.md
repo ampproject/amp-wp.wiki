@@ -10,39 +10,36 @@ The key highlighted features in this release include:
 
 ### Reader Mode
 
-* Fall back to using Legacy theme if theme chosen for Reader mode was deleted. Show warning on AMP Settings screen and Themes screen. https://github.com/ampproject/amp-wp/issues/5136, https://github.com/ampproject/amp-wp/pull/5159
-* Ensure that a chosen Reader theme which was made available via the `amp_reader_themes` filter will continue to appear in the list of Reader themes (and be selected) even when this filter is removed. Add placeholder icons when no theme screenshots are available, and use the theme's own screenshot for Reader mode mobile preview if no other screenshot is available. https://github.com/ampproject/amp-wp/issues/5070, https://github.com/ampproject/amp-wp/pull/5159
-* Switch to AMP Legacy theme if the previously selected Reader theme is now the active theme for the site. https://github.com/ampproject/amp-wp/issues/5102, https://github.com/ampproject/amp-wp/pull/5170
-* Use UI font for mobile version switcher link in legacy Reader template. https://github.com/ampproject/amp-wp/pull/5194
+* 
 
 ### Settings Screen and Onboarding Wizard
 
-* Move analytics settings from separate page into "Advanced" section of AMP settings page. https://github.com/ampproject/amp-wp/issues/5013, https://github.com/ampproject/amp-wp/pull/5155
-* Fix possible JS error raised for `themes.find` not being a function. Improve handling of polyfilled assets (and improve handling of Reader themes data). https://github.com/ampproject/amp-wp/issues/5147, https://github.com/ampproject/amp-wp/pull/5164
-* Improve font sizes in onboarding wizard and settings screen and make a slew of other improvements that tighten up the UI. https://github.com/ampproject/amp-wp/pull/5192
-* Update copy of onboarding flow last step. https://github.com/ampproject/amp-wp/issues/5148, https://github.com/ampproject/amp-wp/pull/5149
-* Improve styling of Plugin Suppression UI. https://github.com/ampproject/amp-wp/issues/5145, https://github.com/ampproject/amp-wp/pull/5158
-* Close output buffer in addition to cleaning after calling fs_connect. https://github.com/ampproject/amp-wp/pull/5151
+* Restore Analytics admin menu item to link to jump to expanded Analytics drawer on settings screen. https://github.com/ampproject/amp-wp/issues/5190, https://github.com/ampproject/amp-wp/pull/5216
+* Improve placement of buttons in onboarding wizard on mobile viewports. https://github.com/ampproject/amp-wp/issues/5193, https://github.com/ampproject/amp-wp/pull/5211
+* Make homepage, description, and name all optional fields for Reader themes. https://github.com/ampproject/amp-wp/pull/5212
+
+### Analytics
+
+* Add analytics vendor type checking; rewrite documentation in Analytics section. https://github.com/ampproject/amp-wp/pull/5199
+* Improve `amp-analytics` guidance when `googleanalytics` or `gtag` are selected. https://github.com/ampproject/amp-wp/pull/5200
 
 ### Initialization
 
-* Move `amp_is_enabled` filter to apply in `amp_bootstrap_plugin()` so that plugins can short-circuit all services from initializing. 👉 Please note that adding this filter now must be done before the `plugins_loaded` action! This is a backwards-incompatible change. Previously the filter was applied at `after_setup_theme`, and `_doing_it_wrong()` will now fire if a filter tries to disable AMP too late. https://github.com/ampproject/amp-wp/issues/5152, https://github.com/ampproject/amp-wp/pull/5153
-* Prevent finishing template rendering initialization if not on frontend. https://github.com/ampproject/amp-wp/pull/5197
+* Eliminate regex used to determine if content from output buffer is a valid HTML document since done actions now used. https://github.com/ampproject/amp-wp/pull/5217
+* Abort AMP post-processing if an expected template actions are not triggered. https://github.com/ampproject/amp-wp/pull/5202
 
-### Validation
+### Mobile Redirection
 
-* Allow boolean attributes to repeat attribute name as attribute value (e.g. `disabled="disabled"`). https://github.com/ampproject/amp-wp/issues/5156, https://github.com/ampproject/amp-wp/pull/5157
-* Prevent scoping total error index count in admin menu. https://github.com/ampproject/amp-wp/pull/5144
+* Defer mobile redirection to end of `template_redirect` action. https://github.com/ampproject/amp-wp/pull/5203
+* Ensure non-AMP link in paired browsing does not redirect to AMP version. https://github.com/ampproject/amp-wp/pull/5214
 
-### Developer Tools
+### Documentation
 
-* Delete parsed stylesheets from `amp_validated_url` posts once they become stale (older than 1 week). This reduces a lot of database storage. Restoring stylesheet information for a validated URL can be done by just re-checking the URL. https://github.com/ampproject/amp-wp/issues/5132, https://github.com/ampproject/amp-wp/pull/5150
-* Indicate reviewed status when viewing an individual validation error. https://github.com/ampproject/amp-wp/issues/4805, https://github.com/ampproject/amp-wp/pull/5196
-* Ensure paired browsing `template_include` filter overrides other filters. https://github.com/ampproject/amp-wp/pull/5198
+* Add `@internal` phpdoc tags to all classes, functions, and hooks not intended for developers to use. As part of this, `is_amp_endpoint()` has been renamed with an AMP-prefixed `amp_is_request()`, and `post_supports_amp()` as `amp_is_post_supported()`. The non-prefixed versions still exist, but they are soft-deprecated as aliases and won't be raising deprecation warnings. https://github.com/ampproject/amp-wp/issues/5119, https://github.com/ampproject/amp-wp/pull/5218, https://github.com/ampproject/amp-wp/pull/5231
 
-### Routing
+### Bugfixes
 
-* Rename `is_amp_available()` to `amp_is_available()`. https://github.com/ampproject/amp-wp/issues/5165, https://github.com/ampproject/amp-wp/pull/5195
+* Amend `amp_get_current_url()` to return null if the home URL cannot be parsed. https://github.com/ampproject/amp-wp/issues/5051, https://github.com/ampproject/amp-wp/pull/5219
 
 ## Props
 
