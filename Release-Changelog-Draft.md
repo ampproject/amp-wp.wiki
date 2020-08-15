@@ -30,7 +30,7 @@ The key highlighted features in this release include:
 ### Initialization
 
 * Eliminate regex used to determine if content from output buffer is a valid HTML document since done actions now used. https://github.com/ampproject/amp-wp/pull/5217
-* Abort AMP post-processing if an expected template actions are not triggered. https://github.com/ampproject/amp-wp/pull/5202
+* Abort AMP post-processing if an expected template actions are not triggered (e.g. `wp_head` and `wp_footer`). https://github.com/ampproject/amp-wp/pull/5202
 
 ### Mobile Redirection
 
