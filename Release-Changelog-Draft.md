@@ -37,7 +37,7 @@ The key highlighted features in this release include:
 * Defer mobile redirection to end of `template_redirect` action. https://github.com/ampproject/amp-wp/pull/5203
 * Ensure non-AMP link in paired browsing does not redirect to AMP version. https://github.com/ampproject/amp-wp/pull/5214
 
-### Documentation
+### Documentation and PHP API
 
 * Add `@internal` phpdoc tags to all classes, functions, and hooks not intended for developers to use. https://github.com/ampproject/amp-wp/issues/5119, https://github.com/ampproject/amp-wp/pull/5218
 * The function `is_amp_endpoint()` has been renamed as AMP-prefixed `amp_is_request()` and `post_supports_amp()` has been renamed as `amp_is_post_supported()`. The old non-prefixed versions still exist, but they are soft-deprecated as aliases and won't be raising deprecation warnings. https://github.com/ampproject/amp-wp/pull/5218, https://github.com/ampproject/amp-wp/pull/5231
