@@ -2,7 +2,7 @@
 
 We are very excited about the upcoming v2.0 release of the official AMP plugin for WordPress! Lots of work went into this release, and it is loaded with many improvements and new capabilities in the areas of usability, performance, and flexibility. Originally this was going to be v1.6 but due the major changes we decided it warranted a major version bump.
 
-For the full list of changes in this release, please see the [2.0 milestone](https://github.com/ampproject/amp-wp/milestone/28?closed=1), with [140 closed issues](https://github.com/ampproject/amp-wp/issues?q=is%3Aissue+milestone%3Av2.0) and [171 merged pull requests](https://github.com/ampproject/amp-wp/pulls?q=milestone%3Av2.0+is%3Amerged+-label%3Adependencies) (so far). Please [report](https://github.com/ampproject/amp-wp/issues/new/choose) any [issues](https://github.com/ampproject/amp-wp/issues) you encounter while testing! **The stable release is scheduled for August 15th.**
+For the full list of changes in this release, please see the [2.0 milestone](https://github.com/ampproject/amp-wp/milestone/28?closed=1), with [140 closed issues](https://github.com/ampproject/amp-wp/issues?q=is%3Aissue+milestone%3Av2.0) and [171 merged pull requests](https://github.com/ampproject/amp-wp/pulls?q=milestone%3Av2.0+is%3Amerged+-label%3Adependencies).
 
 The key highlighted features in this release include:
 
@@ -24,15 +24,17 @@ To recap the modes: in Standard mode, there is one theme and one version of the 
 
 If at any time the active theme is switched to be the same as the one selected for Reader mode, then the plugin automatically switches from Reader mode to Transitional mode. This is because the site now will behave as if Transitional mode was selected since Reader mode involves two separate themes being used. 
 
-The paired browsing feature of the plugin remains limited to sites in Transitional mode, as it doesn't make much sense to see the AMP and non-AMP versions side-by-side if two different themes are being used.   
+When a Reader theme is selected, the Themes screen in the admin will show both the primary theme and the Reader theme as both being active.
+
+The paired browsing feature of the plugin remains limited to sites in Transitional mode, as it doesn't make much sense to see the AMP and non-AMP versions side-by-side if two different themes are being used.
 
 When serving an AMP page with the theme selected in the new Reader mode (i.e. non Legacy), all of the standard WordPress theme hooks are used to extend the templates. So to add something to the footer, use the `wp_footer` action instead of `amp_post_template_footer`. Actions prefixed with `amp_post_template_*` are limited to the legacy Reader theme templates. To know which version should be used in a given site, use `current_theme_supports('amp')` which will return true if an AMP page must be served without the legacy theme.
 
 #### AMP Customizer for Reader Mode
 
 When a Reader theme is selected, there will then be two versions of the Customizer available: the default Customizer for the active theme, and the AMP Customizer for the AMP Reader theme. Since in Standard and Transitional modes only one theme is used, only one version of the Customizer will be used. The AMP Customizer can be accessed via the Customize link in the admin bar on an AMP page, or via the admin menu, or via the AMP settings screen. The fact the Customizer is currently editing the AMP version of the site is clearly displayed, along with a link to switch to the main non-AMP Customizer. The AMP Customizer opens with the “Tablet” device being selected for preview by default; this viewport corresponds to the screen size of modern smartphones and it doesn't make sense to default to preview the Desktop viewport size since the vast majority of visitors to AMP pages will be on mobile devices when Reader mode (or Transitional mode) is enabled.     
- 
-In the AMP Customizer, you can assign the same nav menus used in your active theme to nav menu locations used in the Reader theme. As of https://github.com/ampproject/amp-wp/issues/5039 there will also be the ability to copy the theme modifications from the active theme over to the Reader theme so you can preview and tweak how the logo, background color, header, and other settings look in the Reader theme prior to publishing. Any Customizer control for general site options (like the Site Title) include a notification indicating they also apply to the non-AMP version of the site. The Additional CSS section of the Customizer allows you to tweak the styles of the Reader theme separately from the Additional CSS modifying the styles of the active theme. Note that widgets are not supported on AMP pages with a Reader theme, so the Widgets panel of the AMP Customizer is removed. The Homepage Settings section is also removed since it exclusively contains global site options that are not specific to the AMP version of the site. The Themes panel is also removed in the AMP Customizer; switching Reader themes currently must be done from the AMP settings screen.
+
+In the AMP Customizer, you can assign the same nav menus used in your active theme to nav menu locations used in the Reader theme. There is also be the ability to copy the theme modifications from the active theme over to the Reader theme so you can preview and tweak how the logo, background color, header, and other settings look in the Reader theme prior to publishing. Any Customizer control for general site options (like the Site Title) include a notification indicating they also apply to the non-AMP version of the site. The Additional CSS section of the Customizer allows you to tweak the styles of the Reader theme separately from the Additional CSS modifying the styles of the active theme. Note that widgets are not supported on AMP pages with a Reader theme, so the Widgets panel of the AMP Customizer is removed. The Homepage Settings section is also removed since it exclusively contains global site options that are not specific to the AMP version of the site. The Themes panel is also removed in the AMP Customizer; switching Reader themes currently must be done from the AMP settings screen.
  
 When the “Legacy” Reader theme is selected, there is only a single version of the Customizer is available; the AMP panel in the Customizer here remains for making changes to the appearance of the legacy post templates.  
 
@@ -66,7 +68,7 @@ add_filter( 'amp_reader_themes', function ( $reader_themes ) {
 
 ----
 
-Issues and pull requests related to Reader mode: https://github.com/ampproject/amp-wp/issues/2044, https://github.com/ampproject/amp-wp/issues/4560, https://github.com/ampproject/amp-wp/issues/4476, https://github.com/ampproject/amp-wp/issues/4708, https://github.com/ampproject/amp-wp/issues/4478, https://github.com/ampproject/amp-wp/issues/4708, https://github.com/ampproject/amp-wp/issues/4475, https://github.com/ampproject/amp-wp/issues/4475, https://github.com/ampproject/amp-wp/pull/4984, https://github.com/ampproject/amp-wp/issues/4784, https://github.com/ampproject/amp-wp/pull/5037, https://github.com/ampproject/amp-wp/pull/5019, https://github.com/ampproject/amp-wp/issues/5008, https://github.com/ampproject/amp-wp/pull/4999, https://github.com/ampproject/amp-wp/pull/5028, https://github.com/ampproject/amp-wp/pull/5060
+Issues and pull requests related to Reader mode: https://github.com/ampproject/amp-wp/issues/2044, https://github.com/ampproject/amp-wp/issues/4560, https://github.com/ampproject/amp-wp/issues/4476, https://github.com/ampproject/amp-wp/issues/4708, https://github.com/ampproject/amp-wp/issues/4478, https://github.com/ampproject/amp-wp/issues/4708, https://github.com/ampproject/amp-wp/issues/4475, https://github.com/ampproject/amp-wp/issues/4475, https://github.com/ampproject/amp-wp/pull/4984, https://github.com/ampproject/amp-wp/issues/4784, https://github.com/ampproject/amp-wp/pull/5037, https://github.com/ampproject/amp-wp/pull/5019, https://github.com/ampproject/amp-wp/issues/5008, https://github.com/ampproject/amp-wp/pull/4999, https://github.com/ampproject/amp-wp/pull/5028, https://github.com/ampproject/amp-wp/pull/5060, https://github.com/ampproject/amp-wp/issues/5039, https://github.com/ampproject/amp-wp/issues/5137, https://github.com/ampproject/amp-wp/pull/5041, https://github.com/ampproject/amp-wp/issues/5077, https://github.com/ampproject/amp-wp/pull/5080, https://github.com/ampproject/amp-wp/issues/4968, https://github.com/ampproject/amp-wp/pull/5088, https://github.com/ampproject/amp-wp/pull/5107, https://github.com/ampproject/amp-wp/pull/5076
 
 ### Onboarding Wizard
 
@@ -83,7 +85,7 @@ Reader Theme Selection | ![Onboarding Wizard Reader Theme Selection](https://raw
 Summary | ![Onboarding Wizard Summary](https://raw.githubusercontent.com/wiki/ampproject/amp-wp/images/onboarding-wizard-summary.png)
 Done | ![Onboarding Wizard Done](https://raw.githubusercontent.com/wiki/ampproject/amp-wp/images/onboarding-wizard-done.png)
 
-Issues and pull requests related to the Onboarding Wizard: https://github.com/ampproject/amp-wp/issues/1288, https://github.com/ampproject/amp-wp/issues/4699, https://github.com/ampproject/amp-wp/issues/4700, https://github.com/ampproject/amp-wp/pull/4765, https://github.com/ampproject/amp-wp/issues/4702, https://github.com/ampproject/amp-wp/pull/4800, https://github.com/ampproject/amp-wp/issues/4703, https://github.com/ampproject/amp-wp/pull/4909, https://github.com/ampproject/amp-wp/issues/4709, https://github.com/ampproject/amp-wp/issues/4710, https://github.com/ampproject/amp-wp/issues/4990, https://github.com/ampproject/amp-wp/issues/4705, https://github.com/ampproject/amp-wp/pull/4833, https://github.com/ampproject/amp-wp/issues/4706, https://github.com/ampproject/amp-wp/pull/4900, https://github.com/ampproject/amp-wp/issues/4707, https://github.com/ampproject/amp-wp/pull/4954, https://github.com/ampproject/amp-wp/issues/4718, https://github.com/ampproject/amp-wp/pull/4741, https://github.com/ampproject/amp-wp/issues/4801, https://github.com/ampproject/amp-wp/pull/4945, https://github.com/ampproject/amp-wp/issues/4811, https://github.com/ampproject/amp-wp/pull/4837, https://github.com/ampproject/amp-wp/issues/4812, https://github.com/ampproject/amp-wp/pull/4859, https://github.com/ampproject/amp-wp/issues/4827, https://github.com/ampproject/amp-wp/pull/4828, https://github.com/ampproject/amp-wp/issues/4922, https://github.com/ampproject/amp-wp/pull/4943, https://github.com/ampproject/amp-wp/issues/4961, https://github.com/ampproject/amp-wp/pull/4963, https://github.com/ampproject/amp-wp/issues/4962, https://github.com/ampproject/amp-wp/pull/4966, https://github.com/ampproject/amp-wp/issues/4971, https://github.com/ampproject/amp-wp/pull/4973, https://github.com/ampproject/amp-wp/issues/4972, https://github.com/ampproject/amp-wp/pull/4980, https://github.com/ampproject/amp-wp/issues/4974, https://github.com/ampproject/amp-wp/issues/4975, https://github.com/ampproject/amp-wp/issues/5016, https://github.com/ampproject/amp-wp/pull/5038, https://github.com/ampproject/amp-wp/issues/5024, https://github.com/ampproject/amp-wp/pull/5033
+Issues and pull requests related to the Onboarding Wizard: https://github.com/ampproject/amp-wp/issues/1288, https://github.com/ampproject/amp-wp/issues/4699, https://github.com/ampproject/amp-wp/issues/4700, https://github.com/ampproject/amp-wp/pull/4765, https://github.com/ampproject/amp-wp/issues/4702, https://github.com/ampproject/amp-wp/pull/4800, https://github.com/ampproject/amp-wp/issues/4703, https://github.com/ampproject/amp-wp/pull/4909, https://github.com/ampproject/amp-wp/issues/4709, https://github.com/ampproject/amp-wp/issues/4710, https://github.com/ampproject/amp-wp/issues/4990, https://github.com/ampproject/amp-wp/issues/4705, https://github.com/ampproject/amp-wp/pull/4833, https://github.com/ampproject/amp-wp/issues/4706, https://github.com/ampproject/amp-wp/pull/4900, https://github.com/ampproject/amp-wp/issues/4707, https://github.com/ampproject/amp-wp/pull/4954, https://github.com/ampproject/amp-wp/issues/4718, https://github.com/ampproject/amp-wp/pull/4741, https://github.com/ampproject/amp-wp/issues/4801, https://github.com/ampproject/amp-wp/pull/4945, https://github.com/ampproject/amp-wp/issues/4811, https://github.com/ampproject/amp-wp/pull/4837, https://github.com/ampproject/amp-wp/issues/4812, https://github.com/ampproject/amp-wp/pull/4859, https://github.com/ampproject/amp-wp/issues/4827, https://github.com/ampproject/amp-wp/pull/4828, https://github.com/ampproject/amp-wp/issues/4922, https://github.com/ampproject/amp-wp/pull/4943, https://github.com/ampproject/amp-wp/issues/4961, https://github.com/ampproject/amp-wp/pull/4963, https://github.com/ampproject/amp-wp/issues/4962, https://github.com/ampproject/amp-wp/pull/4966, https://github.com/ampproject/amp-wp/issues/4971, https://github.com/ampproject/amp-wp/pull/4973, https://github.com/ampproject/amp-wp/issues/4972, https://github.com/ampproject/amp-wp/pull/4980, https://github.com/ampproject/amp-wp/issues/4974, https://github.com/ampproject/amp-wp/issues/4975, https://github.com/ampproject/amp-wp/issues/5016, https://github.com/ampproject/amp-wp/pull/5038, https://github.com/ampproject/amp-wp/issues/5024, https://github.com/ampproject/amp-wp/pull/5033, https://github.com/ampproject/amp-wp/issues/5017, https://github.com/ampproject/amp-wp/pull/5067, https://github.com/ampproject/amp-wp/issues/5045, https://github.com/ampproject/amp-wp/pull/5092, https://github.com/ampproject/amp-wp/issues/5086, https://github.com/ampproject/amp-wp/pull/5123, https://github.com/ampproject/amp-wp/issues/5127, https://github.com/ampproject/amp-wp/pull/5128, https://github.com/ampproject/amp-wp/issues/4684, https://github.com/ampproject/amp-wp/issues/4871, https://github.com/ampproject/amp-wp/pull/5116, https://github.com/ampproject/amp-wp/issues/5124, https://github.com/ampproject/amp-wp/pull/5125, https://github.com/ampproject/amp-wp/issues/5082, https://github.com/ampproject/amp-wp/pull/5092, https://github.com/ampproject/amp-wp/issues/5048, https://github.com/ampproject/amp-wp/pull/5139, https://github.com/ampproject/amp-wp/issues/5114, https://github.com/ampproject/amp-wp/pull/5118, https://github.com/ampproject/amp-wp/pull/5100, https://github.com/ampproject/amp-wp/pull/5071, https://github.com/ampproject/amp-wp/pull/5142, https://github.com/ampproject/amp-wp/pull/5143
 
 ### Settings Screen
 
@@ -195,7 +197,7 @@ Before v2.0, when users had a plugin that is not AMP compatible, the AMP plugin 
 
 In some cases, however, none of these may be good options. A specific plugin may be adding essential functionality which needs to be fully functional on non-AMP pages. Simply marking validation errors for invalid markup as being OK to remove still means that markup is causing validation errors even though reviewed errors are no longer being flagged in the admin bar. Also, many plugins do not have graceful fallbacks for when JavaScript is turned off, so removing the invalid markup may result in a broken page. 
 
-A new option is now available: the AMP plugin now includes "Plugin Suppression" functionality. When validation errors are caused by plugins, a new section will appear on the AMP settings screen for Plugin Suppression which will list out all of the plugins that are currently known to be causing validation errors. In the table of plugins, each row includes the plugin name, author, and description with a summary of the validation errors the plugin is causing. Each row also includes a dropdown with allow you to mark the plugin either as “Active” or “Suppressed”. 
+A new option is now available: the AMP plugin now includes "Plugin Suppression" functionality. When validation errors are caused by a plugin, the plugin will appear highlighted in the list of active plugins in the new Plugin Suppression section of the AMP settings screen. In the table of plugins, each row includes the plugin name, author, and description with a summary of the validation errors the plugin is causing (if any). Each row also includes a dropdown with allow you to mark the plugin either as “Active” or “Suppressed”. 
 
 When a plugin is suppressed, as soon as it is determined an AMP page is being served, plugins are suppressed by:
 
@@ -208,7 +210,7 @@ When a plugin is suppressed, the Plugin Suppression table will indicate when the
 
 ![Plugin suppression table](https://raw.githubusercontent.com/wiki/ampproject/amp-wp/images/plugin-suppression.png)
 
-Issues and pull requests related to Plugin Suppression: https://github.com/ampproject/amp-wp/issues/4477, https://github.com/ampproject/amp-wp/issues/3474, https://github.com/ampproject/amp-wp/pull/4657, https://github.com/ampproject/amp-wp/issues/5014, https://github.com/ampproject/amp-wp/pull/5040, https://github.com/ampproject/amp-wp/pull/4889, https://github.com/ampproject/amp-wp/pull/5009
+Issues and pull requests related to Plugin Suppression: https://github.com/ampproject/amp-wp/issues/4477, https://github.com/ampproject/amp-wp/issues/3474, https://github.com/ampproject/amp-wp/pull/4657, https://github.com/ampproject/amp-wp/issues/5014, https://github.com/ampproject/amp-wp/pull/5040, https://github.com/ampproject/amp-wp/pull/4889, https://github.com/ampproject/amp-wp/pull/5009, https://github.com/ampproject/amp-wp/issues/5126, https://github.com/ampproject/amp-wp/pull/5133
 
 ### Template Mode Selection and Template Availability 
 
@@ -235,8 +237,11 @@ Serve all templates as AMP | Serve select templates as AMP
 
 ### Embeds
 
-* Use `amp-embedly-card` instead of `amp-iframe` for TikTok. https://github.com/ampproject/amp-wp/issues/4633, https://github.com/ampproject/amp-wp/pull/4682
+* Prevent `gallery` shortcodes form unexpectedly showing as carousels by default in Transitional/Standard mode (and when a Reader theme is selected). Allow gallery carousel to be turned off in legacy Reader mode, where it remains enabled by default. Prevent block validation errors from occurring when deactivating AMP plugin. Fix captions in carousel which contain markup. https://github.com/ampproject/amp-wp/issues/4774, https://github.com/ampproject/amp-wp/pull/4775
+* Use `amp-embedly-card` instead of `amp-iframe` for TikTok. https://github.com/ampproject/amp-wp/issues/4633, https://github.com/ampproject/amp-wp/pull/4682, https://github.com/ampproject/amp-wp/pull/5094
 * Defer sanitizing core widgets until post-processing to ensure compatibility with `the_widget()`. This eliminates AMP-specific subclasses of a select number of core widgets. https://github.com/ampproject/amp-wp/issues/4492, https://github.com/ampproject/amp-wp/pull/4515
+* Remove obsolete Vine and Hulu embed handlers. https://github.com/ampproject/amp-wp/issues/4673, https://github.com/ampproject/amp-wp/issues/5072, https://github.com/ampproject/amp-wp/pull/5073
+* Add missing context element for XPath when processing video shortcodes in Text widgets. https://github.com/ampproject/amp-wp/issues/5066, https://github.com/ampproject/amp-wp/pull/5074
 
 ### Editor
 
@@ -252,7 +257,18 @@ Serve all templates as AMP | Serve select templates as AMP
 ### CSS
 
 * Fix parsing of class names like `w-1/3` as used in selectors like `.w-1\/3`, such as those used in TailwindCSS. https://github.com/ampproject/amp-wp/issues/4609, https://github.com/ampproject/amp-wp/pull/4610
+* Update PHP-CSS-Parser library to prevent `var()` functions inside of `rgba()` from being dropped. https://github.com/ampproject/amp-wp/issues/5023, https://github.com/ampproject/amp-wp/pull/5081
 * Prevent sanitization of Customizer preview styles, eliminating the use of `allow_dirty_styles` and `allow_dirty_scripts` in favor of marking Customizer assets with `data-ampdevmode`. https://github.com/ampproject/amp-wp/pull/4977, https://github.com/ampproject/amp-wp/issues/4804, https://github.com/ampproject/amp-wp/issues/5006, https://github.com/ampproject/amp-wp/pull/5019
+* Disable CSS tree shaking and CSS limit in Customizer preview. This applies to Standard mode and in the AMP Customizer for Reader mode. https://github.com/ampproject/amp-wp/issues/5104, https://github.com/ampproject/amp-wp/pull/5105
+
+### Parsing
+
+* Ensure emoji AMP attribute can be restored if non-space whitespace used between attributes. https://github.com/ampproject/amp-wp/pull/5098
+* Restore `noscript` head elements immediately after parsing rather than at serialization to ensure that they are sanitized. https://github.com/ampproject/amp-wp/pull/5097
+
+### Schema.org Metadata
+
+* Supply `ImageObject` type for `publisher.logo` in Schema.org metadata as opposed to a bare URL string. https://github.com/ampproject/amp-wp/pull/5121
 
 ### Site Health
 
@@ -264,6 +280,7 @@ Serve all templates as AMP | Serve select templates as AMP
 * Update amphtml validator spec to 2005050322002. https://github.com/ampproject/amp-wp/pull/4701
 * Update amphtml validator spec to 2005150002001. https://github.com/ampproject/amp-wp/pull/4817
 * Update amphtml validator spec to 2006112352000. https://github.com/ampproject/amp-wp/pull/4892
+* Update amphtml validator spec to commit 3aa007a (spec file rev 1060). https://github.com/ampproject/amp-wp/pull/5075
 
 ### Misc Bugfixes
 
@@ -280,6 +297,7 @@ Serve all templates as AMP | Serve select templates as AMP
 * Use latest PWA plugin version for tests. https://github.com/ampproject/amp-wp/pull/4912
 * Fix phpunit tests in WP 5.5. https://github.com/ampproject/amp-wp/pull/5032
 * Add PHP 8 as a build job on Travis; bump some jobs up to PHP 7.4. https://github.com/ampproject/amp-wp/pull/4894
+* Add PHP Compatibility testing to external libraries and use PSR-12 as baseline standard. https://github.com/ampproject/amp-wp/issues/4655, https://github.com/ampproject/amp-wp/issues/5084, https://github.com/ampproject/amp-wp/pull/5085
 
 ### Dependencies
 
@@ -308,7 +326,7 @@ Serve all templates as AMP | Serve select templates as AMP
 
 Thanks to the many contributors who made this release possible through work on development, design, testing, project management, and more:
 
-[Alain Schlesser](https://github.com/schlessera) (schlessera), [Alberto Medina](https://github.com/amedina) (amedina), [Hans Schuijff](https://github.com/hansschuijff) (hansschuijff), [John Watkins](https://github.com/johnwatkins0) (johnwatkins0), [Joshua Wold](https://github.com/jwold) (jwold), [Kasper Myram](https://github.com/kmyram) (kmyram), [Pascal Birchler](https://github.com/swissspidy) (swissspidy), [Pierre Gordon](https://github.com/pierlon) (pierlon), [Renee Johnson](https://github.com/ernee) (ernee), [Weston Ruter](https://github.com/westonruter) (westonruter)
+[Alain Schlesser](https://github.com/schlessera) (schlessera), [Alberto Medina](https://github.com/amedina) (amedina), [Hans Schuijff](https://github.com/hansschuijff) (hansschuijff), [John Watkins](https://github.com/johnwatkins0) (johnwatkins0), [Joshua Wold](https://github.com/jwold) (jwold), [Kasper Myram](https://github.com/kmyram) (kmyram), [Pascal Birchler](https://github.com/swissspidy) (swissspidy), [Pierre Gordon](https://github.com/pierlon) (pierlon), [Renee Johnson](https://github.com/ernee) (ernee), [Sjoerd Boerrigter](https://github.com/sboerrigter) (sboerrigter), [Weston Ruter](https://github.com/westonruter) (westonruter)
 
 ## Installation
 
