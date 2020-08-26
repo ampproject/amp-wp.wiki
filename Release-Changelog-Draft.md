@@ -1,12 +1,10 @@
-# 2.0.0-RC1
+# 2.0.0-RC2
 
-This is the first release candidate for v2.0. For an in-depth overview of the changes in v2.0 as a whole, please see the [v2.0.0-beta1 release notes](https://github.com/ampproject/amp-wp/releases/tag/2.0.0-beta1) as well the [v2.0.0-beta2](https://github.com/ampproject/amp-wp/releases/tag/2.0.0-beta2) and [v2.0.0-beta3](https://github.com/ampproject/amp-wp/releases/tag/2.0.0-beta3) changelogs.
+This is the second release candidate for v2.0. For an in-depth overview of the changes in v2.0 as a whole, please see the [v2.0.0-beta1 release notes](https://github.com/ampproject/amp-wp/releases/tag/2.0.0-beta1) as well the [v2.0.0-beta2](https://github.com/ampproject/amp-wp/releases/tag/2.0.0-beta2), [v2.0.0-beta3](https://github.com/ampproject/amp-wp/releases/tag/2.0.0-beta3), and [v2.0.0-RC1](https://github.com/ampproject/amp-wp/releases/tag/2.0.0-RC1) changelogs.
 
-Since the third beta, an additional [7 issues](https://github.com/ampproject/amp-wp/issues?q=is%3Aissue+milestone%3Av2.0+closed%3A2020-08-08T05%3A00%3A00Z..2020-08-15T04%3A00%3A00Z) have been closed and [15 pull requests](https://github.com/ampproject/amp-wp/pulls?q=milestone%3Av2.0+is%3Amerged+-label%3Adependencies+merged%3A2020-08-08T05%3A00%3A00Z..2020-08-15T04%3A00%3A00Z) have been merged. For what is left to do in this release, see the [2.0 milestone](https://github.com/ampproject/amp-wp/milestone/28).
+Since the first release candidate beta, an additional [6 issues](https://github.com/ampproject/amp-wp/issues?q=is%3Aissue+milestone%3Av2.0+closed%3A2020-08-15T04%3A00%3A00Z..2020-08-26T00%3A30%3A00Z) have been closed and [15 pull requests](https://github.com/ampproject/amp-wp/pulls?q=milestone%3Av2.0+is%3Amerged+-label%3Adependencies+merged%3A2020-08-15T04%3A00%3A00Z..2020-08-26T00%3A30%3A00Z) have been merged. For the entirety of what is coming in this release, see the [2.0 milestone](https://github.com/ampproject/amp-wp/milestone/28).
 
-Please [report](https://github.com/ampproject/amp-wp/issues/new/choose) any [issues](https://github.com/ampproject/amp-wp/issues) you encounter while testing! **The scheduled release date for v2.0.0 final is August ~18th~ _25th_.**
-
-The key highlighted features in this release include:
+Please [report](https://github.com/ampproject/amp-wp/issues/new/choose) any [issues](https://github.com/ampproject/amp-wp/issues) you encounter while testing! **The scheduled release date for v2.0.0 final is August ~18th~ ~25th~ _26th_.**
 
 ## Changelog
 
@@ -58,4 +56,4 @@ Thanks to the many contributors who made this release possible through work on d
 
 You can also install the `amp.zip` build linked below by [uploading it in the WordPress admin](https://wordpress.org/support/article/plugins-add-new-screen/#upload-plugins).
 
-<!--To install as a Git submodule, consider [2.0.0-RC1-built](https://github.com/ampproject/amp-wp/releases/tag/2.0.0-RC1-built).-->
+To install as a Git submodule, consider [2.0.0-RC1-built](https://github.com/ampproject/amp-wp/releases/tag/2.0.0-RC1-built).
