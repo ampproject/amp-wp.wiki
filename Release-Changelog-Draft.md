@@ -29,10 +29,6 @@ Please [report](https://github.com/ampproject/amp-wp/issues/new/choose) any [iss
 
 * Cherry pick AMP validator spec update to fix validation of `loop` attribute for `amp-bodymovin-animation` component. https://github.com/ampproject/amp-wp/issues/5245, https://github.com/ampproject/amp-wp/pull/5267
 
-### Tech Debt
-
-* Remove unused `REMOVED_SOURCES` constant. https://github.com/ampproject/amp-wp/pull/5269
-
 ### Developer Tools
 
 * Remove checkbox column from error index since bulk actions removed. https://github.com/ampproject/amp-wp/pull/5266
@@ -48,6 +44,10 @@ Please [report](https://github.com/ampproject/amp-wp/issues/new/choose) any [iss
 * Add missing internal tags on deprecated code. https://github.com/ampproject/amp-wp/pull/5261
 * Annotate `AnalyticsOptionsSubmenu` class as internal. https://github.com/ampproject/amp-wp/pull/5260
 * Add missing `@internal` tag to function in bootstrap file. https://github.com/ampproject/amp-wp/pull/5259
+
+### Tech Debt
+
+* Remove unused `REMOVED_SOURCES` constant. https://github.com/ampproject/amp-wp/pull/5269
 
 ## Props
 
