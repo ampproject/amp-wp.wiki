@@ -83,7 +83,7 @@ The following screenshots depict the onboarding flow sequence:
 Screen | Screenshot
 -------|-----------
 Welcome | ![Onboarding Wizard Welcome](https://raw.githubusercontent.com/wiki/ampproject/amp-wp/images/onboarding-wizard-welcome.png)
-Technical Question | ![Onboarding Wizard Technical Question](https://raw.githubusercontent.com/wiki/ampproject/amp-wp/images/onboarding-wizard-technical-question.png)
+Technical Expertise Question | ![Onboarding Wizard Technical Question](https://raw.githubusercontent.com/wiki/ampproject/amp-wp/images/onboarding-wizard-technical-question.png)
 Template Mode Selection | ![Onboarding Wizard Template Mode Selection](https://raw.githubusercontent.com/wiki/ampproject/amp-wp/images/onboarding-wizard-template-mode-selection.png)
 Reader Theme Selection | ![Onboarding Wizard Reader Theme Selection](https://raw.githubusercontent.com/wiki/ampproject/amp-wp/images/onboarding-wizard-reader-theme-selection.png)
 Summary | ![Onboarding Wizard Summary](https://raw.githubusercontent.com/wiki/ampproject/amp-wp/images/onboarding-wizard-summary.png)
