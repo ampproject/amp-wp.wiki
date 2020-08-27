@@ -1,6 +1,6 @@
 # 2.0.0
 
-We are very excited about the upcoming v2.0 release of the official AMP plugin for WordPress! Lots of work went into this release, and it is loaded with many improvements and new capabilities in the areas of usability, performance, and flexibility. Originally this was going to be v1.6 but due the major changes we decided it warranted a major version bump.
+We are very excited about this v2.0 release of the official AMP plugin for WordPress! Lots of work went into this release, and it is loaded with many improvements and new capabilities in the areas of usability, performance, and flexibility. Originally this was going to be v1.6 but due the major changes we decided it warranted a [major version bump](https://github.com/ampproject/amp-wp/pull/5062).
 
 For the full list of changes in this release, please see the [2.0 milestone](https://github.com/ampproject/amp-wp/milestone/28?closed=1), with [140 closed issues](https://github.com/ampproject/amp-wp/issues?q=is%3Aissue+milestone%3Av2.0) and [171 merged pull requests](https://github.com/ampproject/amp-wp/pulls?q=milestone%3Av2.0+is%3Amerged+-label%3Adependencies).
 
@@ -310,6 +310,7 @@ Serve all templates as AMP | Serve select templates as AMP
 
 * Make `amp_get_current_url()` more robust. https://github.com/ampproject/amp-wp/pull/4807, https://github.com/ampproject/amp-wp/issues/5051, https://github.com/ampproject/amp-wp/pull/5219
 * Remove escaping of title in legacy post templates. https://github.com/ampproject/amp-wp/pull/5026
+* Avoid version lock-in for libs for now. https://github.com/ampproject/amp-wp/pull/5273
 
 ### Infrastructure and Testing
 
@@ -338,6 +339,8 @@ Serve all templates as AMP | Serve select templates as AMP
 
 ### Documentation
 
+* Generate documentation reference markdown by parsing source code. https://github.com/ampproject/amp-wp/issues/5206, https://github.com/ampproject/amp-wp/pull/5274
+* Update readme with new content for the plugin page. https://github.com/ampproject/amp-wp/pull/5160
 * Move contributing docs to wiki. https://github.com/ampproject/amp-wp/issues/4473, https://github.com/ampproject/amp-wp/pull/4581, https://github.com/ampproject/amp-wp/issues/4575, https://github.com/ampproject/amp-wp/pull/4592, https://github.com/ampproject/amp-wp/pull/4794
 * Add `@internal` phpdoc tags to all classes, functions, and hooks not intended for developers to use. https://github.com/ampproject/amp-wp/issues/5119, https://github.com/ampproject/amp-wp/pull/5218
 * The function `is_amp_endpoint()` has been renamed as AMP-prefixed `amp_is_request()` and `post_supports_amp()` has been renamed as `amp_is_post_supported()`. The old non-prefixed versions still exist, but they are soft-deprecated as aliases and won't be raising deprecation warnings. https://github.com/ampproject/amp-wp/pull/5218, https://github.com/ampproject/amp-wp/pull/5231
