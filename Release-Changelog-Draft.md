@@ -26,7 +26,7 @@ https://github.com/ampproject/amp-wp/pull/5299
 
 Thanks to the many contributors who made this release possible through work on development, design, testing, project management, and more:
 
-...
+[Alain Schlesser](https://github.com/schlessera) (schlessera), [Alberto Medina](https://github.com/amedina) (amedina), [Brandon Payton](https://github.com/brandonpayton) (brandonpayton), [Daniele Scasciafratte](https://github.com/Mte90) (Mte90), [Fellyph Cintra](https://github.com/fellyph) (fellyph), [James Osborne](https://github.com/jamesozzie) (jamesozzie), [Jaroslav Polakovič](https://github.com/dero) (dero), [John Watkins](https://github.com/johnwatkins0) (johnwatkins0), [Joshua Wold](https://github.com/jwold) (jwold), [Kasper Myram](https://github.com/kmyram) (kmyram), [Pascal Birchler](https://github.com/swissspidy) (swissspidy), [Pierre Gordon](https://github.com/pierlon) (pierlon), [Renee Johnson](https://github.com/ernee) (ernee),  [roo2](https://github.com/roo2, [Weston Ruter](https://github.com/westonruter) (westonruter)
 
 ## Installation
 
