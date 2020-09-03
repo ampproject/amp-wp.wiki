@@ -1,4 +1,4 @@
-# 2.0.0
+# 2.0.1
 
 This release follows up on [2.0.0](https://github.com/ampproject/amp-wp/releases/tag/2.0.0), fixing a few issues reported in that release as well as making a few other enhancements. 
 
