@@ -2,7 +2,7 @@
 
 This release follows up on [2.0.0](https://github.com/ampproject/amp-wp/releases/tag/2.0.0) and [2.0.1](https://github.com/ampproject/amp-wp/releases/tag/2.0.1), fixing a few issues reported in that release as well as making a few other enhancements. 
 
-For the full list of issues and pull requests in this release, please see the [2.0.2 milestone](https://github.com/ampproject/amp-wp/milestone/42?closed=1), with [9 closed issues](https://github.com/ampproject/amp-wp/issues?q=is%3Aissue+milestone%3Av2.0.2) and [19 merged pull requests](https://github.com/ampproject/amp-wp/pulls?q=is%3Apr+milestone%3Av2.0.2). See [full diff of changes](https://github.com/ampproject/amp-wp/compare/2.0.1...2.0.2). 
+For the full list of issues and pull requests in this release, please see the [2.0.2 milestone](https://github.com/ampproject/amp-wp/milestone/42?closed=1), with [9 closed issues](https://github.com/ampproject/amp-wp/issues?q=is%3Aissue+milestone%3Av2.0.2) and [20 merged pull requests](https://github.com/ampproject/amp-wp/pulls?q=is%3Apr+milestone%3Av2.0.2). See [full diff of changes](https://github.com/ampproject/amp-wp/compare/2.0.1...2.0.2). 
 
 ## Changelog
 
