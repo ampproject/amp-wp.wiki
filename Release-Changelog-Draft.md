@@ -25,7 +25,7 @@ For the full list of issues and pull requests in this release, please see the [2
 * Validate and sanitize image candidates in `srcset` attributes. This prevents the sanitizer from leaking an error: “Multiple image candidates with the same width or pixel density found in attribute ‘srcset’ in tag ‘amp-img’.” https://github.com/ampproject/amp-wp/issues/5358, https://github.com/ampproject/amp-wp/pull/5366
 * Gather required script components even for kept invalid markup. https://github.com/ampproject/amp-wp/pull/5388
 * Prevent fatal error during post-processing from being masked by a notice. Call `error_get_last()` prior to calling sanitizers. https://github.com/ampproject/amp-wp/pull/5375
-* Fix parsing of `turn` unit in CSS. https://github.com/ampproject/amp-wp/issues/4604
+* Fix parsing of `turn` unit in CSS. https://github.com/ampproject/amp-wp/issues/4604, https://github.com/ampproject/amp-wp/pull/5392
 * Update button text used in the locked post dialog when editing a validated URL post. https://github.com/ampproject/amp-wp/pull/5354
 
 ### Settings Screen & Onboarding Wizard
