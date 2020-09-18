@@ -348,6 +348,7 @@ Use these icons to categorize changelog line items, as done by AMP core:
 
 Contributors who want to make a new release, follow these steps:
 
+1. Copy these instructions into a Google Doc and share with those doing the release.
 1. Create changelog draft on [Wiki page](https://github.com/ampproject/amp-wp/wiki/Release-Changelog-Draft).
     1. Gather props list of the entire release, including contributors of code, design, testing, project management, etc.
 1. Update readme including the description, contributors, and screenshots (as needed).
