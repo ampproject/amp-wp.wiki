@@ -378,6 +378,7 @@ Contributors who want to make a new release, follow these steps:
 1. Verify the release branch has the pushed commit! Double check Travis.
 1. Publish GitHub release.
 1. Run `npm run deploy` to commit the plugin to WordPress.org.
+1. Open confirmation email to accept the release.
 1. Confirm the release is available on WordPress.org; try installing it on a WordPress install and confirm it works.
 1. Create built release tag (from the just-created `build` directory):
     1. Do `git fetch origin --tags && ./bin/tag-built.sh`
@@ -389,6 +390,7 @@ Contributors who want to make a new release, follow these steps:
     1. Cherry-pick other changes as necessary.
     1. Re-run `wp amp docs generate . docs` and commit any docs updates. 
 1. Close the GitHub milestone.
+1. Archive cards in project in Passed QA column.
 1. Publish release blog post (if applicable), including link to GitHub release.
 1. Make announcements on Twitter and the #amp-wp channel on AMP Slack, linking to release post or GitHub release.
 
