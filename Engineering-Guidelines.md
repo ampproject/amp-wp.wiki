@@ -385,6 +385,7 @@ Contributors who want to make a new release, follow these steps:
     1. Add link from release notes.
 1. For new major releases, create a release branch from the tag. Patch versions are made from the release branch.
 1. Bump version in release branch. After major release (e.g. `1.2.0`), bump to `1.3.0-alpha` on `develop`; after minor release (e.g. `1.2.1`) bump version to `1.2.2-alpha` on the release branch.
+1. Update docs on `amp-wp.org`, where `$version` is the version that was just released: `terminus remote:wp wordpress-amp.live -- docs generate --version=$version | cat -`
 1. Update `develop` branch if needed:
     1. For minor releases, bump `Stable tag` in the `readme.txt`/`readme.md` in `develop`. 
     1. Cherry-pick other changes as necessary.
