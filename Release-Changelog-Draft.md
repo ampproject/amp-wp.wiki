@@ -1,6 +1,6 @@
 # 2.0.4
 
-This is another quick follow up on last week's [2.0.3](https://github.com/ampproject/amp-wp/releases/tag/2.0.3) release. The [2.0.4 milestone](https://github.com/ampproject/amp-wp/milestone/44?closed=1) includes three changes. See [full diff of changes](https://github.com/ampproject/amp-wp/compare/2.0.3...2.0.4).
+This is another quick follow up on last week's [2.0.3](https://github.com/ampproject/amp-wp/releases/tag/2.0.3) release. The [2.0.4 milestone](https://github.com/ampproject/amp-wp/milestone/44?closed=1) includes three changes. See [full diff](https://github.com/ampproject/amp-wp/compare/2.0.3...2.0.4).
 
 ## Changelog
 
