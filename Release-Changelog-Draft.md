@@ -12,7 +12,7 @@ This is another quick follow up on last week's [2.0.3](https://github.com/amppro
 
 Thanks to the many contributors who made this release possible through work on development, design, testing, project management, and more:
 
-[Alain Schlesser](https://github.com/schlessera) (schlessera), [Alberto Medina](https://github.com/amedina) (amedina), [Pierre Gordon](https://github.com/pierlon) (pierlon), [Weston Ruter](https://github.com/westonruter) (westonruter)
+[Alain Schlesser](https://github.com/schlessera) (schlessera), [Alberto Medina](https://github.com/amedina) (amedina), [John Watkins](https://github.com/johnwatkins0) (johnwatkins0), [Joshua Wold](https://github.com/jwold) (jwold), [Pierre Gordon](https://github.com/pierlon) (pierlon), [Weston Ruter](https://github.com/westonruter) (westonruter)
 
 ## Installation
 
