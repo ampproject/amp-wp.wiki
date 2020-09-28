@@ -389,7 +389,7 @@ Contributors who want to make a new release, follow these steps:
 1. Update `develop` branch if needed:
     1. For minor releases, bump `Stable tag` in the `readme.txt`/`readme.md` in `develop`. 
     1. Cherry-pick other changes as necessary.
-    1. Re-run `wp amp docs generate . docs` and commit any docs updates. 
+    1. Re-run `wp amp docs generate --format=markdown . docs && wp amp docs generate --format=json . docs` and commit any docs updates. 
 1. Close the GitHub milestone.
 1. Archive cards in project in Passed QA column.
 1. Publish release blog post (if applicable), including link to GitHub release.
