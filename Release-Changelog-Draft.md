@@ -1,6 +1,6 @@
 # 2.0.5
 
-Three weeks after the [2.0.4](https://github.com/ampproject/amp-wp/releases/tag/2.0.3) release, this 2.0.5 maintenance release includes minor bugfixes and enhancements. See [full diff](https://github.com/ampproject/amp-wp/compare/2.0.4...2.0.5).
+Three weeks after the [2.0.4](https://github.com/ampproject/amp-wp/releases/tag/2.0.3) release, this 2.0.5 maintenance release includes minor bugfixes and enhancements. See [milestone](https://github.com/ampproject/amp-wp/milestone/45) with [8 issues](https://github.com/ampproject/amp-wp/issues?q=milestone%3Av2.0.5+is%3Aissue) and [13 PRs](https://github.com/ampproject/amp-wp/pulls?q=is%3Apr+milestone%3Av2.0.5). See also [full diff](https://github.com/ampproject/amp-wp/compare/2.0.4...2.0.5).
 
 ## Changelog
 
