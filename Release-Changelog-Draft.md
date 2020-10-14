@@ -1,12 +1,20 @@
-# 2.0.4
+# 2.0.5
 
-This is another quick follow up on last week's [2.0.3](https://github.com/ampproject/amp-wp/releases/tag/2.0.3) release. The [2.0.4 milestone](https://github.com/ampproject/amp-wp/milestone/44?closed=1) includes three changes. See [full diff](https://github.com/ampproject/amp-wp/compare/2.0.3...2.0.4).
+Three weeks after the [2.0.4](https://github.com/ampproject/amp-wp/releases/tag/2.0.3) release, this 2.0.5 maintenance release includes minor bugfixes and enhancements. See [full diff](https://github.com/ampproject/amp-wp/compare/2.0.4...2.0.5).
 
 ## Changelog
 
-* Guard against infinite recursion error when validating AMP pages using a Reader theme. https://github.com/ampproject/amp-wp/issues/5409, https://github.com/ampproject/amp-wp/pull/5410
-* Prevent enabling non-`post` content types when Reader mode are upgraded and have options migrated from 1.x to 2.0. https://github.com/ampproject/amp-wp/pull/5413
-* Fix selection of previously-selected files in media library modal. https://github.com/ampproject/amp-wp/issues/5379, https://github.com/ampproject/amp-wp/pull/5412
+### Embeds
+
+* Fix handling of Imgur embeds. https://github.com/ampproject/amp-wp/issues/4697, https://github.com/ampproject/amp-wp/issues/5482, https://github.com/ampproject/amp-wp/pull/5485
+
+### Localization
+
+* Fix showing translated strings on settings screen (and hopefully other screens once translated). https://github.com/ampproject/amp-wp/issues/5459, https://github.com/ampproject/amp-wp/pull/5461
+
+### CSS
+
+* Prevent tree shaking CSS class name selectors for `amp-next-page` styles when component used on page. https://github.com/ampproject/amp-wp/issues/5444, https://github.com/ampproject/amp-wp/pull/5445
 
 ## Props
 
