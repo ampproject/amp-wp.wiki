@@ -34,13 +34,13 @@ A month after the [2.0.5](https://github.com/ampproject/amp-wp/releases/tag/2.0.
 * Use patches from GitHub to patch PHP-CSS-Parser. https://github.com/ampproject/amp-wp/pull/5556
 * Fix PHPUnit tests in WordPress 5.6-beta1. https://github.com/ampproject/amp-wp/pull/5531
 
-### Optimizer
-
-* Fix typo in readme. https://github.com/ampproject/amp-wp/pull/5535
-
 ### Mobile Redirection
 
 * Prevent AMP-to-AMP linking for link with Mustache template variables. https://github.com/ampproject/amp-wp/pull/5509
+
+### Optimizer
+
+* Fix typo in readme. https://github.com/ampproject/amp-wp/pull/5535
 
 ## Props
 
