@@ -6,7 +6,7 @@ A month after the [2.0.5](https://github.com/ampproject/amp-wp/releases/tag/2.0.
 
 ### CSS
 
-* Support `@-moz-document url-prefix()` Firefox CSS hack by transforming into `@supports (-moz-appearance:meterbar)`. This fixes AMP-compatibility for Twenty Nineteen. https://github.com/ampproject/amp-wp/pull/5530
+* Support `@-moz-document url-prefix()` Firefox CSS hack by transforming into `@supports (-moz-appearance:meterbar)`. This fixes AMP-compatibility for Twenty Nineteen. This also fixes plugin suppression for blocks with Gutenberg 9.2.1. https://github.com/ampproject/amp-wp/pull/5530
 
 ### Embeds
 
