@@ -12,7 +12,7 @@ Three weeks after the [2.0.6](https://github.com/ampproject/amp-wp/releases/tag/
 
 Thanks to the many contributors who made this release possible through work on development, design, testing, project management, and more:
 
-[Adam Silverstein](https://github.com/adamsilverstein) (adamsilverstein), [Alain Schlesser](https://github.com/schlessera) (schlessera), [Alberto Medina](https://github.com/amedina) (amedina), [John Watkins](https://github.com/johnwatkins0) (johnwatkins0), [Joshua Wold](https://github.com/jwold) (jwold), [Kasper Myram](https://github.com/kmyram) (kmyram), [Pascal Birchler](https://github.com/swissspidy) (swissspidy), [Pierre Gordon](https://github.com/pierlon) (pierlon),
+[Adam Silverstein](https://github.com/adamsilverstein) (adamsilverstein), [Alain Schlesser](https://github.com/schlessera) (schlessera), [Alberto Medina](https://github.com/amedina) (amedina), [John Watkins](https://github.com/johnwatkins0) (johnwatkins0), [Joshua Wold](https://github.com/jwold) (jwold), [Kasper Myram](https://github.com/kmyram) (kmyram), [Milind More](https://github.com/milindmore22) (milindmore22), [Pascal Birchler](https://github.com/swissspidy) (swissspidy), [Pierre Gordon](https://github.com/pierlon) (pierlon),
 [Weston Ruter](https://github.com/westonruter) (westonruter)
 
 ## Installation
