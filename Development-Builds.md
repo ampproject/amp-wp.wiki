@@ -20,3 +20,4 @@ These instructions are for WordPress 5.5+:
 4. Click the "Upload Plugin" button in the header.
 5. Select the `amp.zip` file you downloaded and click "Install Now".
 6. If you have an existing version of the AMP plugin installed, you'll now need to confirm to "Replace current with uploaded".
+7. If not already active, on the next screen click "Activate Plugin".
