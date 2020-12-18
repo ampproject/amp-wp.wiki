@@ -4,7 +4,12 @@ A week after the [2.0.8](https://github.com/ampproject/amp-wp/releases/tag/2.0.8
 
 ## Changelog
 
-* 
+* Add `amp_featured_image_minimum_width` and `amp_featured_image_minimum_height` PHP filters to allow overriding the default featured image minimum dimensions (1200x675), or to disable the featured image dimension requirements by filtering both to be zero/falsy. https://github.com/ampproject/amp-wp/issues/5611, https://github.com/ampproject/amp-wp/pull/5647
+* Fix ability to close Twenty Twenty-One mobile menu in some browsers. Replaces `amp-lightbox` with an `amp-bind` solution. Also improves button focus persistence and nav menu scrolling. https://github.com/ampproject/amp-wp/pull/5692, https://github.com/ampproject/amp-wp/pull/5699
+* Catch `InvalidService` exception when `amp_is_available()` (and friends) is called before `plugins_loaded`. https://github.com/ampproject/amp-wp/pull/5704
+* Update PWA plugin API calls for v0.6. https://github.com/ampproject/amp-wp/pull/5657
+* Add export exclusions to gitattributes file. https://github.com/ampproject/amp-wp/pull/5690
+* Disable lazy-loading during `AMP_Scribd_Embed_Handler_Test` to fix tests in WP 5.7-alpha. https://github.com/ampproject/amp-wp/pull/5705
 
 ## Props
 
@@ -18,4 +23,4 @@ Now available to [install via WordPress.org](https://wordpress.org/plugins/amp/)
 
 You can also install the `amp.zip` build linked below by [uploading it in the WordPress admin](https://wordpress.org/support/article/plugins-add-new-screen/#upload-plugins).
 
-<!--To install as a Git submodule, consider [2.0.8-built](https://github.com/ampproject/amp-wp/releases/tag/2.0.8-built).-->
+<!--To install as a Git submodule, consider [2.0.9-built](https://github.com/ampproject/amp-wp/releases/tag/2.0.9-built).-->
