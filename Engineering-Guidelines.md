@@ -364,10 +364,12 @@ Contributors who want to make a new release, follow these steps:
     * Make sure the issues in the changelog match the issues in the milestone.
 1. Check out the branch intended for release (`develop` for major, `x.y` for minor) and pull latest commits.
 1. (Obsolete?) Delete the `assets` directory and re-checkout from Git to ensure that orphaned build files are removed.
-1. Update metadata and commit:
+1. (Maybe) Do `npm install && composer selfupdate && composer install --no-interaction && npm run build:prod`.
+1. Update metadata:
     1. Bump plugin versions in `amp.php` (×2: the metadata block in the header and also the `AMP__VERSION` constant). Verify via `npx grunt shell:verify_matching_versions`. Ensure patch version number is supplied for major releases, so `1.2-RC1` should bump to `1.2.0`. Commit and push.
     1. Ensure "Tested Up To" is updated to current WordPress version.
     1. Re-run `wp amp docs generate --format=markdown . docs && wp amp docs generate --format=json . docs` and commit any docs updates.
+    1. Commit.
 1. Do `npm install && composer selfupdate && composer install --no-interaction && npm run build:prod`.
 1. Install the `amp.zip` onto a normal WordPress install running a stable release build; do smoke test to ensure it works.
 1. Optionally do sanity check by comparing the `build` directory with the previously-deployed plugin on WordPress.org for example: `svn export https://plugins.svn.wordpress.org/amp/trunk /tmp/amp-trunk; diff /tmp/amp-trunk/ ./build/` (instead of straight `diff`, it's best to use a GUI like `idea diff`, `phpstorm diff`, or `opendiff`).
@@ -378,7 +380,9 @@ Contributors who want to make a new release, follow these steps:
 1. Verify the release branch has the pushed commit! Double check Travis.
 1. Publish GitHub release.
 1. Run `npm run deploy` to commit the plugin to WordPress.org.
-1. Open confirmation email to accept the release.
+1. Open confirmation email.
+    1. Click view changes and compare SVN diff with previous release.
+    1. Confirm the release.
 1. Confirm the release is available on WordPress.org; try installing it on a WordPress install and confirm it works.
 1. Create built release tag (from the just-created `build` directory):
     1. Do `git fetch origin --tags && ./bin/tag-built.sh`
@@ -386,14 +390,15 @@ Contributors who want to make a new release, follow these steps:
 1. For new major releases, create a release branch from the tag. Patch versions are made from the release branch.
 1. Bump version in release branch. After major release (e.g. `1.2.0`), bump to `1.3.0-alpha` on `develop`; after minor release (e.g. `1.2.1`) bump version to `1.2.2-alpha` on the release branch.
 1. Update docs on `amp-wp.org`, where `$version` is the version that was just released: `terminus remote:wp wordpress-amp.live -- docs generate --version=$version | cat -`
-1. Update `develop` branch if needed:
+1. Update `develop` branch:
+    1. Re-run `npm install && composer install && npm run dev`.
     1. For minor releases, bump `Stable tag` in the `readme.txt`/`readme.md` in `develop`. 
-    1. Cherry-pick other changes as necessary.
     1. Re-run `wp amp docs generate --format=markdown . docs && wp amp docs generate --format=json . docs` and commit any docs updates. 
 1. Close the GitHub milestone.
 1. Archive cards in project in Passed QA column.
 1. Publish release blog post (if applicable), including link to GitHub release.
 1. Make announcements on Twitter and the #amp-wp channel on AMP Slack, linking to release post or GitHub release.
+1. Alert any community members who are awaiting for fixes either on the support forum or GitHub issues.
 
 ### Changelog messages
 
