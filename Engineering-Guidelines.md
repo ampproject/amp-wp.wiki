@@ -158,14 +158,14 @@ To verify your code meets the requirements, you can run `npm run lint`.
 You can also install a `pre-commit` hook via:
 
 ```sh
-echo -n "set -e; composer run-script pre-commit" > .git/hooks/pre-commit
+echo "set -e; composer run-script pre-commit" > .git/hooks/pre-commit
 chmod +x .git/hooks/pre-commit
 ```
 
 Or if running inside Lando:
 
 ```sh
-echo -n "set -e; lando composer run-script pre-commit" > .git/hooks/pre-commit
+echo "set -e; lando composer run-script pre-commit" > .git/hooks/pre-commit
 chmod +x .git/hooks/pre-commit
 ```
 
