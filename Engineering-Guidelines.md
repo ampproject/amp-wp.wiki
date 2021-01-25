@@ -155,7 +155,21 @@ All contributions to this project will be checked against [WordPress-Coding-Stan
 
 To verify your code meets the requirements, you can run `npm run lint`.
 
-You can also install a `pre-commit` hook by running `bash vendor/xwp/wp-dev-lib/scripts/install-pre-commit-hook.sh`. This way, your code will be checked automatically before committing any changes.
+You can also install a `pre-commit` hook via:
+
+```sh
+echo -n "set -e; composer run-script pre-commit" > .git/hooks/pre-commit
+chmod +x .git/hooks/pre-commit
+```
+
+Or if running inside Lando:
+
+```sh
+echo -n "set -e; lando composer run-script pre-commit" > .git/hooks/pre-commit
+chmod +x .git/hooks/pre-commit
+```
+
+This way, your code will be checked automatically before committing any changes.
 
 ### Tests
 
