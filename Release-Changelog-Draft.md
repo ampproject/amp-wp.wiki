@@ -23,20 +23,7 @@ A couple months after the [2.0.10](https://github.com/ampproject/amp-wp/releases
 
 Thanks to the many contributors who made this release possible through work on development, design, testing, project management, and more:
 
-Alain Schlesser (@schlessera)
-Alberto Medina (@amedina)
-Erwin Bantilan (@bantilan)
-James G (@jamesozzie)
-Jono Alderson (@jono-alderson)
-Joshua Wold (@jwold)
-Kasper Myram (@kmyram)
-Milind More (@milindmore22)
-Pierre Gordon (@pierlon)
-Ryan Smith (@rsmith4321)
-Weston Ruter (@westonruter)
-
-
-, , David Riccitelli (@ziodave), John Watkins (@johnwatkins0),  naveen (@naveen17797), Pascal Birchler (@swissspidy), , 
+Alain Schlesser (@schlessera), Alberto Medina (@amedina), Erwin Bantilan (@bantilan), James G (@jamesozzie), Jono Alderson (@jono-alderson), Joshua Wold (@jwold), Kasper Myram (@kmyram), Milind More (@milindmore22), Pierre Gordon (@pierlon), Ryan Smith (@rsmith4321), Weston Ruter (@westonruter)
 
 ## Installation
 
