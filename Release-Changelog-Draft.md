@@ -12,6 +12,7 @@ A couple months after the [2.0.10](https://github.com/ampproject/amp-wp/releases
 * Harden `AMP_Post_Type_Support::get_support_errors()` to account for case where invalid post is supplied. https://github.com/ampproject/amp-wp/pull/5871
 * Add support and review links to plugin row meta. https://github.com/ampproject/amp-wp/issues/5893, https://github.com/ampproject/amp-wp/pull/5924
 * Ensure `object-fit`, `object-position`, and `layout=fill` are set on Cover Block's image/video background; omit `playsinline` attribute in video sanitizer. https://github.com/ampproject/amp-wp/issues/5914, https://github.com/ampproject/amp-wp/pull/5927
+* Prevent Close button on Onboarding Wizard from causing re-auth loop when referrer is login page. https://github.com/ampproject/amp-wp/issues/5925, https://github.com/ampproject/amp-wp/pull/5932
 
 ## Props
 
