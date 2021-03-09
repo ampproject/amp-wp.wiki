@@ -11,7 +11,7 @@ A couple months after the [2.0.10](https://github.com/ampproject/amp-wp/releases
 * Eliminate use of Travis on 2.0 branch in favor of GHA for testing. https://github.com/ampproject/amp-wp/pull/5851
 * Harden `AMP_Post_Type_Support::get_support_errors()` to account for case where invalid post is supplied. https://github.com/ampproject/amp-wp/pull/5871
 * Prevent possible PHP Notice from occuring when global `$post` is null when editing a post. https://github.com/ampproject/amp-wp/pull/5958
-* Add support and review links to plugin row meta. https://github.com/ampproject/amp-wp/issues/5893, https://github.com/ampproject/amp-wp/pull/5924
+* Add support and review links to plugin row meta. https://github.com/ampproject/amp-wp/issues/5893, https://github.com/ampproject/amp-wp/pull/5924, https://github.com/ampproject/amp-wp/pull/5959
 * Ensure `object-fit`, `object-position`, and `layout=fill` are set on Cover Block's image/video background, ensuring blocks created in WordPress 5.7 get handled correctly; omit `playsinline` attribute in video sanitizer (since handled by `amp-video`). https://github.com/ampproject/amp-wp/issues/5914, https://github.com/ampproject/amp-wp/pull/5927
 * Prevent Close button on Onboarding Wizard from causing re-auth loop when referrer is login page. https://github.com/ampproject/amp-wp/issues/5925, https://github.com/ampproject/amp-wp/pull/5932
 * Utilize `wp_print_inline_script_tag()` to print mobile redirection script so that the `wp_inline_script_attributes` filter can be used to add additional attributes (to prevent optimization plugins from mutating, for example). https://github.com/ampproject/amp-wp/issues/5942, https://github.com/ampproject/amp-wp/pull/5945
