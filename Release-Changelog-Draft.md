@@ -1,6 +1,6 @@
 # 2.0.11
 
-A couple months after the [2.0.10](https://github.com/ampproject/amp-wp/releases/tag/2.0.10) release, this 2.0.11 release includes a few fixes, enhancements, and improved compatibility with WordPress 5.7. See [milestone](https://github.com/ampproject/amp-wp/milestone/51?closed=1) with [20 issues/PRs](https://github.com/ampproject/amp-wp/issues?q=+milestone%3Av2.0.11), and [full diff](https://github.com/ampproject/amp-wp/compare/2.0.10...2.0.11).
+A couple months after the [2.0.10](https://github.com/ampproject/amp-wp/releases/tag/2.0.10) release, this 2.0.11 release includes a few fixes, enhancements, and improved compatibility with WordPress 5.7. See [milestone](https://github.com/ampproject/amp-wp/milestone/51?closed=1) with [21 issues/PRs](https://github.com/ampproject/amp-wp/issues?q=+milestone%3Av2.0.11), and [full diff](https://github.com/ampproject/amp-wp/compare/2.0.10...2.0.11).
 
 ## Changelog
 
