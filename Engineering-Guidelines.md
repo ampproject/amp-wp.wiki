@@ -382,7 +382,7 @@ Contributors who want to make a new release, follow these steps:
 1. Update metadata:
     1. Bump plugin versions in `amp.php` (×2: the metadata block in the header and also the `AMP__VERSION` constant). Verify via `npx grunt shell:verify_matching_versions`. Ensure patch version number is supplied for major releases, so `1.2-RC1` should bump to `1.2.0`. Commit and push.
     1. Ensure "Tested Up To" is updated to current WordPress version.
-    1. Delete all md files from the docs directory. Re-run `wp amp docs generate --format=markdown . docs && wp amp docs generate --format=json . docs`, verify changes, and commit any docs updates.
+    1. Re-run `wp amp docs generate`, verify changes, and commit any docs updates.
     1. Commit.
 1. Do `npm install && composer selfupdate --1 && composer install --prefer-source --no-interaction && npm run build:prod`.
 1. Install the `amp.zip` onto a normal WordPress install running a stable release build; do smoke test to ensure it works.
@@ -407,7 +407,7 @@ Contributors who want to make a new release, follow these steps:
 1. Update `develop` branch:
     1. Re-run `npm install && composer install && npm run dev`.
     1. For minor releases, bump `Stable tag` in the `README.md` in `develop`. 
-    1. Delete all MD files from the docs directory. Re-run `wp amp docs generate --format=markdown . docs && wp amp docs generate --format=json . docs`, verify changes, and commit any docs updates
+    1. Re-run `wp amp docs generate`, verify changes, and commit any docs updates.
 1. Close the GitHub milestone.
 1. Archive cards in project in Passed QA column.
 1. Publish release blog post (if applicable), including link to GitHub release.
