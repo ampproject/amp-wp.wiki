@@ -2,7 +2,7 @@
 
 We are very excited about the upcoming v2.1 release of the official AMP plugin for WordPress! Lots of work went into this release, and it is loaded with many improvements and new capabilities in the areas of usability, performance, and flexibility. Originally this was going to be v1.6 but due the major changes we decided it warranted a major version bump.
 
-This is the first beta release for v2.1. For the full list of changes in this release, please see the [2.1 milestone](https://github.com/ampproject/amp-wp/milestone/39?closed=1), with [85 closed issues](https://github.com/ampproject/amp-wp/issues?q=is%3Aissue+milestone%3Av2.1+closed%3A%3C2020-07-20T18%3A00%3A00Z) and [95 merged pull requests](https://github.com/ampproject/amp-wp/pulls?q=milestone%3Av2.1+is%3Amerged+-label%3Adependencies+merged%3A%3C2020-07-20T18%3A00%3A00Z) (so far). Please [report](https://github.com/ampproject/amp-wp/issues/new/choose) any [issues](https://github.com/ampproject/amp-wp/issues) you encounter while testing! **The 2.1 stable release is due out in April.**
+This is the first beta release for v2.1. For the full list of changes in this release, please see the [2.1 milestone](https://github.com/ampproject/amp-wp/milestone/39?closed=1), with [35 closed issues](https://github.com/ampproject/amp-wp/issues?q=is%3Aissue+milestone%3Av2.1+closed%3A<2021-03-20T03%3A00%3A00Z) and [62 merged pull requests](https://github.com/ampproject/amp-wp/pulls?q=milestone%3Av2.1+is%3Amerged+-label%3Adependencies+merged%3A<2021-03-20T03%3A00%3A00Z) (so far). Please [report](https://github.com/ampproject/amp-wp/issues/new/choose) any [issues](https://github.com/ampproject/amp-wp/issues) you encounter while testing! **The 2.1 stable release is due out in April.**
 
 ----
 
