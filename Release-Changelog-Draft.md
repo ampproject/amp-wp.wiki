@@ -18,6 +18,6 @@ The [amp-toolbox-php](https://github.com/ampproject/amp-toolbox-php/) package wa
 
 You can also install the `amp.zip` build linked below by [uploading it in the WordPress admin](https://wordpress.org/support/article/plugins-add-new-screen/#upload-plugins).
 
-<!--To install as a Git submodule, consider [2.1.0-beta1-built](https://github.com/ampproject/amp-wp/releases/tag/2.1.0-beta1-built).-->
+<!--To install as a Git submodule, consider [2.1.0-beta2-built](https://github.com/ampproject/amp-wp/releases/tag/2.1.0-beta2-built).-->
 
 For up-to-the-minute builds, see the [Development Builds](https://github.com/ampproject/amp-wp/wiki/Development-Builds) Wiki page.
