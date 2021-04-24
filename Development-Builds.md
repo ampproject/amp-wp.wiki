@@ -22,8 +22,6 @@ These instructions are for WordPress 5.5+:
 6. If you have an existing version of the AMP plugin installed, you'll now need to confirm to "Replace current with uploaded".
 7. If not already active, on the next screen click "Activate Plugin".
 
-<!--
 ## ✨ QA Tester
 
 A new option for switching between `develop` branch, release branches, releases, and pull request builds is the QA Tester Plugin. Once installed and active, the admin bar will contain a new menu item indicating the current version of the AMP plugin installed. When the menu is expanded, it allows you to select a different build to install. Once it finishes installing, the page reloads with the new version of the AMP plugin running. To install, download [`amp-qa-tester.zip`](https://storage.googleapis.com/ampwp_github_artifacts/refs/heads/develop/amp-qa-tester.zip) and follow the instructions above.
--->
