@@ -355,6 +355,7 @@ Use these icons to categorize changelog line items, as done by AMP core:
     1. Add link from release notes.
 1. Make announcements on Twitter and the #amp-wp channel on AMP Slack, linking to release post or GitHub release.
 1. Bump version in release branch, e.g. `…-alpha` to `…-beta1` and `…-beta2` to `…-RC1`
+1. If prerelease is RC, create the release branch now. Bump `develop` to alpha.
 1. Make any necessary changes to [Development Builds](https://github.com/ampproject/amp-wp/wiki/Development-Builds) Wiki page.
 
 ## Creating a stable release
