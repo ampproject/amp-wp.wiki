@@ -1,8 +1,8 @@
-# 2.1-beta2
+# 2.1-RC1
 
-This is the second beta prerelease for v2.1, after the [first beta](https://github.com/ampproject/amp-wp/releases/tag/2.1.0-beta1) a few weeks ago. For the full list of changes coming in this release, please see the [2.1 milestone](https://github.com/ampproject/amp-wp/milestone/39?closed=1).
+This is the first release candidate for v2.1, after the [first beta](https://github.com/ampproject/amp-wp/releases/tag/2.1.0-beta1) and [second beta](https://github.com/ampproject/amp-wp/releases/tag/2.1.0-beta1). For the full list of changes coming in this release, please see the [2.1 milestone](https://github.com/ampproject/amp-wp/milestone/39?closed=1).
 
-On top of the changes in the first beta, this prerelease includes [8 closed issues](https://github.com/ampproject/amp-wp/issues?q=milestone%3Av2.1+closed%3A2021-03-20T03%3A07%3A11Z..2021-04-15T05%3A00%3A00+-author%3Aapp%2Fdependabot-preview+is%3Aissue) and [12 merged pull requests](https://github.com/ampproject/amp-wp/pulls?q=milestone%3Av2.1+closed%3A2021-03-20T03%3A07%3A11Z..2021-04-15T05%3A00%3A00+-author%3Aapp%2Fdependabot-preview+is%3Apr) (excluding dependency updates). Please [report](https://github.com/ampproject/amp-wp/issues/new/choose) any [issues](https://github.com/ampproject/amp-wp/issues) you encounter while testing! **The 2.1 stable release is due out this month (April).**
+On top of the changes in the first and second betas, this prerelease includes [10 closed issues](https://github.com/ampproject/amp-wp/issues?q=milestone%3Av2.1+closed%3A2021-04-15T05%3A00%3A00Z..2021-04-29T05%3A00%3A00Z+-author%3Aapp%2Fdependabot-preview+is%3Aissue) and [20 merged pull requests](https://github.com/ampproject/amp-wp/pulls?q=milestone%3Av2.1+closed%3A2021-04-15T05%3A00%3A00Z..2021-04-29T05%3A00%3A00Z+-author%3Aapp%2Fdependabot-preview+is%3Apr) (excluding dependency updates). Please [report](https://github.com/ampproject/amp-wp/issues/new/choose) any [issues](https://github.com/ampproject/amp-wp/issues) you encounter while testing! **The 2.1 stable release is due out this month (April).**
 
 The key changes since the first beta include:
 
