@@ -2,7 +2,7 @@ The up-to-the-minute builds of the AMP plugin's `develop` branch (`v2.1-beta`) a
 * `2.2-alpha` Development: https://storage.googleapis.com/ampwp_github_artifacts/refs/heads/develop/dev/amp.zip 
 * `2.2-alpha` Production: https://storage.googleapis.com/ampwp_github_artifacts/refs/heads/develop/prod/amp.zip 
 
-(Coming soon) The most recent builds of the `2.1` branch are available at: 
+The most recent builds of the `2.1` branch are available at: 
 * `2.1.x` Development: https://storage.googleapis.com/ampwp_github_artifacts/refs/heads/2.1/dev/amp.zip
 * `2.1.x` Production: https://storage.googleapis.com/ampwp_github_artifacts/refs/heads/2.1/prod/amp.zip
 
