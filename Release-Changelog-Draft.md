@@ -42,7 +42,7 @@ Before | After
 
 Before | After
 -------|-----
-![post-sidebar-before](https://user-images.githubusercontent.com/134745/117374224-9d6b4800-ae81-11eb-9261-b82d96f38cb3.png) | ![post-sidebar-after](https://user-images.githubusercontent.com/134745/117374228-9e9c7500-ae81-11eb-8fee-2b941d6d6542.png)
+![post-sidebar-before](https://user-images.githubusercontent.com/134745/117375582-23888e00-ae84-11eb-80b6-077def63cc82.png) | ![post-sidebar-after](https://user-images.githubusercontent.com/134745/117375584-24b9bb00-ae84-11eb-8707-be994838fd7b.png)
 
 ### Optimizer
 
