@@ -1,6 +1,6 @@
 # 2.1.3
 
-This 2.1.3 release follows up on [2.1.2](https://github.com/ampproject/amp-wp/releases/tag/2.1.2) from 10 days ago, fixing bugs reported by a few users and making a couple enhancements.
+This 2.1.3 release follows up on [2.1.2](https://github.com/ampproject/amp-wp/releases/tag/2.1.2) from 6 weeks ago. There are improvements to the 
 
 For the full list of issues and pull requests in this release, please see the [2.1.3 milestone](https://github.com/ampproject/amp-wp/milestone/54?closed=1) with [6 closed issues](https://github.com/ampproject/amp-wp/issues?q=is%3Aissue+milestone%3Av2.1.3+is%3Aclosed) and [18 merged pull requests](https://github.com/ampproject/amp-wp/pulls?q=is%3Apr+milestone%3Av2.1.3+is%3Amerged). See [full diff of changes](https://github.com/ampproject/amp-wp/compare/2.1.2...2.1.3).
 
@@ -11,6 +11,7 @@ For the full list of issues and pull requests in this release, please see the [2
 - Ensure first entry content in `DetermineHeroImages` matches `.amp-wp-article-content` in legacy Reader templates. (#6440)
 - Update hero image handling to remove max count. Now when there is a custom logo, header image, and featured image they can all be prerendered in order to reduce LCP. Previously only the first two would only ever be prerendered. (#6435)
 - Ensure site icon in legacy template is identified as a hero image. (#6403)
+- Update `amp-toolbox-php` to [v0.6.0](https://github.com/ampproject/amp-toolbox-php/releases/tag/v0.6.0). This includes SSR support for `fluid` layout, disabling `link[modulepreload]` on SSR'ed pages (to improve performance), improves handling of resource hints, among other changes.
 
 ### Routing
 
