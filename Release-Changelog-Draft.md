@@ -1,6 +1,6 @@
 # 2.1.3
 
-This 2.1.3 release follows up on [2.1.2](https://github.com/ampproject/amp-wp/releases/tag/2.1.2) from 6 weeks ago. There are improvements to the 
+This 2.1.3 release follows up on [2.1.2](https://github.com/ampproject/amp-wp/releases/tag/2.1.2) from 6 weeks ago. The key improvements in this release revolve around the Optimizer, paired URL routing, frontend/backend error handling, support for new AMP components, and compatibility with WordPress 5.8.
 
 For the full list of issues and pull requests in this release, please see the [2.1.3 milestone](https://github.com/ampproject/amp-wp/milestone/54?closed=1) with [6 closed issues](https://github.com/ampproject/amp-wp/issues?q=is%3Aissue+milestone%3Av2.1.3+is%3Aclosed) and [18 merged pull requests](https://github.com/ampproject/amp-wp/pulls?q=is%3Apr+milestone%3Av2.1.3+is%3Amerged). See [full diff of changes](https://github.com/ampproject/amp-wp/compare/2.1.2...2.1.3).
 
