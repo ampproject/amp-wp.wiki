@@ -6,7 +6,7 @@ For the full list of issues and pull requests in this release, please see the [2
 
 ## Changelog
 
-- Ensure first entry content in DetermineHeroImages matches amp-wp-article-content in legacy Reader templates. (#6440)
+- Ensure first entry content in `DetermineHeroImages` matches `.amp-wp-article-content` in legacy Reader templates. (#6440)
 - Update hero image handling to remove max count. (#6435)
 - Update amphtml spec to 2106240350000. Newly supported components include `amp-render`, `amp-iframely`, and `amp-stream-gallery`. (#6303, #6425)
 - Update error page to support fatal errors (in PHP 7+). (#6421)
