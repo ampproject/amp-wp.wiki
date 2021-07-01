@@ -15,22 +15,22 @@ For the full list of issues and pull requests in this release, please see the [2
 
 ### Routing
 
-- Fix construction of comment page URLs when an path suffix is used in the paired URL structure. (#6355, #6389)
+- Fix construction of comment page URLs when a path suffix is used in the paired URL structure. (#6355, #6389)
 - Indicate what entity(s) are blocking the use of the path suffix and legacy reader paired URL structures. (#6339, #6374, #6396)
 
 ### Error Handling
 
 - Update error page to support fatal errors (in PHP 7+). (#6421)
-- Add JS error handling to Settings page and Onboarding Wizard, including errors screen for dependency load failures and JavaScript being disabled. (#6230, #6320)
+- Add JS error handling to Settings page and Onboarding Wizard, including error screens for dependency load failures and JavaScript being disabled. (#6230, #6320)
 
 ### Validation
 
 - Update amphtml spec to 2106240350000. Newly supported components include `amp-render`, `amp-iframely`, and `amp-stream-gallery`. (#6303, #6425)
-- Update means of determining Bento support for component. (#6373)
+- Update means of determining Bento support for components. (#6373)
 
 ### WordPress 5.8 Compatibility
 
-- Add `data-ampdevmode` attribute to `regenerator-runtime` script when enqueueing Paired Browsing scripts. This fixes a validation issue on WordPress 5.8. (#6416, #6419)
+- Add `data-ampdevmode` attribute to `regenerator-runtime` script when enqueuing Paired Browsing scripts. This fixes a validation issue on WordPress 5.8. (#6416, #6419)
 - Fix `test_get_mu_plugins_data` for WP 5.8. (#6434)
 - Fix `test_amp_get_schemaorg_metadata` and `test_wrap_widget_callbacks` in Gutenberg v10.8 and WP 5.8. (#6366)
 
