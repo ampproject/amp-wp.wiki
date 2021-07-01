@@ -9,7 +9,7 @@ For the full list of issues and pull requests in this release, please see the [2
 ### Optimizer
 
 - Ensure first entry content in `DetermineHeroImages` matches `.amp-wp-article-content` in legacy Reader templates. (#6440)
-- Update hero image handling to remove max count. (#6435)
+- Update hero image handling to remove max count. Now when there is a custom logo, header image, and featured image they can all be prerendered in order to reduce LCP. Previously only the first two would only ever be prerendered. (#6435)
 - Ensure site icon in legacy template is identified as a hero image. (#6403)
 
 ### Routing
