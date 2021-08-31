@@ -16,7 +16,7 @@ For the full list of issues and pull requests in this release, please see the [2
 ### Embeds & Media
 
 * Update the TikTok embed handler to use `amp-tiktok` component. (#6060, #6558, #6586, #6574)
-* Prevent videos with unknown dimensions from appearing as stretched by giving `object-it:contain` styling (as is done for images with unknown dimensions). (#6578, #6571, #6576)
+* Prevent videos with unknown dimensions from appearing as stretched by giving `object-fit:contain` styling (as is done for images with unknown dimensions). (#6578, #6571, #6576)
 * Add featured image selector to pre-publish panel to accompany notice recommending that one be set. (#6563, #6580)
 * Recognize WebP images as being aligned with featured image recommendations. (#6536, #6565)
 
@@ -29,7 +29,7 @@ For the full list of issues and pull requests in this release, please see the [2
 
 * Fix fatal error in PHP 8. (#6505, #6506)
 * Prevent `wp_enqueue_scripts()` notice from appearing on the new block-based Widgets screen. (#6521, #6534)
-* * Fix styling issues with visually-hidden components when the latest Gutenberg is active. (#6235, #6585, #6570)
+* Fix styling issues with visually-hidden components when the latest Gutenberg is active. (#6235, #6585, #6570)
 * Fix display of step icons in Onboarding Wizard sidebar in Safari. (#6490, #6496)
 
 ### Infrastructure & Misc
