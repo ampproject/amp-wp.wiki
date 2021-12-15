@@ -14,7 +14,14 @@ For the full list of changes in this release, please see the [2.2 milestone](htt
 
 ### Bento & Sandboxing
 
-* Introduce experimental support for a more flexible AMP via **Bento** with dynamic levels of sandboxing enforcement. **Sandboxing** experiment can be enabled when using the Standard template mode, and you may choose a minimum sandboxing level of loose, moderate, or strict. **Strict** is essentially the plugin's current behavior of removing all invalid AMP markup by default. **Loose** means no invalid AMP markup will be stripped out by default, image/video/iframe/etc conversions will be skipped, and CSS tree shaking is not performed. **Moderate** means that custom scripts are removed by default (like Strict) and conversions to (Bento) AMP components will be performed, but other invalid AMP like external POST forms will be retained. (To add a custom script to a page and yet remain in Moderate, add the `data-px-verified-tag` attribute to the `script` tag.) The sandboxing levels are dynamic, so if you select Loose but there is no invalid AMP markup on the page, it will automatically upgrade to Strict. (#6443, #6546, #6769, #5549, #6715, #6787, #6788, #6767, #6577, #6757)
+Introduce experimental support for a more flexible AMP via **Bento** with dynamic levels of sandboxing enforcement. **Sandboxing** experiment can be enabled when using the Standard template mode, and you may choose a minimum sandboxing level of loose, moderate, or strict.
+
+* **Strict** is essentially the plugin's current behavior of removing all invalid AMP markup by default.
+* **Moderate** means that custom scripts are removed by default (like Strict) and conversions to (Bento) AMP components will be performed, but other invalid AMP like external POST forms will be retained. (To add a custom script to a page and yet remain in Moderate, add the `data-px-verified-tag` attribute to the `script` tag.)
+* **Loose** means no invalid AMP markup will be stripped out by default, image/video/iframe/etc conversions will be skipped, and CSS tree shaking is not performed.
+
+The sandboxing levels are dynamic, so if you select Loose but there is no invalid AMP markup on the page, it will automatically upgrade to Strict. (#6443, #6546, #6769, #5549, #6715, #6787, #6788, #6767, #6577, #6757)
+
 * Add opt-in support for custom non-AMP scripts, where keeping a non-AMP script disables CSS tree-shaking and disables various conversions which could break the included scripts. Provide mechanism to prevent `noscript` unwrapping, and disables unwrapping whenever custom non-AMP scripts are kept. (#6030, #6528)
 * Add support for native `img`. This involves a `native_img_used` argument on the image sanitizer which is disabled by default, but it will be enabled by default in the next release (since native `img` will be valid AMP). It is enabled when in the loose sandboxing level. (#6518)
 * Add opt-in to prevent `POST` forms from being converted to `amp-form` (with `action-xhr`). This opt-in is enabled when in loose or moderate sandboxing levels. (#6527)
