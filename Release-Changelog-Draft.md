@@ -47,6 +47,11 @@ Add **Support screen** that facilitates users to submit site information private
 * Mark `amp-story-captions` as element containing dynamic content. (#6628)
 * Fix prioritization of TT1 stylesheet after core theme sanitizer changes. (#6625)
 
+### Images
+
+* Avoid fetching image dimensions over HTTP when images are on the filesystem. (#5115, #6448)
+* Eliminate static emoji handling since most browsers now support natively. (#6717)
+
 ### Validation
 
 * Do **asynchronous Site Scan upon plugin activation** and show results in admin notice on plugins screen. This eliminates plugin activation latency caused by previously doing synchronous validation of just the homepage. (#5101, #6685, #6758)
@@ -67,18 +72,6 @@ Add **Support screen** that facilitates users to submit site information private
 * Mark wp-polyfill as an AMP Dev Mode script for Paired Browsing. (#6721)
 * Implement WP 5.9 change to remove empty query string when removing endpoint from a URL that contains a URL fragment. (#6727)
 * Fix test in WP 5.9-beta1: Cast term IDs to integers instead of using `sanitize_key()`. (#6754)
-
-### Tech Debt
-
-* Fix default arg and actual arg key mismatch in comment sanitizer. (#4624)
-* Use class constants instead of classes as string literals. (#6545)
-* Remove obsolete `include_layout_in_wp_kses_allowed_html`. (#6572)
-* Remove obsolete (and unused) `SavePostValidationEvent`. (#6771)
-
-### Images
-
-* Avoid fetching image dimensions over HTTP when images are on the filesystem. (#5115, #6448)
-* Eliminate static emoji handling since most browsers now support natively. (#6717)
 
 ### Uninstallation
 
@@ -110,6 +103,12 @@ Remove plugin-specific data at plugin **uninstallation**. A new toggle on the se
 * Migrate QA plugin to separate repo. (#6427)
 * Convert issue templates into issue forms. (#6543)
 
+### Tech Debt
+
+* Fix default arg and actual arg key mismatch in comment sanitizer. (#4624)
+* Use class constants instead of classes as string literals. (#6545)
+* Remove obsolete `include_layout_in_wp_kses_allowed_html`. (#6572)
+* Remove obsolete (and unused) `SavePostValidationEvent`. (#6771)
 
 ## Props
 
