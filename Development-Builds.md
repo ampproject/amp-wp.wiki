@@ -1,16 +1,12 @@
 _These are pre-release builds which haven't necessarily gone through complete quality assurance (QA) checks._
 
-The up-to-the-minute builds of the AMP plugin's `develop` branch (`v2.1-beta`) are available at: 
-* `2.2-alpha` Development: https://storage.googleapis.com/ampwp_github_artifacts/refs/heads/develop/dev/amp.zip 
-* `2.2-alpha` Production: https://storage.googleapis.com/ampwp_github_artifacts/refs/heads/develop/prod/amp.zip 
+The up-to-the-minute builds of the AMP plugin's `develop` branch are available at: 
+* `2.3-alpha` Development: https://storage.googleapis.com/ampwp_github_artifacts/refs/heads/develop/dev/amp.zip 
+* `2.3-alpha` Production: https://storage.googleapis.com/ampwp_github_artifacts/refs/heads/develop/prod/amp.zip 
 
-The most recent builds of the `2.1` branch are available at: 
-* `2.1.x` Development: https://storage.googleapis.com/ampwp_github_artifacts/refs/heads/2.1/dev/amp.zip
-* `2.1.x` Production: https://storage.googleapis.com/ampwp_github_artifacts/refs/heads/2.1/prod/amp.zip
-
-The most recent builds of the `2.0` branch are available at: 
-* `2.0.x` Development: https://storage.googleapis.com/ampwp_github_artifacts/refs/heads/2.0/dev/amp.zip
-* `2.0.x` Production: https://storage.googleapis.com/ampwp_github_artifacts/refs/heads/2.0/prod/amp.zip
+The most recent builds of the `2.2` branch are available at: 
+* `2.2.x` Development: https://storage.googleapis.com/ampwp_github_artifacts/refs/heads/2.2/dev/amp.zip
+* `2.2.x` Production: https://storage.googleapis.com/ampwp_github_artifacts/refs/heads/2.2/prod/amp.zip
 
 Additionally, each pull request opened in the repo (and not from a fork) will automatically get development builds of the PR branch linked to in a comment.
 
