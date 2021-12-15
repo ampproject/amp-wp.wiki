@@ -9,11 +9,20 @@
 
 * Add Site Scanner to check key templates for AMP compatibility issues with plugins themes. Results inform recommendations for the template mode, plugin suppression, and trying alternative AMP-compatible themes/plugins. Site Scanning is exposed on Settings screen and Onboarding Wizard. (#4719, #6610, #6650)
 * Discontinue doing synchronous validation requests upon activating plugins; instead, do Site Scanning in an admin notice upon activating a plugin. (#5101, #6685)
+* Re-validate site URLs used for Site Scanning in weekly scheduled task. (#5750, #6520)
+* Add Support screen that facilitates users to submit site information privately with a submission UUID to reference in a support topic. This eliminates the need for the Google Form we were previously using. (#5939, #6147, #6627)
+
+### Settings Screen and Onboarding Wizard
+
+* Reduce size of UI elements on Settings screen. (#5559, #6500)
+* Update Settings page to include "Other" section including user-specific DevTools toggle. (#6501, #5578)
+* Add Site Review to final step of Onboarding Wizard to allow users to browse around key AMP-enabled URLs to verify it is working as expected. Also add a Review section to the Settings screen. (#6071, #6596)
 
 ### Site Health
 
 * Add Site Health test for page caching (advanced cache) and recommend if not detected. (#4386, #6456) 
 * Prompt user to flush page cache when changing template mode or reader theme (and page caching is detected). (#4843, #6467)
+* Detect available object caching backend(s) to guide users toward persistent object caching plugins. (#5780, #6493)
 
 ### Embeds
 
@@ -25,14 +34,49 @@
 * Add garbage collection for stale and redundant validation data. (#4779, #6763)
 * Track assets those registered or enqueued in block's render callback to prevent erroneous attribution. (#6579, #5411, #6231)
 
+### Conversion
+
+* Add opt-in support for custom non-AMP scripts, where keeping a non-AMP script disables CSS tree-shaking and disables various conversions which could break the included scripts. Provide mechanism to prevent `noscript` unwrapping, and disables unwrapping whenever custom non-AMP scripts are kept. (#6030, #6528)
+* Provide ability to bypass conversion of inline style attributes and `!important` qualifiers via new `transform_important_qualifiers` argument to style sanitizer. (#6295, #6589)
+
+
 ### Tech debt
 
 * Fix: Default arg and actual arg key mismatch in comment sanitizer. (#4624)
 
-
 ### Performance
 
 * Avoid fetching image dimensions over HTTP when images are on the filesystem. (#5115, #6448)
+
+### Core Themes
+
+* Improve page experience for fonts in core themes with `preload` links and `font-display`. (#6036, #6674)
+
+### Infrastructure
+
+* Allow for required GHA job statuses to be reported so that all PR checks have a status. (#6378, #6393)
+* Make E2E environment setup more robust; add GHA reporter for E2E and JS unit tests. (#6280)
+* Trigger CI jobs when a dependency file is modified. (#6400)
+* Add GitHub action to auto-merge Dependabot pull requests and combine Gutenberg dependency updates in a single PR. (#6298, #6302, #6347, #6380, #6401, #6478, #6349, #6379, #6439) 
+* Change time dependabot creates PRs. (#6482)
+* Add CODEOWNERS. (#6296)
+* Update phpstan config for 1.0.0. (#6673)
+* Remove empty scripts after webpack compilation. (#6778, #6780)
+* Add LGTM code analysis. (#6587, #6608)
+* Add CodeQL GHA to find potential security vulnerabilities. (#6591)
+* Ensure only a single instance of a workflow using the same concurrency group will run at a time. (#6592)
+* Fix and modernize E2E tests. (#6747, #6751)
+* Update svgo Babel config. (#6562)
+* Migrate QA plugin to separate repo. (#6427)
+* Convert issue templates into issue forms. (#6543)
+
+
+
+
+
+
+
+
 
 
 ----
