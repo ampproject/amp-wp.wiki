@@ -14,7 +14,7 @@ For the full list of changes in this release, please see the [2.2 milestone](htt
 
 ### Bento & Sandboxing
 
-Introduce experimental support for a more flexible AMP via **Bento** with dynamic levels of sandboxing enforcement. **Sandboxing** experiment can be enabled when using the Standard template mode, and you may choose a minimum sandboxing level of loose, moderate, or strict.
+Introduce experimental support for a more flexible AMP via [**Bento**](https://bentojs.dev/) with dynamic levels of sandboxing enforcement. (See [Bento introduction](https://blog.amp.dev/2021/12/08/introducing-bento/) post on AMP Blog.) The **Sandboxing** experiment can be enabled when using the Standard template mode, and you may choose a minimum sandboxing level of loose, moderate, or strict.
 
 * **Strict** is essentially the plugin's current behavior of removing all invalid AMP markup by default.
 * **Moderate** means that custom scripts are removed by default (like Strict) and conversions to (Bento) AMP components will be performed, but other invalid AMP like external POST forms will be retained. (To add a custom script to a page and yet remain in Moderate, add the `data-px-verified-tag` attribute to the `script` tag.)
