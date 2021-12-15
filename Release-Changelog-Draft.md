@@ -4,9 +4,11 @@
 
 ## Changelog
 
-* Highlight themes and plugins that are AMP-compatible inside WordPress. (#2313, #6597, #6725, #6726, #6681, #6704, #6723)
+* Integrate **AMP-compatible directory** of themes and plugins, highlighting the ecosystem components that are known to work well. (#2313, #6597, #6725, #6726, #6681, #6704, #6723)
+* Add **Site Scanner** to check key templates for AMP compatibility issues with plugins themes. Results inform recommendations for the template mode, plugin suppression, and trying alternative AMP-compatible themes/plugins. Site Scanning is exposed on Settings screen and Onboarding Wizard. (#4719, #6610, #6650, #6740, #6742, #6741, #6791, #6615, #6692, #6683, #6691, #6705, #6760, #6777, #6743, #6698, #6696, #6690, #6689)
 * Add **Support screen** that facilitates users to submit site information privately with a submission UUID to reference in a support topic. This eliminates the need for the Google Form we were previously using. (#5939, #6147, #6627, #6604, #6652, #6764, #6707, #6718)
-* Remove plugin-specific data at plugin uninstallation. A new toggle on the settings screen allows uninstall without AMP data removal. (#3210, #6422, #6486, #6632)
+* Introduce support for a more flexible AMP via **Bento** with dynamic levels of sandboxing enforcement. (#6443, #6546, #6769, #5549, #6715, #6787, #6788, #6767, #6577, #6757)
+* Remove plugin-specific data at plugin **uninstallation**. A new toggle on the settings screen allows uninstall without AMP data removal. (#3210, #6422, #6486, #6632)
 
 ### Settings Screen and Onboarding Wizard
 
@@ -35,7 +37,6 @@
 
 ### Validation
 
-* Add **Site Scanner** to check key templates for AMP compatibility issues with plugins themes. Results inform recommendations for the template mode, plugin suppression, and trying alternative AMP-compatible themes/plugins. Site Scanning is exposed on Settings screen and Onboarding Wizard. (#4719, #6610, #6650, #6740, #6742, #6741, #6791, #6615, #6692, #6683, #6691, #6705, #6760, #6777, #6743, #6698, #6696, #6690, #6689)
 * Discontinue doing synchronous validation requests upon activating plugins; instead, do Site Scanning in an admin notice upon activating a plugin. (#5101, #6685, #6758)
 * Re-validate site URLs used for Site Scanning in weekly scheduled task. (#5750, #6520)
 * Add validation error source attribution for script translations and `wp_editor()` (#4750, #6670, #6668)
@@ -50,7 +51,6 @@
 
 ### Conversion
 
-* Introduce support for a more flexible AMP via Bento with dynamic levels of sandboxing enforcement. (#6443, #6546, #6769, #5549, #6715, #6787, #6788, #6767, #6577, #6757)
 * Add opt-in support for custom non-AMP scripts, where keeping a non-AMP script disables CSS tree-shaking and disables various conversions which could break the included scripts. Provide mechanism to prevent `noscript` unwrapping, and disables unwrapping whenever custom non-AMP scripts are kept. (#6030, #6528)
 * Add support for native `img`. This involves a `native_img_used` argument on the image sanitizer which is disabled by default, but it will be enabled by default in the next release (since native `img` will be valid AMP). It is enabled when in the loose sandboxing level. (#6518)
 * Add opt-in to prevent `POST` forms from being converted to `amp-form` (with `action-xhr`). This opt-in is enabled when in loose or moderate sandboxing levels. (#6527)
