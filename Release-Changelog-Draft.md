@@ -115,7 +115,7 @@ Thanks to the many contributors who made this release possible through work on d
 
 Adam Silverstein (@adamsilverstein),
 Alain Schlesser (@schlessera),
-Alberto A. Medina (@amedina),
+Alberto Medina (@amedina),
 Arthur (@arthur791004),
 Bartosz Gadomski (@bartoszgadomski),
 Bethany Chobanian Lang (@bethanylang),
