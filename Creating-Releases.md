@@ -97,7 +97,7 @@ Contributors who want to make a new release, follow these steps:
 1. Make announcements on Twitter and the #amp-wp channel on AMP Slack, linking to release post or GitHub release.
 1. Alert any community members who are awaiting for fixes either on the support forum or GitHub issues.
 
-### Changelog messages
+### _(Stale)_ Changelog messages
 
 * Changelog messages are added in the PR-related issue, within its reserved section, which is pre-populated from the issue template.
 * Changelog messages start with a verb in its imperative form (e.g. “Fix bug xyz”), preferably one of the following words:
