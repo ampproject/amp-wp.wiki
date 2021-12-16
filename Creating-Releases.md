@@ -1,5 +1,3 @@
-## Creating Releases
-
 ## Creating a changelog
 
 Use these icons to categorize changelog line items, as done by AMP core:
