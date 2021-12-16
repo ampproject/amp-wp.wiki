@@ -1,4 +1,4 @@
-## Creating a changelog
+## _(Stale)_ Creating a changelog
 
 Use these icons to categorize changelog line items, as done by AMP core:
 
@@ -112,7 +112,7 @@ Contributors who want to make a new release, follow these steps:
 	* Fix (for bug fixes)
 	* N/A (skip changelog message)
 
-### Changelog format
+### _(Stale)_ Changelog format
 
 * The changelog messages are categorized as follows:
 	* Added
