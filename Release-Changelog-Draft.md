@@ -20,6 +20,9 @@ For the full list of issues and pull requests in this release, please see the [2
 * Prevent duplication of script for hiding admin bar in onboarding wizard. (#6643, #6877)
 * Prevent removal of entire `picture` element tree when sanitizing by promoting child fallback `img` in conversion to `amp-img`; add sanitizer argument to retain `picture` as PX-verified. (#6676, #6896)
 * Immediately add or remove DevTools-related AMP admin menu items when toggling setting. (#6714, #6878)
+* Fix color and position of captions in carousel galleries when links are present. (#6734, #6907)
+* Add support for dark mode user toggle in Twenty Twenty-One. (#6783, #6874)
+* Allow native `img` without any PX-verified exemptions. In the subsequent 2.3 release images will no longer be converted to `amp-img`/`amp-anim` by default and native `img` will be used instead (per #6805). (#6803)
 
 ## Props
 
@@ -36,6 +39,7 @@ pierlon
 schlessera
 NikhilJoshua
 jamesozzie
+thelovekesh
 
 <!--Alain Schlesser (@schlessera), Alberto Medina (@amedina), Bartosz Gadomski (@bartoszgadomski), Dhaval Parekh (@dhaval-parekh), Edi Amin (@ediamin), Fellyph Cintra (@fellyph), Maitreyie Chavan (@maitreyie-chavan), Milind More (@milindmore22), Pascal Birchler (@swissspidy), Pierre Gordon (@pierlon), Piotr Delawski (@delawski), Weston Ruter (@westonruter)-->
 
