@@ -18,6 +18,8 @@ For the full list of issues and pull requests in this release, please see the [2
 * Add dropdown to select vendors when managing analytics entries. (#6367, #6894)
 * Bump stable PHP version used in CI and update unit tests to utilize Yoast/wp-test-utils v1.0. (#6466)
 * Prevent duplication of script for hiding admin bar in onboarding wizard. (#6643, #6877)
+* Prevent removal of entire `picture` element tree when sanitizing by promoting child fallback `img` in conversion to `amp-img`; add sanitizer argument to retain `picture` as PX-verified. (#6676, #6896)
+* Immediately add or remove DevTools-related AMP admin menu items when toggling setting. (#6714, #6878)
 
 ## Props
 
@@ -33,6 +35,7 @@ rutviksavsani
 pierlon
 schlessera
 NikhilJoshua
+jamesozzie
 
 <!--Alain Schlesser (@schlessera), Alberto Medina (@amedina), Bartosz Gadomski (@bartoszgadomski), Dhaval Parekh (@dhaval-parekh), Edi Amin (@ediamin), Fellyph Cintra (@fellyph), Maitreyie Chavan (@maitreyie-chavan), Milind More (@milindmore22), Pascal Birchler (@swissspidy), Pierre Gordon (@pierlon), Piotr Delawski (@delawski), Weston Ruter (@westonruter)-->
 
