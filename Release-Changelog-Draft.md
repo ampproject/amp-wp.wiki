@@ -8,9 +8,31 @@ For the full list of issues and pull requests in this release, please see the [2
 
 ## Changelog
 
-* ...
+* Improve handling of WordPress post embeds by utilizing `amp-wordpress-embed`. (#809, #6665)
+* Remove obsolete code that strips whitespace around equal signs from meta viewport. (#4742, #6979)
+* Disable auto-lightbox by default. (#5122, #6936)
+* Add plugin suppression indication on plugins list table. (#5340, #6959)
+* Add E2E tests for the nav menu toggles and search UI on core themes. (#5404, #6967, #6933)
+* Replace `img` with `amp-pixel` instead of `amp-img` when sanitizing the Facebook tracking pixel. (#6059, #6965)
+* Reduce length of specificity-hacked CSS selectors and fix CSS selector conversion to work properly with `amp-next-page`. (#6909, #6312)
+* Add dropdown to select vendors when managing analytics entries. (#6367, #6894)
+* Bump stable PHP version used in CI and update unit tests to utilize Yoast/wp-test-utils v1.0. (#6466)
+* Prevent duplication of script for hiding admin bar in onboarding wizard. (#6643, #6877)
 
 ## Props
+
+bartoszgadomski
+pooja-muchandikar
+dhaval-parekh
+maitreyie-chavan
+johnwatkins0
+delawski
+milindmore22
+danirueda
+rutviksavsani
+pierlon
+schlessera
+NikhilJoshua
 
 <!--Alain Schlesser (@schlessera), Alberto Medina (@amedina), Bartosz Gadomski (@bartoszgadomski), Dhaval Parekh (@dhaval-parekh), Edi Amin (@ediamin), Fellyph Cintra (@fellyph), Maitreyie Chavan (@maitreyie-chavan), Milind More (@milindmore22), Pascal Birchler (@swissspidy), Pierre Gordon (@pierlon), Piotr Delawski (@delawski), Weston Ruter (@westonruter)-->
 
