@@ -42,24 +42,25 @@ For the full list of issues and pull requests in this release, please see the [2
 
 ## Props
 
-bartoszgadomski
-pooja-muchandikar
-dhaval-parekh
-maitreyie-chavan
-johnwatkins0
-delawski
-milindmore22
-danirueda
-rutviksavsani
-pierlon
-schlessera
-NikhilJoshua
-jamesozzie
-thelovekesh
-fellyph
-ryanwelcher
-
-<!--Alain Schlesser (@schlessera), Alberto Medina (@amedina), Bartosz Gadomski (@bartoszgadomski), Dhaval Parekh (@dhaval-parekh), Edi Amin (@ediamin), Fellyph Cintra (@fellyph), Maitreyie Chavan (@maitreyie-chavan), Milind More (@milindmore22), Pascal Birchler (@swissspidy), Pierre Gordon (@pierlon), Piotr Delawski (@delawski), Weston Ruter (@westonruter)-->
+Alain Schlesser (@schlessera),
+Alberto Medina (@amedina),
+Bartosz Gadomski (@bartoszgadomski),
+Daniel Rueda (@danirueda),
+Dhaval Parekh (@dhaval-parekh),
+Edi Amin (@ediamin)
+Fellyph Cintra (@fellyph),
+James Osborne (@jamesozzie),
+John Watkins (@johnwatkins0),
+Lovekesh Kumar (@thelovekesh),
+Maitreyie Chavan (@maitreyie-chavan),
+Milind More (@milindmore22),
+Nikhil Joshua (@NikhilJoshua),
+Pierre Gordon (@pierlon),
+Piotr Delawski (@delawski),
+Pooja Killekar (@pooja-muchandikar),
+Rutvik Savsani (@rutviksavsani),
+Ryan Welcher (@ryanwelcher),
+Weston Ruter (@westonruter)
 
 ## Installation
 
