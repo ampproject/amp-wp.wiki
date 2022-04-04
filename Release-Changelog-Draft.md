@@ -23,9 +23,22 @@ For the full list of issues and pull requests in this release, please see the [2
 * Fix color and position of captions in carousel galleries when links are present. (#6734, #6907)
 * Add support for dark mode user toggle in Twenty Twenty-One. (#6783, #6874)
 * Allow native `img` without any PX-verified exemptions. In the subsequent 2.3 release images will no longer be converted to `amp-img`/`amp-anim` by default and native `img` will be used instead (per #6805). (#6803)
-* Show validation issues for plugins and themes on AMP setting page after completion of Site Scan; allow copying of issues to clipboard to be shared with theme/plugin authors even when user has DevTools turned off. (#6807, #6835)
+* Show validation issues for plugins and themes on AMP setting page after completion of Site Scan; allow copying of issues to clipboard to be shared with theme/plugin authors even when user has DevTools turned off. (#6807, #6835, #7013, #7015)
 * Do async site scanning after theme activation. (#6814, #6859)
 * Improve determination of eligible post types for AMP. (#6883, #6897)
+* Re-insert AMP Preview button whenever editor toolbar changes to ensure button shows up initially in WP 5.6, 5.7, and 5.8. (#6893, #6900)
+* Harden against possibility of 'Undefined array key url' warning for PHP 8.0. (#6921, #6948)
+* Use `wp_unique_id()`-based block class names instead of `uniqid()` and reset the disabling of CSS transient caching in affected versions of WordPress/Gutenberg. (#6925, #6949, #7004)
+* Fix Site Health check for page caching to account for `wp_remote_retrieve_header()` returning arrays when duplicate response headers are present. (#6937, #6938)
+* Update `gallery` shortcode embed handler to account for no shortcode attributes (improving PHP 8 compat). (#6939)
+* Prevent copying PHP files from `src/` into `assets/`. (#6947, #6952, #6955)
+* Update amphtml validator spec to 2202230359001. (#6956, #6803)
+* Parent theme with AMP incompatibilities is greyed-out in the Site Scan results. (#6958, #6859)
+* Update Dependabot auto-merge workflow based on latest GitHub documentation. (#6964)
+* Improve checks for image dimensions extraction to avoid possibility of division by zero. (#6968, #6973)
+* Attempt to fix Dependabot auto-merge workflow. (#6975)
+* Fix phpunit tests after postcss update and changes in WP 6.0-alpha. (#6983)
+* Add margins to buttons on Settings screen. (#7001, #7010)
 
 ## Props
 
@@ -43,6 +56,8 @@ schlessera
 NikhilJoshua
 jamesozzie
 thelovekesh
+fellyph
+ryanwelcher
 
 <!--Alain Schlesser (@schlessera), Alberto Medina (@amedina), Bartosz Gadomski (@bartoszgadomski), Dhaval Parekh (@dhaval-parekh), Edi Amin (@ediamin), Fellyph Cintra (@fellyph), Maitreyie Chavan (@maitreyie-chavan), Milind More (@milindmore22), Pascal Birchler (@swissspidy), Pierre Gordon (@pierlon), Piotr Delawski (@delawski), Weston Ruter (@westonruter)-->
 
