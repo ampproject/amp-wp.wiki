@@ -23,6 +23,9 @@ For the full list of issues and pull requests in this release, please see the [2
 * Fix color and position of captions in carousel galleries when links are present. (#6734, #6907)
 * Add support for dark mode user toggle in Twenty Twenty-One. (#6783, #6874)
 * Allow native `img` without any PX-verified exemptions. In the subsequent 2.3 release images will no longer be converted to `amp-img`/`amp-anim` by default and native `img` will be used instead (per #6805). (#6803)
+* Show validation issues for plugins and themes on AMP setting page after completion of Site Scan; allow copying of issues to clipboard to be shared with theme/plugin authors even when user has DevTools turned off. (#6807, #6835)
+* Do async site scanning after theme activation. (#6814, #6859)
+* Improve determination of eligible post types for AMP. (#6883, #6897)
 
 ## Props
 
