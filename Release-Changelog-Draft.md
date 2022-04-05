@@ -1,6 +1,6 @@
 ## 2.2.2
 
-This is a maintenance release, following up on [2.2.1](https://github.com/ampproject/amp-wp/releases/tag/2.2.1) from 2 months ago. For the full list of issues and pull requests in this release, please see the [2.2.2 milestone](https://github.com/ampproject/amp-wp/milestone/59?closed=1) with [25 closed issues](https://github.com/ampproject/amp-wp/issues?q=is%3Aissue+milestone%3Av2.2.2+is%3Aclosed) and [34 merged pull requests](https://github.com/ampproject/amp-wp/pulls?q=is%3Apr+milestone%3Av2.2.2+is%3Amerged+-label%3Adependencies) (minus [dependency updates](https://github.com/ampproject/amp-wp/pulls?q=is%3Apr+milestone%3Av2.2.2+is%3Amerged+label%3Adependencies)). See [full diff of changes](https://github.com/ampproject/amp-wp/compare/2.2.1...2.2.2).
+This is a maintenance release, following up on [2.2.1](https://github.com/ampproject/amp-wp/releases/tag/2.2.1) from 2 months ago. For the full list of issues and pull requests in this release, please see the [2.2.2 milestone](https://github.com/ampproject/amp-wp/milestone/59?closed=1) with [25 closed issues](https://github.com/ampproject/amp-wp/issues?q=is%3Aissue+milestone%3Av2.2.2+is%3Aclosed) and [35 merged pull requests](https://github.com/ampproject/amp-wp/pulls?q=is%3Apr+milestone%3Av2.2.2+is%3Amerged+-label%3Adependencies) (minus [dependency updates](https://github.com/ampproject/amp-wp/pulls?q=is%3Apr+milestone%3Av2.2.2+is%3Amerged+label%3Adependencies)). See [full diff of changes](https://github.com/ampproject/amp-wp/compare/2.2.1...2.2.2).
 
 ## Changelog
 
