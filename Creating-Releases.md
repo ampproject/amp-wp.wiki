@@ -59,14 +59,15 @@ Contributors who want to make a new release, follow these steps:
 	* Make sure there are no duplicate entries by selecting the changelog contents and doing: `pbpaste | ack '(?<=/)\d+' -o | sort | uniq -c`.
 	* Make sure the issues in the changelog match the issues in the milestone.
 1. Check out the branch intended for release (`develop` for major, `x.y` for minor) and pull latest commits.
-1. (Obsolete?) Delete the `assets` directory and re-checkout from Git to ensure that orphaned build files are removed.
-1. (Maybe) Do `npm install && composer selfupdate --2 && composer install --prefer-source --no-interaction && npm run build:prod`.
+1. ~(Obsolete?) Delete the `assets` directory and re-checkout from Git to ensure that orphaned build files are removed.~
+1. ~(Maybe) Do `npm install && composer selfupdate --2 && composer install --prefer-source --no-interaction && npm run build:prod`.~
 1. Update metadata:
-	1. Bump plugin versions in `amp.php` (×2: the metadata block in the header and also the `AMP__VERSION` constant). Verify via `npx grunt shell:verify_matching_versions`. Ensure patch version number is supplied for major releases, so `1.2-RC1` should bump to `1.2.0`. Commit and push.
+	1. Bump plugin versions in `amp.php` (×2: the metadata block in the header and also the `AMP__VERSION` constant). Verify via `npx grunt shell:verify_matching_versions`. Ensure patch version number is supplied for major releases, so `1.2-RC1` should bump to `1.2.0`.
 	1. Ensure "Tested Up To" is updated to current WordPress version.
 	1. Re-run `wp amp docs generate`, verify changes, and commit any docs updates.
-	1. Commit.
+	1. Commit and push.
 1. Do `npm install && composer selfupdate --2 && composer install --prefer-source --no-interaction && npm run build:prod`.
+1. Verify PHP 7.0 syntax compatibility of Composer-generated files.
 1. Install the `amp.zip` onto a normal WordPress install running a stable release build; do smoke test to ensure it works.
 1. Optionally do sanity check by comparing the `build` directory with the previously-deployed plugin on WordPress.org for example: `svn export https://plugins.svn.wordpress.org/amp/trunk /tmp/amp-trunk; diff /tmp/amp-trunk/ ./build/` (instead of straight `diff`, it's best to use a GUI like `idea diff`, `phpstorm diff`, or `opendiff`).
 1. [Draft new release](https://github.com/ampproject/amp-wp/releases/new) on GitHub targeting the required branch (`develop` for major, `x.y` for minor):
