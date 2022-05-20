@@ -149,23 +149,7 @@ All contributions to this project will be checked against [WordPress-Coding-Stan
 
 To verify your code meets the requirements, you can run `npm run lint`.
 
-You can also install a `pre-commit` hook via:
-
-```sh
-echo "set -e; composer run-script pre-commit" > .git/hooks/pre-commit
-chmod +x .git/hooks/pre-commit
-```
-
-Or if running inside Lando:
-
-```sh
-echo "set -e; lando composer run-script pre-commit" > .git/hooks/pre-commit
-chmod +x .git/hooks/pre-commit
-```
-
-This way, your code will be checked automatically before committing any changes.
-
-_Todo: Opt to use Husky instead._
+When running `npm install`, [husky]https://github.com/typicode/husky() will automatically install a `pre-commit` hook which will run [`lint-staged`](https://github.com/okonet/lint-staged).
 
 ### Xdebug
 
