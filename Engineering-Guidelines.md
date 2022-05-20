@@ -149,7 +149,7 @@ All contributions to this project will be checked against [WordPress-Coding-Stan
 
 To verify your code meets the requirements, you can run `npm run lint`.
 
-When running `npm install`, [husky]https://github.com/typicode/husky() will automatically install a `pre-commit` hook which will run [`lint-staged`](https://github.com/okonet/lint-staged).
+When running `npm install`, [husky](https://github.com/typicode/husky) will automatically install a `pre-commit` hook which will run [`lint-staged`](https://github.com/okonet/lint-staged).
 
 ### Xdebug
 
