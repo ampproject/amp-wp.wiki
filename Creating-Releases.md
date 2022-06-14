@@ -64,7 +64,7 @@ Contributors who want to make a new release, follow these steps:
 1. Update metadata:
 	1. Bump plugin versions in `amp.php` (×2: the metadata block in the header and also the `AMP__VERSION` constant). Verify via `npx grunt shell:verify_matching_versions`. Ensure patch version number is supplied for major releases, so `1.2-RC1` should bump to `1.2.0`.
 	1. Ensure "Tested Up To" is updated to current WordPress version.
-	1. Re-run `wp amp docs generate`, verify changes, and commit any docs updates.
+	1. Re-run `wp amp docs generate` (also `npx wp-env run cli wp amp docs generate`), verify changes, and commit any docs updates.
 	1. Commit and push.
 1. Do `npm install && composer selfupdate --2 && composer install --prefer-source --no-interaction && npm run build:prod`.
 1. Verify PHP 7.0 syntax compatibility of Composer-generated files.
@@ -75,12 +75,12 @@ Contributors who want to make a new release, follow these steps:
 	1. Attach the `amp.zip` build to the release.
 	1. Add changelog entry to the release and link to compare view comparing previous release.
 1. Verify the release branch has the pushed commit! Double check GHA.
-1. Publish GitHub release.
 1. Run `npm run deploy` to commit the plugin to WordPress.org.
 1. Open confirmation email.
-	1. Click view changes and compare SVN diff with previous release.
-	1. Confirm the release.
-1. Confirm the release is available on WordPress.org; try installing it on a WordPress install and confirm it works.
+1. Click view changes and compare SVN diff with previous release.
+1. Publish GitHub release.
+1. Press to Confirm the release on WordPress.org.
+1. Verify the release is available on WordPress.org; try installing it on a WordPress install and confirm it works.
 1. Create built release tag (from the just-created `build` directory):
 	1. Do `git fetch origin --tags && ./bin/tag-built.sh`
 	1. Add link from release notes.
