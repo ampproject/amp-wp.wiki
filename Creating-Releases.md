@@ -66,10 +66,10 @@ Contributors who want to make a new release, follow these steps:
 	1. Ensure "Tested Up To" is updated to current WordPress version.
 	1. Re-run `wp amp docs generate` (also `npx wp-env run cli wp amp docs generate`), verify changes, and commit any docs updates.
 	1. Commit and push.
-1. Do `npm install && composer selfupdate --2 && composer install --prefer-source --no-interaction && npm run build:prod`.
+1. Do `npm install && composer install --prefer-source --no-interaction && npm run package:prod`.
 1. Verify PHP 7.0 syntax compatibility of Composer-generated files.
 1. Install the `amp.zip` onto a normal WordPress install running a stable release build; do smoke test to ensure it works.
-1. Optionally do sanity check by comparing the `build` directory with the previously-deployed plugin on WordPress.org for example: `svn export https://plugins.svn.wordpress.org/amp/trunk /tmp/amp-trunk; diff /tmp/amp-trunk/ ./build/` (instead of straight `diff`, it's best to use a GUI like `idea diff`, `phpstorm diff`, or `opendiff`).
+1. Optionally do sanity check by comparing the `build` directory with the previously-deployed plugin on WordPress.org for example: `svn export https://plugins.svn.wordpress.org/amp/trunk /tmp/amp-trunk; diff /tmp/amp-trunk/ ./build/` (instead of straight `diff`, it's best to use a GUI like `idea diff`, `phpstorm diff`, `opendiff`, or `meld`).
 1. [Draft new release](https://github.com/ampproject/amp-wp/releases/new) on GitHub targeting the required branch (`develop` for major, `x.y` for minor):
 	1. Use the new plugin version as the tag (e.g. `1.2.0` or `1.2.1`)
 	1. Attach the `amp.zip` build to the release.
