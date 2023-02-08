@@ -64,7 +64,7 @@ Contributors who want to make a new release, follow these steps:
 1. Update metadata:
 	1. Bump plugin versions in `amp.php` (×2: the metadata block in the header and also the `AMP__VERSION` constant). Verify via `npx grunt shell:verify_matching_versions`. Ensure patch version number is supplied for major releases, so `1.2-RC1` should bump to `1.2.0`.
 	1. Ensure "Tested Up To" is updated to current WordPress version.
-	1. Re-run `wp amp docs generate` (also `npx wp-env run cli wp amp docs generate`), verify changes, and commit any docs updates.
+	1. Re-run `wp amp docs generate` (also `npx wp-env run cli wp amp docs generate`), verify changes, and commit any docs updates. (This is not working with wp-env.)
 	1. Commit and push.
 1. Do `npm install && composer install --prefer-source --no-interaction && npm run package:prod`.
 1. Verify PHP 7.0 syntax compatibility of Composer-generated files.
