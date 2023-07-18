@@ -4,19 +4,33 @@ For the full list of issues and pull requests in this release, please see the [2
 
 ## Changelog
 
-* Fix invalid URL protocol for local development. (#7508, #5402)
-* Bump phpVersion from 7.4 to 8.0 in .wp-env.json. (#7516, #7517)
-* Update dependabot to run monthly instead of weekly. (#7536)
-* Upgrade outdated packages; bump React to v18. (#7548)
+### Reader Mode
+
 * Update legacy theme styles to add responsiveness to featured image. (#7560, #7550)
-* Remove auto-merge workflow. (#7562)
-* Update dependabot config to group `@wordpress/*` package updates. (#7579, #7576)
+* Update `ReaderThemeSupportFeatures::theme_has_theme_json()` with latest changes. (#7582, #7583)
+
+### Analytics and Ecosystem
+
 * Update Google Analytics analytics vendor. (#7580, #7567)
 * Update ecosystem files. (#7581)
-* Update `ReaderThemeSupportFeatures::theme_has_theme_json()` with latest changes. (#7582, #7583)
+
+### Development
+
+* Remove WP_DEBUG from local-env until WP 6.3 is released. (#7591)
+* Bump phpVersion from 7.4 to 8.0 in .wp-env.json. (#7516, #7517)
+* Fix invalid URL protocol for local development. (#7508, #5402)
+
+### Testing
+
 * Fix test regression due to GB update. (#7588)
 * Fix test:php commands. (#7589, #7590)
-* Remove WP_DEBUG from local-env till WP 6.3 is released. (#7591)
+
+### Dependencies
+
+* Update dependabot config to group `@wordpress/*` package updates. (#7579, #7576)
+* Update dependabot to run monthly instead of weekly. (#7536)
+* Upgrade outdated packages; bump React to v18. (#7548)
+* Remove auto-merge workflow. (#7562)
 
 ## Props
 
