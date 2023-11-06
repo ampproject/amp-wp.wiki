@@ -73,7 +73,7 @@ Contributors who want to make a new release, follow these steps:
 1. [Draft new release](https://github.com/ampproject/amp-wp/releases/new) on GitHub targeting the required branch (`develop` for major, `x.y` for minor):
 	1. Use the new plugin version as the tag (e.g. `1.2.0` or `1.2.1`)
 	1. Attach the `amp.zip` build to the release.
-	1. Add sha256 checksum.
+	1. Attach sha256 checksum as amp.zip.sha256.
 	1. Add changelog entry to the release and link to compare view comparing previous release.
 1. Verify the release branch has the pushed commit! Double check GHA.
 1. Run `npm run deploy` to commit the plugin to WordPress.org.
