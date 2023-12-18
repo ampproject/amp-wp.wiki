@@ -1,8 +1,8 @@
 _These are pre-release builds which haven't necessarily gone through complete quality assurance (QA) checks._
 
 The up-to-the-minute builds of the AMP plugin's `develop` branch are available at: 
-* `2.5.x` Development: https://storage.googleapis.com/ampwp_github_artifacts/refs/heads/develop/dev/amp.zip ([checksum](https://storage.googleapis.com/ampwp_github_artifacts/refs/heads/develop/dev/amp.sha256))
-* `2.5.x` Production: https://storage.googleapis.com/ampwp_github_artifacts/refs/heads/develop/prod/amp.zip ([checksum](https://storage.googleapis.com/ampwp_github_artifacts/refs/heads/develop/prod/amp.sha256))
+* `2.5.x` Development: https://storage.googleapis.com/ampwp_github_artifacts/refs/heads/develop/dev/amp.zip ([checksum](https://storage.googleapis.com/ampwp_github_artifacts/refs/heads/develop/dev/amp.zip.sha256))
+* `2.5.x` Production: https://storage.googleapis.com/ampwp_github_artifacts/refs/heads/develop/prod/amp.zip ([checksum](https://storage.googleapis.com/ampwp_github_artifacts/refs/heads/develop/prod/amp.zip.sha256))
 
 Additionally, each pull request opened in the repo (and not from a fork) will automatically get development builds of the PR branch linked to in a comment.
 
