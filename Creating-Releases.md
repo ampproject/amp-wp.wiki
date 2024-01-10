@@ -43,7 +43,7 @@ Use these icons to categorize changelog line items, as done by AMP core:
 ## Creating a stable release (new)
 
 1. Copy these instructions into a Google Doc and share with those doing the release. Convert bullets to checkboxes.
-1. Create changelog draft on [Wiki page](https://github.com/ampproject/amp-wp/wiki/Release-Changelog-Draft).
+1. Create changelog draft on [Wiki page](https://github.com/ampproject/amp-wp/wiki/Release-Changelog-Draft). Add changelog entry for each issue/PR which isn't a dependency update. Add `Changelogged` label when added. Keep track of contributors.
 1. Update readme including the description, contributors, and screenshots (as needed).
 1. Check out the branch intended for release (`develop`) and pull latest commits.
 1. Update metadata:
