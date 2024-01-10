@@ -53,15 +53,15 @@ Use these icons to categorize changelog line items, as done by AMP core:
 	1. Commit and push.
 1. Verify the release branch has the pushed commit! Double check GHA.
 1. Download the ZIP from the GHA build and checksum: 
-```
-wget -O amp.zip.sha256 https://storage.googleapis.com/ampwp_github_artifacts/refs/heads/develop/prod/amp.zip.sha256; 
-wget -O amp.zip https://storage.googleapis.com/ampwp_github_artifacts/refs/heads/develop/prod/amp.zip; 
-rm -r build; 
-mkdir build; 
-cd build; 
-unzip ../amp.zip; 
-cd ..;
-```
+    ```bash
+    wget -O amp.zip.sha256 https://storage.googleapis.com/ampwp_github_artifacts/refs/heads/develop/prod/amp.zip.sha256; 
+    wget -O amp.zip https://storage.googleapis.com/ampwp_github_artifacts/refs/heads/develop/prod/amp.zip; 
+    rm -r build; 
+    mkdir build; 
+    cd build; 
+    unzip ../amp.zip; 
+    cd ..;
+    ```
 1. [Draft new release](https://github.com/ampproject/amp-wp/releases/new) on GitHub targeting the required branch (`develop` for major, `x.y` for minor):
 	1. Use the new plugin version as the tag (e.g. `1.2.0` or `1.2.1`)
 	1. Attach the `amp.zip` build to the release.
