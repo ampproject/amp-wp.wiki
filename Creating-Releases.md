@@ -52,7 +52,7 @@ Use these icons to categorize changelog line items, as done by AMP core:
 	1. Ensure "Tested Up To" is updated to current WordPress version.
 	1. Re-run `wp amp docs generate` (also `npx wp-env run cli wp amp docs generate`), verify changes, and commit any docs updates. (This is not working with wp-env.)
 	1. Commit and push.
-1. Verify the release branch has the pushed commit! Double check GHA.
+1. Verify the release branch has the pushed commit! Double check [GitHub Actions](https://github.com/ampproject/amp-wp/actions).
 1. Download the ZIP from the GHA build and checksum: 
     ```bash
     wget -O amp.zip.sha256 https://storage.googleapis.com/ampwp_github_artifacts/refs/heads/develop/prod/amp.zip.sha256; 
