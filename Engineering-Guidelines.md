@@ -44,6 +44,14 @@ Finally, build the assets:
 npm run build:js
 ```
 
+Alternatively, to create a production build of the plugin, you can do:
+
+```sh
+npm run package:prod
+```
+
+This will generate an `amp.zip` file you can install on your WP site.
+
 ### Usage
 
 #### Starting the environment
