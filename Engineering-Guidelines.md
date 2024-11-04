@@ -16,7 +16,7 @@ Since you need a WordPress environment to run the plugin, the quickest way to ge
 
 `wp-env` requires Docker to be installed. There are instructions available for installing Docker on [Windows 10 Pro](https://docs.docker.com/docker-for-windows/install/), [all other versions of Windows](https://docs.docker.com/toolbox/toolbox_install_windows/), [macOS](https://docs.docker.com/docker-for-mac/install/), and [Linux](https://docs.docker.com/v17.12/install/linux/docker-ce/ubuntu/#install-using-the-convenience-script).
 
-### Installation
+### Building
 
 You can then clone this project somewhere on your computer and `cd` to the directory:
 
