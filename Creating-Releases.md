@@ -29,5 +29,4 @@
 1. Update docs on `amp-wp.org`, where `$version` is the version that was just released: `terminus remote:wp wordpress-amp.live -- docs generate --version=$version | cat -`
 1. Close the GitHub milestone.
 1. Archive cards in project in Passed QA column.
-1. Make any necessary changes to [Development Builds](https://github.com/ampproject/amp-wp/wiki/Development-Builds) Wiki page.
 1. Alert any community members who are awaiting for fixes either on the support forum or GitHub issues.
