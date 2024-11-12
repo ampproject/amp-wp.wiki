@@ -1,46 +1,4 @@
-## _(Stale)_ Creating a changelog
-
-Use these icons to categorize changelog line items, as done by AMP core:
-
-* ✨ New feature
-* 🐛 Bug fix
-* 🔥 P0 fix
-* ✅ Tests
-* ❄️ Flaky tests
-* 🚀 Performance improvements
-* 🖍 CSS / Styling
-* ♿ Accessibility
-* 🌐 Internationalization
-* 📖 Documentation
-* 🏗 Infrastructure / Tooling / Builds / CI
-* ⏪ Reverting a previous change
-* ♻️ Refactoring
-* 🚮 Deleting code
-
-## Creating a prerelease
-
-1. Create changelog draft on [Wiki page](https://github.com/ampproject/amp-wp/wiki/Release-Changelog-Draft).
-1. Check out the branch intended for release (`develop` for major, `x.y` for minor) and pull latest commits.
-1. Bump plugin versions in `amp.php` (2×: the metadata block in the header and also the `AMP__VERSION` constant). Commit and push.
-1. Wait for the GitHub actions to create new [build ZIPs for the branch](https://github.com/ampproject/amp-wp/wiki/Development-Builds). Alternatively, you may create the build ZIP yourself: `npm install && composer selfupdate --2 && composer install --prefer-source --no-interaction && npm run build:prod`.
-1. Install the `amp.zip` onto a normal WordPress install running a stable release build; do smoke test to ensure it works.
-1. [Draft new release](https://github.com/ampproject/amp-wp/releases/new) on GitHub targeting the required branch (`develop` for major, `x.y` for minor).
-	1. Use the new plugin version as the tag (e.g. `1.2-beta3` or `1.2.1-RC1`)
-	1. Use new version as the title, followed by some highlight tagline of the release.
-	1. Attach the `amp.zip` build to the release.
-	1. Add changelog entry to the release, link to compare view comparing previous release, and link to milestone.
-	1. Make sure “Pre-release” is checked.
-1. Verify the release branch has the pushed commit! Double check GHA.
-1. Publish GitHub release.
-1. (Deprecated?) Create built release tag (from the just-created `build` directory):
-	1. Do `git fetch origin --tags && ./bin/tag-built.sh`
-	1. Add link from release notes.
-1. Make announcements on Twitter and the #amp-wp channel on AMP Slack, linking to release post or GitHub release.
-1. Bump version in release branch, e.g. `…-alpha` to `…-beta1` and `…-beta2` to `…-RC1`
-1. If prerelease is RC, create the release branch now. Bump `develop` to alpha.
-1. Make any necessary changes to [Development Builds](https://github.com/ampproject/amp-wp/wiki/Development-Builds) Wiki page.
-
-## Creating a stable release (new)
+## Creating a stable release
 
 1. Copy these instructions into a Google Doc and share with those doing the release. Convert bullets to checkboxes.
 1. Check out the branch intended for release (`develop`) and pull latest commits.
