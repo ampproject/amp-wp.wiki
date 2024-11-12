@@ -7,6 +7,7 @@
 	1. Update ecosystem files: `npm run update-ecosystem-files`
 	1. Bump plugin versions in `amp.php` (×2: the metadata block in the header and also the `AMP__VERSION` constant). Verify via `npx grunt shell:verify_matching_versions`. Ensure patch version number is supplied for major releases, so `1.2-RC1` should bump to `1.2.0`.
 	1. Ensure "Tested Up To" is updated to current WordPress version.
+	1. Bump the "Requires" and "Requires PHP" fields to reflect the current supported versions.
 	1. Re-run `wp amp docs generate` (also `npx wp-env run cli wp amp docs generate`), verify changes, and commit any docs updates. (This is not working with wp-env.)
 	1. Commit and push.
 1. Verify the release branch has the pushed commit! Double check [GitHub Actions](https://github.com/ampproject/amp-wp/actions).
